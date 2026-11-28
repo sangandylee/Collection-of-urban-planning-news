@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-11-28 20:09 KST",
+  "updated_at": "2026-11-29 02:43 KST",
   "monthly": [
     {
       "word": "정비사업(재건축·재개발)",
-      "count": 2086
+      "count": 2009
     },
     {
       "word": "조합",
-      "count": 472
+      "count": 455
     },
     {
       "word": "골목상권",
-      "count": 422
+      "count": 415
     },
     {
       "word": "원도심",
-      "count": 400
+      "count": 388
     },
     {
       "word": "도시재생",
-      "count": 356
+      "count": 349
     },
     {
       "word": "역세권",
-      "count": 342
+      "count": 326
     },
     {
       "word": "GTX",
-      "count": 273
+      "count": 270
     },
     {
       "word": "도시철도",
-      "count": 254
+      "count": 249
     },
     {
       "word": "필지",
-      "count": 201
+      "count": 195
     },
     {
       "word": "용적률",
-      "count": 194
+      "count": 177
     },
     {
       "word": "빈집",
-      "count": 142
+      "count": 136
     },
     {
       "word": "UAM·PAV",
-      "count": 121
+      "count": 120
     },
     {
       "word": "철도지하화",
@@ -63,7 +63,7 @@
     },
     {
       "word": "개발밀도",
-      "count": 75
+      "count": 76
     },
     {
       "word": "공공기여",
@@ -71,81 +71,81 @@
     },
     {
       "word": "광역교통",
-      "count": 69
+      "count": 67
     },
     {
       "word": "전통시장",
       "count": 62
     },
     {
-      "word": "지구단위계획",
+      "word": "산업단지",
       "count": 61
     }
   ],
   "quarterly": [
     {
       "word": "정비사업(재건축·재개발)",
-      "count": 4774
+      "count": 4719
     },
     {
       "word": "원도심",
-      "count": 1282
+      "count": 1251
     },
     {
       "word": "골목상권",
-      "count": 1087
+      "count": 1082
     },
     {
       "word": "역세권",
-      "count": 1071
+      "count": 1045
     },
     {
       "word": "조합",
-      "count": 1044
+      "count": 1034
     },
     {
       "word": "도시재생",
-      "count": 970
+      "count": 948
     },
     {
       "word": "GTX",
-      "count": 841
+      "count": 825
     },
     {
       "word": "도시철도",
-      "count": 756
+      "count": 750
     },
     {
       "word": "필지",
-      "count": 728
+      "count": 698
     },
     {
       "word": "용적률",
-      "count": 592
+      "count": 578
     },
     {
       "word": "빈집",
-      "count": 502
+      "count": 494
     },
     {
       "word": "UAM·PAV",
-      "count": 360
+      "count": 358
     },
     {
       "word": "개발밀도",
-      "count": 269
+      "count": 268
     },
     {
       "word": "광역교통",
-      "count": 227
-    },
-    {
-      "word": "산업단지",
-      "count": 205
+      "count": 215
     },
     {
       "word": "균형발전",
-      "count": 204
+      "count": 201
+    },
+    {
+      "word": "산업단지",
+      "count": 193
     },
     {
       "word": "지구단위계획",
@@ -153,25 +153,25 @@
     },
     {
       "word": "전통시장",
-      "count": 179
-    },
-    {
-      "word": "노후계획도시",
-      "count": 177
+      "count": 178
     },
     {
       "word": "스마트시티",
       "count": 176
+    },
+    {
+      "word": "노후계획도시",
+      "count": 171
     }
   ],
   "yearly": [
     {
       "word": "정비사업(재건축·재개발)",
-      "count": 8497
+      "count": 8509
     },
     {
       "word": "원도심",
-      "count": 2117
+      "count": 2118
     },
     {
       "word": "역세권",
@@ -179,11 +179,11 @@
     },
     {
       "word": "도시재생",
-      "count": 1831
+      "count": 1833
     },
     {
       "word": "골목상권",
-      "count": 1722
+      "count": 1726
     },
     {
       "word": "조합",
@@ -195,7 +195,7 @@
     },
     {
       "word": "필지",
-      "count": 1330
+      "count": 1331
     },
     {
       "word": "GTX",
@@ -207,7 +207,7 @@
     },
     {
       "word": "빈집",
-      "count": 923
+      "count": 927
     },
     {
       "word": "UAM·PAV",
@@ -219,15 +219,15 @@
     },
     {
       "word": "광역교통",
-      "count": 436
+      "count": 437
     },
     {
       "word": "개발밀도",
-      "count": 422
+      "count": 424
     },
     {
       "word": "균형발전",
-      "count": 407
+      "count": 408
     },
     {
       "word": "주택공급",

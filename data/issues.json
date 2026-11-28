@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28 20:09 KST",
+  "updated_at": "2026-11-29 02:43 KST",
   "coverage": {
-    "items": 31498,
+    "items": 31536,
     "oldest": "2025-11-30",
     "newest": "2026-11-28",
     "days_covered": 364,
@@ -10,8 +10,8 @@
   "weekly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 498,
-      "trend_label": "직전 동일기간보다 23건 증가",
+      "count": 476,
+      "trend_label": "직전 동일기간보다 1건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -53,14 +53,14 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 274,
-      "trend_label": "직전 동일기간보다 82건 증가",
+      "count": 252,
+      "trend_label": "직전 동일기간보다 43건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "정책·제도",
-            "text": "지원 확대·사업 공모 관련 움직임이 7건의 자료에서 반복됐다.",
+            "text": "사업 공모·지원 확대 관련 움직임이 7건의 자료에서 반복됐다.",
             "evidence_count": 7
           },
           {
@@ -100,63 +100,15 @@
       ]
     },
     {
-      "topic": "철도·광역교통·역세권",
-      "count": 207,
-      "trend_label": "직전 동일기간보다 143건 감소",
-      "analyzed_count": 15,
-      "summary": {
-        "points": [
-          {
-            "label": "공간·생활권",
-            "text": "철도축 변화가 15건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 15
-          },
-          {
-            "label": "사업·공급",
-            "text": "사업 추진·계획 수립 흐름이 4건의 자료에서 확인됐다.",
-            "evidence_count": 4
-          }
-        ],
-        "note": "",
-        "topic": "철도·광역교통·역세권"
-      },
-      "examples": [
-        {
-          "title": "군포시 철도지하화 ‘추가검토’ 분류, GTX-C·금정역 통합역사에 행정력 집중",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWdVY5YnJnRUJnbjRYeFRfT08xUHBEdW91TkM3ZzlqNDlhN0tSOE5FaEJxY3h2djZsOGt4YlNpVVNFUTNJdDd6N2x3VFBYZDNiSWFNYTdOcUo2VGxxVWZFc1JtR1U0bkUw?oc=5",
-          "source": "환경일보",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "경기도의회 성복임 의원, “군포 철도지하화 아쉬운 결과… GTX-C·금정역 통합역사사업 차질 없이 진행해야”",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16MHVLWVJYMUd3TUxJWkNvWWtyczlTczhzazN2eVFDd0V5R1dhZVhUY082alNkWkxKUzdUWENOSzlQdkVwNzJfcDZkRkNZdWNpQjVpMUVmQ3ZnZGtl?oc=5",
-          "source": "누리일보",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "성복임 경기도의원, “군포 철도지하화 아쉬운 결과… GTX-C·금정역 통합역사사업 차질 없이 진행해야”",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CRFJZQ0JSUWNrMVhHcTZueWEzS1d2M2VaU25wa3RsMlptRUJmTkJLRnRubU01eTN0ZTdLQ3B5LS11R0Vla3ZfUjNB?oc=5",
-          "source": "군포시민신문",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "군포 철도지하화 ‘추가검토’ 분류… GTX-C·금정역 통합역사 추진 집중",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84YmhHQ3NGWWlWc0xNZW1UMGp0cTRZRjNDc0FNc0QybGJ5bFpROWh2bjZhNEF3dWhORldvVHlCR1dzaW9fblQxVm9WN3FBYTNHaGYwREZ2UG1pdVliZG5XdlktUHN5c0htdWc?oc=5",
-          "source": "천지일보",
-          "date": "2026-11-23"
-        }
-      ]
-    },
-    {
       "topic": "국토계획·용도지역·규제",
-      "count": 196,
-      "trend_label": "직전 동일기간보다 4건 증가",
+      "count": 193,
+      "trend_label": "직전 동일기간보다 10건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "사업·공급",
-            "text": "계획 수립·정비 추진·사업 추진 흐름이 8건의 자료에서 확인됐다.",
+            "text": "계획 수립·사업 추진·정비 추진 흐름이 8건의 자료에서 확인됐다.",
             "evidence_count": 8
           },
           {
@@ -201,9 +153,57 @@
       ]
     },
     {
+      "topic": "철도·광역교통·역세권",
+      "count": 187,
+      "trend_label": "직전 동일기간보다 168건 감소",
+      "analyzed_count": 15,
+      "summary": {
+        "points": [
+          {
+            "label": "공간·생활권",
+            "text": "철도축 변화가 15건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 15
+          },
+          {
+            "label": "사업·공급",
+            "text": "사업 추진 흐름이 3건의 자료에서 확인됐다.",
+            "evidence_count": 3
+          }
+        ],
+        "note": "",
+        "topic": "철도·광역교통·역세권"
+      },
+      "examples": [
+        {
+          "title": "군포시 철도지하화 ‘추가검토’ 분류, GTX-C·금정역 통합역사에 행정력 집중",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWdVY5YnJnRUJnbjRYeFRfT08xUHBEdW91TkM3ZzlqNDlhN0tSOE5FaEJxY3h2djZsOGt4YlNpVVNFUTNJdDd6N2x3VFBYZDNiSWFNYTdOcUo2VGxxVWZFc1JtR1U0bkUw?oc=5",
+          "source": "환경일보",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "경기도의회 성복임 의원, “군포 철도지하화 아쉬운 결과… GTX-C·금정역 통합역사사업 차질 없이 진행해야”",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16MHVLWVJYMUd3TUxJWkNvWWtyczlTczhzazN2eVFDd0V5R1dhZVhUY082alNkWkxKUzdUWENOSzlQdkVwNzJfcDZkRkNZdWNpQjVpMUVmQ3ZnZGtl?oc=5",
+          "source": "누리일보",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "성복임 경기도의원, “군포 철도지하화 아쉬운 결과… GTX-C·금정역 통합역사사업 차질 없이 진행해야”",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CRFJZQ0JSUWNrMVhHcTZueWEzS1d2M2VaU25wa3RsMlptRUJmTkJLRnRubU01eTN0ZTdLQ3B5LS11R0Vla3ZfUjNB?oc=5",
+          "source": "군포시민신문",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "군포 철도지하화 ‘추가검토’ 분류… GTX-C·금정역 통합역사 추진 집중",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84YmhHQ3NGWWlWc0xNZW1UMGp0cTRZRjNDc0FNc0QybGJ5bFpROWh2bjZhNEF3dWhORldvVHlCR1dzaW9fblQxVm9WN3FBYTNHaGYwREZ2UG1pdVliZG5XdlktUHN5c0htdWc?oc=5",
+          "source": "천지일보",
+          "date": "2026-11-23"
+        }
+      ]
+    },
+    {
       "topic": "상권·골목경제·생활권",
-      "count": 179,
-      "trend_label": "직전 동일기간보다 9건 증가",
+      "count": 174,
+      "trend_label": "직전 동일기간보다 4건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -214,8 +214,8 @@
           },
           {
             "label": "정책·제도",
-            "text": "지원 확대·구역·사업 지정 관련 움직임이 4건의 자료에서 반복됐다.",
-            "evidence_count": 4
+            "text": "지원 확대·구역·사업 지정 관련 움직임이 3건의 자료에서 반복됐다.",
+            "evidence_count": 3
           }
         ],
         "note": "",
@@ -250,8 +250,8 @@
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 58,
-      "trend_label": "직전 동일기간보다 14건 증가",
+      "count": 57,
+      "trend_label": "직전 동일기간보다 11건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -262,8 +262,8 @@
           },
           {
             "label": "공간·생활권",
-            "text": "교통체계 변화·역세권 재편가 4건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 4
+            "text": "교통체계 변화·역세권 재편가 3건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 3
           },
           {
             "label": "정책·제도",
@@ -303,8 +303,8 @@
     },
     {
       "topic": "지역소멸·균형발전",
-      "count": 26,
-      "trend_label": "직전 동일기간보다 16건 감소",
+      "count": 25,
+      "trend_label": "직전 동일기간보다 17건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -347,7 +347,7 @@
     {
       "topic": "산업단지·지역산업 전환",
       "count": 21,
-      "trend_label": "직전 동일기간보다 14건 증가",
+      "trend_label": "직전 동일기간보다 15건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -394,59 +394,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1laWVoUU9za0tzOFVwQkR0MUdzRm9YSVpsWlkxZlAwcEV3VFg0VF81T0kwU1owUHE0cHBoWTFjQkJkVG5WaVVJNWVZMUNoX25YRkpuTS1aRXBQTUNhY3J2WXBUVGtYQQ?oc=5",
           "source": "KBS 뉴스",
           "date": "2026-11-25"
-        }
-      ]
-    },
-    {
-      "topic": "토지·부동산시장",
-      "count": 17,
-      "trend_label": "직전 동일기간보다 20건 감소",
-      "analyzed_count": 14,
-      "summary": {
-        "points": [
-          {
-            "label": "시장·비용",
-            "text": "지가 변화·분담금·비용 부담 문제가 7건의 자료에서 주요 관심사로 나타났다.",
-            "evidence_count": 7
-          },
-          {
-            "label": "사업·공급",
-            "text": "공급 확대·정비 추진·계획 수립 흐름이 4건의 자료에서 확인됐다.",
-            "evidence_count": 4
-          },
-          {
-            "label": "공간·생활권",
-            "text": "역세권 재편·생활권 변화가 2건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 2
-          }
-        ],
-        "note": "",
-        "topic": "토지·부동산시장"
-      },
-      "examples": [
-        {
-          "title": "[아유경제_부동산] 2027년 수도권 공공주택 5만6000가구 공급… 올해보다 44% 증가",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WTjNfeUFBbnFKSHJKMUEzajBjYWFmNEdhRzZOZmtRZVRWRi1objEtelBSWkZVallWWW9nLUp1N1NZcUZxRXhiQ25hb294SkNhUGNhRjQ0VHpnVS0yZDdfcmQ5NFZzOXBj?oc=5",
-          "source": "아유경제",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "[AI로 본 부동산] 재건축 뒤에 숨은 청구서…분담금·이자 부담 '눈덩이'",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WNG03a291dWNVeE84NS1Kb3Z6Wkw2Mm9PQldrQTRjN2o0NzJHMVU2eHNDdUI4OEs1NFd4RVdYNVNmXzdYaG9wYnUzT1pXTU9weW8xaUF3Nm0zTTIw?oc=5",
-          "source": "뉴스핌",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "공시지가 2조2천억원대 전국 약 63만 필지 등기 정리 시급",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DVkN5anNyTF8tQld5VmpwR0Zzc1BsTm1YYmtsbE5VR0JoVG1ZbHpWZ2padmJ0bnJyNzh2ZzQ3cTFkdDU2LVhPMU9nSlhTMDk2VnI00gFYQVVfeXFMT1lBTS1pNE5fYzg4SXlObnkyaE9HV0VlSThHaTEwN2tyN2FqNjhNdEVvT01DM1h4X3E4UlBBZ0xjdEVvb1JxWkVPbjU5MUloOGhXZkdvdFRfSw?oc=5",
-          "source": "SBS Biz",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "지하철역 직결 오피스, 공시지가 55% 높아…‘직통 역세권’ 몸값 뛴다",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yM2VqN1lqX0huMTBNcjEyajY0UFRlSTh2dkxSQ2NNVHk3eEtNNHRFbXByWHVLVHZyUE10VkJpVUJVSGROek54T3o3RjdmZkwweUJWSDFhWWZLUQ?oc=5",
-          "source": "한국경제",
-          "date": "2026-11-26"
         }
       ]
     },
@@ -502,13 +449,66 @@
           "date": "2026-11-24"
         }
       ]
+    },
+    {
+      "topic": "토지·부동산시장",
+      "count": 15,
+      "trend_label": "직전 동일기간보다 19건 감소",
+      "analyzed_count": 12,
+      "summary": {
+        "points": [
+          {
+            "label": "시장·비용",
+            "text": "지가 변화·비용 부담·분담금 문제가 7건의 자료에서 주요 관심사로 나타났다.",
+            "evidence_count": 7
+          },
+          {
+            "label": "사업·공급",
+            "text": "정비 추진·공급 확대·계획 수립 흐름이 3건의 자료에서 확인됐다.",
+            "evidence_count": 3
+          },
+          {
+            "label": "공간·생활권",
+            "text": "역세권 재편·생활권 변화가 2건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 2
+          }
+        ],
+        "note": "",
+        "topic": "토지·부동산시장"
+      },
+      "examples": [
+        {
+          "title": "[아유경제_부동산] 2027년 수도권 공공주택 5만6000가구 공급… 올해보다 44% 증가",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WTjNfeUFBbnFKSHJKMUEzajBjYWFmNEdhRzZOZmtRZVRWRi1objEtelBSWkZVallWWW9nLUp1N1NZcUZxRXhiQ25hb294SkNhUGNhRjQ0VHpnVS0yZDdfcmQ5NFZzOXBj?oc=5",
+          "source": "아유경제",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "[AI로 본 부동산] 재건축 뒤에 숨은 청구서…분담금·이자 부담 '눈덩이'",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WNG03a291dWNVeE84NS1Kb3Z6Wkw2Mm9PQldrQTRjN2o0NzJHMVU2eHNDdUI4OEs1NFd4RVdYNVNmXzdYaG9wYnUzT1pXTU9weW8xaUF3Nm0zTTIw?oc=5",
+          "source": "뉴스핌",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "공시지가 2조2천억원대 전국 약 63만 필지 등기 정리 시급",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DVkN5anNyTF8tQld5VmpwR0Zzc1BsTm1YYmtsbE5VR0JoVG1ZbHpWZ2padmJ0bnJyNzh2ZzQ3cTFkdDU2LVhPMU9nSlhTMDk2VnI00gFYQVVfeXFMT1lBTS1pNE5fYzg4SXlObnkyaE9HV0VlSThHaTEwN2tyN2FqNjhNdEVvT01DM1h4X3E4UlBBZ0xjdEVvb1JxWkVPbjU5MUloOGhXZkdvdFRfSw?oc=5",
+          "source": "SBS Biz",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "지하철역 직결 오피스, 공시지가 55% 높아…‘직통 역세권’ 몸값 뛴다",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yM2VqN1lqX0huMTBNcjEyajY0UFRlSTh2dkxSQ2NNVHk3eEtNNHRFbXByWHVLVHZyUE10VkJpVUJVSGROek54T3o3RjdmZkwweUJWSDFhWWZLUQ?oc=5",
+          "source": "한국경제",
+          "date": "2026-11-26"
+        }
+      ]
     }
   ],
   "monthly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 2155,
-      "trend_label": "직전 동일기간보다 714건 증가",
+      "count": 2078,
+      "trend_label": "직전 동일기간보다 629건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -555,8 +555,8 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 1209,
-      "trend_label": "직전 동일기간보다 1건 감소",
+      "count": 1184,
+      "trend_label": "직전 동일기간보다 3건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -603,14 +603,14 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 875,
-      "trend_label": "직전 동일기간보다 38건 감소",
+      "count": 852,
+      "trend_label": "직전 동일기간보다 37건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "정책·제도",
-            "text": "지원 확대·사업 공모 관련 움직임이 7건의 자료에서 반복됐다.",
+            "text": "사업 공모·지원 확대 관련 움직임이 7건의 자료에서 반복됐다.",
             "evidence_count": 7
           },
           {
@@ -651,8 +651,8 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 805,
-      "trend_label": "직전 동일기간보다 121건 감소",
+      "count": 768,
+      "trend_label": "직전 동일기간보다 140건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -704,8 +704,8 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 699,
-      "trend_label": "직전 동일기간보다 60건 증가",
+      "count": 685,
+      "trend_label": "직전 동일기간보다 69건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -752,8 +752,8 @@
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 193,
-      "trend_label": "직전 동일기간보다 23건 감소",
+      "count": 188,
+      "trend_label": "직전 동일기간보다 11건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -805,14 +805,14 @@
     },
     {
       "topic": "토지·부동산시장",
-      "count": 160,
-      "trend_label": "직전 동일기간보다 48건 감소",
+      "count": 148,
+      "trend_label": "직전 동일기간보다 67건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "시장·비용",
-            "text": "지가 변화·분담금·비용 부담 문제가 7건의 자료에서 주요 관심사로 나타났다.",
+            "text": "지가 변화·비용 부담·분담금 문제가 7건의 자료에서 주요 관심사로 나타났다.",
             "evidence_count": 7
           },
           {
@@ -858,8 +858,8 @@
     },
     {
       "topic": "컴팩트시티·미래도시",
-      "count": 122,
-      "trend_label": "직전 동일기간보다 6건 감소",
+      "count": 121,
+      "trend_label": "직전 동일기간보다 1건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -911,8 +911,8 @@
     },
     {
       "topic": "지역소멸·균형발전",
-      "count": 118,
-      "trend_label": "직전 동일기간보다 26건 증가",
+      "count": 117,
+      "trend_label": "직전 동일기간보다 24건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -955,7 +955,7 @@
     {
       "topic": "공업지역·산업단지 제도",
       "count": 75,
-      "trend_label": "직전 동일기간보다 22건 증가",
+      "trend_label": "직전 동일기간보다 23건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -1009,7 +1009,7 @@
   "yearly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 8838,
+      "count": 8850,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1057,7 +1057,7 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 6151,
+      "count": 6153,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1105,7 +1105,7 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 4785,
+      "count": 4790,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1158,14 +1158,14 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 4736,
+      "count": 4743,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "정책·제도",
-            "text": "지원 확대·사업 공모 관련 움직임이 7건의 자료에서 반복됐다.",
+            "text": "사업 공모·지원 확대 관련 움직임이 7건의 자료에서 반복됐다.",
             "evidence_count": 7
           },
           {
@@ -1206,7 +1206,7 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 3118,
+      "count": 3123,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1254,7 +1254,7 @@
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 1191,
+      "count": 1192,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1413,7 +1413,7 @@
     },
     {
       "topic": "지역소멸·균형발전",
-      "count": 561,
+      "count": 562,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
