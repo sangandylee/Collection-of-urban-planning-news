@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-11-29 02:43 KST",
-  "run_started_at": "2026-11-29T02:43:44.708143+09:00",
+  "updated_at": "2026-11-29 12:25 KST",
+  "run_started_at": "2026-11-29T12:25:14.268954+09:00",
   "coverage": {
-    "items": 31536,
+    "items": 31571,
     "oldest": "2025-11-30",
-    "newest": "2026-11-28",
-    "days_covered": 364,
+    "newest": "2026-11-29",
+    "days_covered": 365,
     "complete": true
   },
   "today_counts": {
-    "정책": 0,
+    "정책": 1,
     "법령": 0,
     "연구": 0,
-    "기사": 0
+    "기사": 5
   },
   "period_counts": {
     "weekly": {
-      "정책": 22,
+      "정책": 25,
       "법령": 0,
-      "연구": 40,
-      "기사": 1257
+      "연구": 42,
+      "기사": 1282
     },
     "monthly": {
-      "정책": 102,
+      "정책": 105,
       "법령": 13,
-      "연구": 201,
-      "기사": 5463
+      "연구": 204,
+      "기사": 5492
     },
     "yearly": {
-      "정책": 1353,
+      "정책": 1356,
       "법령": 679,
-      "연구": 1910,
-      "기사": 27594
+      "연구": 1913,
+      "기사": 27623
     }
   },
   "source_status": {
-    "국토교통부": "11건 수집",
-    "서울특별시": "7건 수집",
-    "경기도": "16건 수집",
+    "국토교통부": "13건 수집",
+    "서울특별시": "9건 수집",
+    "경기도": "15건 수집",
     "법령·입법": "9건 수집",
     "연구기관": "51건 수집",
-    "지역연구원": "12건 수집",
-    "언론-도시계획": "18건 수집",
-    "언론-지구단위": "96건 수집",
-    "언론-정비사업": "97건 수집",
-    "언론-주택공급": "37건 수집",
-    "언론-지역정책": "20건 수집",
-    "언론-교통공간": "99건 수집",
+    "지역연구원": "13건 수집",
+    "언론-도시계획": "32건 수집",
+    "언론-지구단위": "94건 수집",
+    "언론-정비사업": "95건 수집",
+    "언론-주택공급": "38건 수집",
+    "언론-지역정책": "14건 수집",
+    "언론-교통공간": "100건 수집",
     "언론-도시재생": "100건 수집",
     "언론-공업지역산업단지": "22건 수집",
     "언론-스마트기후": "6건 수집",
-    "분야:정책": "34건 수집",
-    "분야:연구": "63건 수집",
+    "분야:정책": "37건 수집",
+    "분야:연구": "64건 수집",
     "분야:법령": "9건 수집",
-    "분야:기사": "495건 수집"
+    "분야:기사": "501건 수집"
   },
   "backfill_status": {},
   "municipal_notices": [
@@ -140,10 +140,10 @@
   ],
   "municipal_status": {
     "수원": "수원 지구단위계획 0건, 검색보완 0건 / 수원 기본·도시관리계획 0건, 검색보완 0건",
-    "화성": "화성시 고시공고 2건",
     "고양": "고양시 고시·도시계획 선별 0건, 검색보완 0건",
-    "과천": "과천시 고시공고 0건, 검색보완 0건",
+    "화성": "화성시 고시공고 2건",
     "서울": "서울도시공간포털 결정고시 17건",
+    "과천": "과천시 고시공고 0건, 검색보완 0건",
     "광명": "광명시 고시공고 0건, 검색보완 0건",
     "성남": "성남 지구단위계획 고시·공고 SSLError, 검색보완 0건"
   },
@@ -163,24 +163,24 @@
       "source_type": "공식 정비사업 소식"
     },
     {
-      "id": "98578c12da93ab55",
-      "title": "[기록영상] 청파동1가 97-35 일대 신속통합기획 기록영상",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kYlJvSFJ2RlZCY2VTTzJXaDZaVnl1UnpsM0Z3cV9IWGNRNlY2clFQbTEySGdXUVI3Z0pOcFU2amtxNlhQY3FpNTQxOUQtRzVkWGNwREZ2TS1UQzA4Vjk4?oc=5",
+      "id": "1bb8842d1ece6aea",
+      "title": "[기록영상] 신정4동 922 일대 신속통합기획",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxVDRwYkY5dl9oU1c0WW9JNFlTNnh1Y19BTWVYbkpuZGRZYzgtRFdJdjhTMkszWTNfWjhZa2d3VDNybF9uREpMekh5ZlN6Q2FySVppYUhNZVYtaGRkeWI1V2kzRWZSekJW?oc=5",
       "source": "서울",
       "category": "정비",
-      "date": "2026-11-25",
-      "description": "[기록영상] 청파동1가 97-35 일대 신속통합기획 기록영상 분야별 정보",
+      "date": "2026-11-26",
+      "description": "[기록영상] 신정4동 922 일대 신속통합기획 라이브서울",
       "city": "서울",
       "source_type": "공식 정비사업 소식"
     },
     {
-      "id": "a67a6766bc8f37b7",
-      "title": "[기록영상] 구로동 466 일대 신속통합기획 기록영상",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iTmlJOFJYbnU2YkhlclRCZ2ExdDZIOEZzWTJYeGxlbzRmN18yeHAzSjVfTmR2WHRfZVRKR2J0UkxYMUc5M3RySzhtTXNsOGM4WExHSkNiaXZUbUgzWWRn?oc=5",
+      "id": "f106db2499e07e3e",
+      "title": "[기획영상] 신정4동 922 일대 신속통합기획",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sRm10VEtQNnZ3VjRnQzV3X25IUkZacE9TRHJoY3JlU1RJeHk5LWU5emlNZVFteVBvWU1QWDFyc1d1TVY0NmN3SnFnSXR2Y3c5bjhHbG8xUXRHb0FVTGFTV1ZmQlpTalNV?oc=5",
       "source": "서울",
       "category": "정비",
-      "date": "2026-11-25",
-      "description": "[기록영상] 구로동 466 일대 신속통합기획 기록영상 분야별 정보",
+      "date": "2026-11-26",
+      "description": "[기획영상] 신정4동 922 일대 신속통합기획 라이브서울",
       "city": "서울",
       "source_type": "공식 정비사업 소식"
     }
@@ -191,14 +191,77 @@
     "고양": "0건",
     "화성": "0건",
     "수원": "0건",
-    "서울": "4건",
     "성남": "0건",
-    "광주": "0건",
-    "평택": "0건",
     "과천": "0건",
+    "평택": "0건",
+    "광주": "0건",
+    "서울": "5건",
     "광명": "0건"
   },
   "items": [
+    {
+      "id": "6134f14761003e24",
+      "title": "남원시, 100억원 규모 원도심 상권활성화사업 추진…지역 협력체계 구축",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55NXItZzA4bDZYbDFqWXdQa0oxSGF5eHVXRVhvNC1mRkpkYnZSdXE5X3d0VF9tQWU2R1RWMkp0YmtBQWxrcWtUVHNfTFduc1NybHY1YTZuSm9mMHpHSkxlaGhHdUc3dUYyd19DQVVxVng?oc=5",
+      "source": "신아일보",
+      "category": "기사",
+      "date": "2026-11-29",
+      "description": "남원시, 100억원 규모 원도심 상권활성화사업 추진…지역 협력체계 구축 신아일보"
+    },
+    {
+      "id": "684393768aa61e64",
+      "title": "치솟는 전월세 속 단비 된 서울시 주거비 지원…주거비 부담 큰 출산가구 40% 감소 > 보도자료",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mcDB1Y1J4OTViUmVybzkyYzZ4ZFE2RFBsN1U3bE1kYms2bnZSUDZxZ0syVXA3b0JLcnRNelczVEtob3dfZlN0cGwzamFfRHg2M2NSYUtPNDRTRzFkRFNCblJqT002aTQ?oc=5",
+      "source": "서울특별시",
+      "category": "정책",
+      "date": "2026-11-29",
+      "description": "치솟는 전월세 속 단비 된 서울시 주거비 지원…주거비 부담 큰 출산가구 40% 감소 > 보도자료 | 서울특별시 서울시청"
+    },
+    {
+      "id": "166d81ba3bc76df7",
+      "title": "양주시, 산북 도시재생 4년의 결실…마을특화상품 시음회 개최",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IQjljQjF0ZlVXS2QwTXYwQlJJbk9SajJibTgwa3Z5RDJFSDVCU2ZXWU5HQkIzaGZOT29EZFFoUFIxaUZ6eV9Razc3LTlsV00zbUpnNklwXy1mSXR2MVVOVkhiWjhtYXpSZVpSRU1yLVo?oc=5",
+      "source": "산경일보",
+      "category": "기사",
+      "date": "2026-11-29",
+      "description": "양주시, 산북 도시재생 4년의 결실…마을특화상품 시음회 개최 산경일보"
+    },
+    {
+      "id": "0e46737e715cfe12",
+      "title": "[정비사업탐방] 올림픽선수기자촌 재건축 ‘9218가구’…상가 통합에 제동 걸려",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2cHBnRzNtcnUyZGlERVZaMXlycjhRLUh2V2JTaTg4YXJzcUlmazVaV1FHRm9kMXREQXNSMWF5aDBMU2hodkJpN2tKdlhUSG56UlQ0NmF1RnRraEswSHZ5WldoUzU?oc=5",
+      "source": "매일일보",
+      "category": "기사",
+      "date": "2026-11-29",
+      "description": "[정비사업탐방] 올림픽선수기자촌 재건축 ‘9218가구’…상가 통합에 제동 걸려 매일일보"
+    },
+    {
+      "id": "025ca564d1283e8c",
+      "title": "“골목상권 살리자” 의왕시 포동포동 온누리 페스타 성료",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsWkxFTVprakpLNzBCSllDb1lKeEE3N3ZOUkRsTnAtQmtkaFpLM1k4bXBieGJ5VWd2WDNocmxSNkg1d2xRZ1V0SkVmUGpZNFRqMnpTMFRjUEdVM3dTdzNTUmkzT2h4Rkdmakh2VVBFWQ?oc=5",
+      "source": "기호일보",
+      "category": "기사",
+      "date": "2026-11-29",
+      "description": "“골목상권 살리자” 의왕시 포동포동 온누리 페스타 성료 기호일보"
+    },
+    {
+      "id": "ab25063c5ab47d2b",
+      "title": "“재초환 폐지해야”… 분당 재건축 선도지구 8곳 공동성명",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0k0WG13eWpoOG1lTFdjQW5vVHdDQkJrR0JmWmxfNXNSc2YteUxtUE1TV291YXVySk5tNGxmd3RIeFBZSEV6SFJndllpbUJBQjhjVFZQUm1TeEhnWFlGOGVFdmE0clZZZkRRbXcyOXo0dUN4MWRrOTFjTHpLMFVLSnBxQm9aRjRQMnk5TXltbnVBb3F4blkteNIBrAFBVV95cUxNU1VxZTFwRlRIZVM1TWFhVWM2S0J3US14UUVBNjJJVGJPT2pvN3lfa2kwWFNkNkYzcUI3a2JfTUxsOEo5elIybGZzSmJzUWdXYWgwTVdjVXFyUW1MMGcxU1RaOXdPX3NsMHJMTER1N1VUOE1GM3hCRFQ1NjhKc29wWlYySHNpZ09sTTRXcXZLVFhEZWdHMTZ1NXhSaTVnT1lvU0J5U0NNVHpIbGRQ?oc=5",
+      "source": "Chosunbiz",
+      "category": "기사",
+      "date": "2026-11-29",
+      "description": "“재초환 폐지해야”… 분당 재건축 선도지구 8곳 공동성명 Chosunbiz"
+    },
+    {
+      "id": "40c7763247c8293a",
+      "title": "오금현대아파트 재건축조합 시공자 선정",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yY2RFNzc3eUlmdUxsSHpfS2dhZXpMWTBJSk5KZ2RwZnhZZzJxTnVwSlBmQTBrYWNWSEoyMlQteGRfNXlHTzRqZDFKT0xGazVna3RNSXVyUjNUOHM2T0VnS21UUmFsN3NudVlGRThLSTFUWjg?oc=5",
+      "source": "하우징헤럴드",
+      "category": "기사",
+      "date": "2026-11-28",
+      "description": "오금현대아파트 재건축조합 시공자 선정 하우징헤럴드"
+    },
     {
       "id": "e0cf7fb37a70552c",
       "title": "대전 유성구, 신성·세동1지구 472필지 지적재조사 추진",
@@ -216,6 +279,15 @@
       "category": "기사",
       "date": "2026-11-28",
       "description": "분당 재건축 8곳 \"초과이익환수제 폐지하라\" 코리아리포트"
+    },
+    {
+      "id": "49a3015b92edde68",
+      "title": "남원시, 원도심 상권활성화 협력 네트워크 구축 추진",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wT0k4dHZyRUZLVGZWTWhzZVljTm5CMmdkdnEwTVducEFJTG9sNlk5b1NWOFMwandmQWVKUmMtNmNySC1zT2NJNkpiMXBRUWZ3WTRVazZKR3JQUFlrblpoWWRpUlVHWXZjd1FIZUtn?oc=5",
+      "source": "전국매일신문",
+      "category": "기사",
+      "date": "2026-11-28",
+      "description": "남원시, 원도심 상권활성화 협력 네트워크 구축 추진 전국매일신문"
     },
     {
       "id": "d80cd18f51cc4654",
@@ -261,6 +333,15 @@
       "category": "기사",
       "date": "2026-11-28",
       "description": "분당 재건축 선도지구 8곳 \"재초환 조속 폐지\" 공동성명 연합뉴스"
+    },
+    {
+      "id": "2f5f8db6de536c6a",
+      "title": "라바트시장 \"폐수 재활용해 7년 가뭄 극복…AI 스마트도시 전환\"",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51Rl9UdjF6UEI5T1hPMUVqcDBKeWJSUnBfSmJwLWdyd3d6UGVTUFJNMk1wNlB4YlUtRGoyUVFCXzhURGRjaHN0RWRXYUtMYkdUTHd4MVdfaXctcjdVMjlHX9IBYEFVX3lxTE51Rl9UdjF6UEI5T1hPMUVqcDBKeWJSUnBfSmJwLWdyd3d6UGVTUFJNMk1wNlB4YlUtRGoyUVFCXzhURGRjaHN0RWRXYUtMYkdUTHd4MVdfaXctcjdVMjlHXw?oc=5",
+      "source": "연합뉴스",
+      "category": "기사",
+      "date": "2026-11-28",
+      "description": "라바트시장 \"폐수 재활용해 7년 가뭄 극복…AI 스마트도시 전환\" 연합뉴스"
     },
     {
       "id": "5bd954fa0d418451",
@@ -371,6 +452,15 @@
       "description": "\"공부밀도 올리는 스마트올\"…웅진, 새광고 공개 뉴시스"
     },
     {
+      "id": "629489be343aaf70",
+      "title": "용적률 완화 무산·이주비 대출 지연…민간 정비사업 지원책 '유명무실'",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yR0g4X3NTNFJnRlZUbTVhQ0t3ZGZ6akYwM3hFTUNkYzBnSzduTVdLU0piVUxiQ3lqUmdyWU1PN2RqbUVFalJwTDdVbEx0NjJ4ZXF4b1d0Q1JaaWUt?oc=5",
+      "source": "뉴스핌",
+      "category": "기사",
+      "date": "2026-11-28",
+      "description": "용적률 완화 무산·이주비 대출 지연…민간 정비사업 지원책 '유명무실' 뉴스핌"
+    },
+    {
       "id": "0a21e176232fed48",
       "title": "“용인 골목상권, 축제로 시작된 ‘상권 간 품앗이’를 상생 체계로 키워야”",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mbHJJSUVqTEhxNXQzU0hheU45Ym5HbGhjUUgtSjZ4ME9BakJ2ME5pZG9lLXE4blBOTERzRncxTlRfZlFad3dUTjJXSlh4M005NWRRZGYzbVVGUl93aVdqNkFwZXN2TUV6UjBrWWpoOA?oc=5",
@@ -378,6 +468,15 @@
       "category": "기사",
       "date": "2026-11-28",
       "description": "“용인 골목상권, 축제로 시작된 ‘상권 간 품앗이’를 상생 체계로 키워야” 기호일보"
+    },
+    {
+      "id": "d3586a8a76d8f3ac",
+      "title": "16일 관계기관 합동 철도안전간담회 개최…주요 사고·운행장애 원인 및 개선조치 점검, 노후시설 긴급 보강 및 차량 고장 예방정비 강화, 기존 대책 이행 점검…철도 안전 강화 종합 대책 논의",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4aFBEdjlxN002WXhRMHc1SnJ2OHdPdzQyVE5CYTB2UV9fQkxOY2xnMmNyV1R6ZjdSbjdSOW4tVC1fRW81eGpiTW1CU1lpbDQwYVhjV0l6c1NJdjktTU04d19PamxUYzh5azlDakdaU1ZJRlJIbnBN?oc=5",
+      "source": "국토교통부",
+      "category": "정책",
+      "date": "2026-11-28",
+      "description": "16일 관계기관 합동 철도안전간담회 개최…주요 사고·운행장애 원인 및 개선조치 점검, 노후시설 긴급 보강 및 차량 고장 예방정비 강화, 기존 대책 이행 점검…철도 안전 강화 종합 대책 논의 국토교통부"
     },
     {
       "id": "7499b89e6bc23108",
@@ -443,6 +542,15 @@
       "description": "“골목상권 활력과 온기로 이어지길”…이 대통령, 주문진서 연말 물가 점검 강원도민일보"
     },
     {
+      "id": "9b5d15c398f71ad0",
+      "title": "[KHARN칸] auri, 돌봄정책·도시재생 연계방안 모색",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jdThrYmJ6U2VQdGJNekFoT0FvbUQ0V2MxVnJ5YmdWakR1OHkwVy0wUDlnRGtRMGR5LU5HWlZBbERqejBneDdTdzZNUFRjd1QxM0xlazNn?oc=5",
+      "source": "kharn.kr",
+      "category": "기사",
+      "date": "2026-11-28",
+      "description": "[KHARN칸] auri, 돌봄정책·도시재생 연계방안 모색 kharn.kr"
+    },
+    {
       "id": "666dfac5d5022eeb",
       "title": "호치민시는 지하철역 인근에 사회주택을 약 20만 채 정도 증설하는 것을 목표로 하고 있습니다.",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzYtTVp0QmladmhBV3M1NF9uMmY4LTkzVXp2MTdIVElKZ0hOOUFuQmM0Z19UR1JiM0Nua2w0T3Frem9tZ0hJbFA5M2hxWHJCeENWUFlmZDd1TC15THE3QlpxcUFUeTBQMWFOUmZOTnBHWHRUVXY1UUhuTU5aQnljUF9LOWR3T1hKelRmVVRCTktTMHpLUmc?oc=5",
@@ -468,6 +576,15 @@
       "category": "기사",
       "date": "2026-11-28",
       "description": "강릉 주문진 방문한 이재명 대통령, “강원 새로운 성장동력, 골목상권 이어지길” > 뉴스데스크 MBC 강원영동"
+    },
+    {
+      "id": "76a492a96843e6a8",
+      "title": "도시재생의 새로운 과제",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3JJdXBkaG9zSGFCQWpjNHItVTBSZ1Q0eUZkcTlZeDhLTjBORnpEVVVvbVJTMzh4b05hWnJ2YXIyc0paZlhVbkNMeGRpbjRaUndDWU50SkJueFRPakxLWFl6QURQajV2dDNBaTZQdTJwUkJWZk1sN004OVFWNlNvazN3ZmFFRmFKVU85ZVZIaUFsVHFjQ1dV?oc=5",
+      "source": "KDI 경제교육정보센터",
+      "category": "기사",
+      "date": "2026-11-28",
+      "description": "도시재생의 새로운 과제 KDI 경제교육정보센터"
     },
     {
       "id": "c43d9019f2ccdcee",
@@ -938,6 +1055,24 @@
       "description": "소규모 정비사업 임대주택 헐값 매각 속앓이 “공공이 너무 싸게 인수”… 하우징헤럴드"
     },
     {
+      "id": "cbca9da5b41b73a8",
+      "title": "사직3구역 재개발정비사업 임대주택 포괄양수자 선정",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hSTFNMWJ4YWxwWDRhQ1ZJb2FJSmt4WmpRamxQbnEwR2hVQ09RT29hd2JtM1ktUlRCMVI3OHdDSFk3UFRNZGxsUXlXcFdDWDMzTlRnX2xaZ0FrbjJvRkVCMzdSejZDcWdLV1Q3dHpjdG51Q00?oc=5",
+      "source": "하우징헤럴드",
+      "category": "기사",
+      "date": "2026-11-27",
+      "description": "사직3구역 재개발정비사업 임대주택 포괄양수자 선정 하우징헤럴드"
+    },
+    {
+      "id": "5a8f1f5ae7b16a63",
+      "title": "도곡개포한신아파트 재건축정비사업 풍동실험 업무용역 선정",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93eEtzbkpLcmdDN1lsazZ3empjOTViY0FyRlhqdU1IUloxS3hqdWhBdHoyYm1PamtiTHZIUmpzcHN1SUhRbXgyWUliQmx6TXY2RzBMMWJzWDFUbVF6TnU0OGlPLUVVSGF2RVV1dW1id0R5cms?oc=5",
+      "source": "하우징헤럴드",
+      "category": "기사",
+      "date": "2026-11-27",
+      "description": "도곡개포한신아파트 재건축정비사업 풍동실험 업무용역 선정 하우징헤럴드"
+    },
+    {
       "id": "101db5ec341b03b0",
       "title": "최현덕 시장, 마을호텔 수익 지역사회 환원에 주목…남양주 원도심 활성화 구상",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tbmdVTldVVmp0ZmhhdnNKVjdFT3FQNDc1Z3RBQndaLXgxM0JqdklFajM0M0Eyb25BM3hxdlZFNFpvLWtBT3BWTUduWk53SUJLQ3NfYm9jVHBOVUlvWi1BQzJGaFFpbXhwYTFERtIBbEFVX3lxTE5tbmdVTldVVmp0ZmhhdnNKVjdFT3FQNDc1Z3RBQndaLXgxM0JqdklFajM0M0Eyb25BM3hxdlZFNFpvLWtBT3BWTUduWk53SUJLQ3NfYm9jVHBOVUlvWi1BQzJGaFFpbXhwYTFERg?oc=5",
@@ -963,6 +1098,15 @@
       "category": "기사",
       "date": "2026-11-27",
       "description": "'세종~청주공항 20분 시대 열리나'…행정수도 광역교통망 대폭 확충 티제이비"
+    },
+    {
+      "id": "cf1e09b15b08350b",
+      "title": "밀도, 크리스마스 전통 마지팬 ‘슈톨렌’",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uQVJmMlVJUU83RjUzd2FRdXg5azMxZmh5MGRxV0Y3ZWh2SllqaWVaQTFqOXY1NTg3bDR0Y1d6eVZSVUNyS2N0Y012ZlJ1eUNNQXRpcnh6S0NTZERFVDMzX1FR0gFaQVVfeXFMTWhrQWx2YnlkNjdHODM1R3RzUFRfNjd3aHUzTXprRGNSYzFlTS1kdW40eTNNa1RyTWQ0c256NmNFNk9vZnFVVzRYNTVIUFNudUtIUTBVd19CVHRR?oc=5",
+      "source": "쿡앤셰프",
+      "category": "기사",
+      "date": "2026-11-27",
+      "description": "밀도, 크리스마스 전통 마지팬 ‘슈톨렌’ 쿡앤셰프"
     },
     {
       "id": "dbe0d29b9929e0e2",
@@ -1062,6 +1206,15 @@
       "category": "기사",
       "date": "2026-11-27",
       "description": "식빵 맛집 '밀도', 크리스마스 슈톨렌 출시…폴 바셋까지 판매 확대 전자신문"
+    },
+    {
+      "id": "54e9b7803d4d6869",
+      "title": "[국가AI전략위원회 지역특위] 5극·3특 시대, 지역 AX와 K-AI 도시를 잇다",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pRWJwelRrTWlCc1JKaW1GMF94UkNTRXZiclprWXVOOFF6UUVHUFlxNkh2RTBkM1hPMjdUZ1F1T2tHRkY5SEtfVHE3a2hSZw?oc=5",
+      "source": "전자신문",
+      "category": "기사",
+      "date": "2026-11-27",
+      "description": "[국가AI전략위원회 지역특위] 5극·3특 시대, 지역 AX와 K-AI 도시를 잇다 전자신문"
     },
     {
       "id": "066e76f1ba55293a",
@@ -1188,6 +1341,15 @@
       "category": "기사",
       "date": "2026-11-27",
       "description": "광주경실련 \"도시철도 2호선 1.5조 증액…주민감사 청구\" 연합뉴스"
+    },
+    {
+      "id": "7d1d7da718c485ec",
+      "title": "목포시, 특별시의원과 통합지원금 확보 공동 대응…지역균형발전 재원 배분 촉구",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44bGlZVzZnWjhqNk9tRnBzU19xaEFOYnk5dU5Hc19PMDNHdVpBcnF2OTFCV1NSU0haaTdLaVhWaWQ5blc1SWZjZy1ZRmdjOVdsOEpVV19kY1BLUQ?oc=5",
+      "source": "여성종합뉴스",
+      "category": "기사",
+      "date": "2026-11-27",
+      "description": "목포시, 특별시의원과 통합지원금 확보 공동 대응…지역균형발전 재원 배분 촉구 여성종합뉴스"
     },
     {
       "id": "bb67cd4ab2e70831",
@@ -1478,6 +1640,15 @@
       "description": "'쓰레기 골목'에 '빈집 방치'…재개발 구역 '슬럼화' 우려 부산경남대표방송 KNN 뉴스"
     },
     {
+      "id": "aa271aea537721dc",
+      "title": "수도권 공공주택 5.6만호 공급…숫자 늘렸지만 ‘실제 입주’까지 갈 길 멀다",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16TE01UUN3Z2RMTXpaNWwwWk5zNV9tZjd5Z2xuckNGYXBvZ1FvR1NLLWRRck56RFVWWmVWaU54dENlek1TQ3c0TllQZDBpbGlfWTV2cHBmbmpkc3hIcHpVdDdLbmM4azJhbVHSAW5BVV95cUxNV1pHLUpYQVJfQ0JGbjJKeFNxemtxWjM1NEVJWHppUHFVWkJKOVlzazVUUEwtTXlUVXU4YjJkV01aR0VqVW5ERnUtbUplZzFLdExVYUZJelBfMTJLNXhuMVJmekZzYmk2OW9zeHdjZw?oc=5",
+      "source": "보건환경신문",
+      "category": "기사",
+      "date": "2026-11-27",
+      "description": "수도권 공공주택 5.6만호 공급…숫자 늘렸지만 ‘실제 입주’까지 갈 길 멀다 보건환경신문"
+    },
+    {
       "id": "4bdd571bbc1c65ba",
       "title": "매일유업 관계사 베이커리 브랜드 '밀도', 크리스마스 한정 '슈톨렌' 출시",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13SWF2WmpUUTJBZFJjWFh5eDF2ZHp2R1pTa3p4aS02UkpVYW5XcEc1YzVDTXhVMTlOQVRnN2lPZ3pIVmxta3RmN1dneVRVT09MRGZtQmpSR1pnNHV1OWlrcmFnSHM?oc=5",
@@ -1685,6 +1856,15 @@
       "description": "\"전통시장 넘어 골목상권까지 활력 불어넣는다\"…순창군, 제1호 골목형상점가 지정 더펜뉴스"
     },
     {
+      "id": "7ee168ecc1e8382e",
+      "title": "송형곤 의장 “고흥~세종 고속도로, 지방소멸 막고 대한민국 새 성장축 열어야”",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1meElOQWdvaUJ4MGtadHc4RjF0UGZYa0wyWEttb3Jia0dPVms2bUVCWEFwLS0xa2hBNmFPcXF3TGhGYUp4eHYzLThsVzM4LXRPTnVTSmhyY05LV2o2Zjgxd3Z1a0xhS21OT2JnZlI3VUQ1YWNET25ENi1wRFBmdw?oc=5",
+      "source": "더파워",
+      "category": "기사",
+      "date": "2026-11-27",
+      "description": "송형곤 의장 “고흥~세종 고속도로, 지방소멸 막고 대한민국 새 성장축 열어야” 더파워"
+    },
+    {
       "id": "738f2221f553079c",
       "title": "경남도의회, 창원권 도시경쟁력 강화 위한 4대 공간 재창출 전략 제시",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZRXMyMDRreVRzNzBrcldrU3RhYkVWNkx0YktFeGJwMnJNeVRXUEF1Z1lHU1FkTUNtQk9pRE1wZEFPbzkzcU9QdUh2dkF0cEs5TUkzWksxTUw0dDNud3dOTVRVVk1RWE5u?oc=5",
@@ -1818,186 +1998,6 @@
       "category": "기사",
       "date": "2026-11-27",
       "description": "부산 북구, 지역 특색 살린 도시재생 빛났다…부산시 평가 최우수 뉴스1"
-    },
-    {
-      "id": "1cc833367d248980",
-      "title": "아산 풍기역지구 도시개발 본격화…4339세대 역세권 조성",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HNS1DLUliQ3o1d3dnRnpjWEUwNEdSYXlETGxDcEFHcjZDSW1rQkpNRldBOFpPbFRfcDFRZkxwS1NkSXNxeVlfNW1TUTVzVzZDcVlFRnZTYnpqTGhvdGZ5RktaZGZka0hueFRwMlRsc0xfT1ZOczZYRE9R0gF_QVVfeXFMUFZtMGtuOUxKeXg5bHoxUWZyR253dnM5SGZUWHE1d0k0bl9mdTh0OHlxa1E4dEZyREozRFBsemQwdWU1OFlDN2RYa2Iwa3REcjN3b0NuVjZFNFJhUWs3cm8wR0xiVklWOVdhNWtHWmNoNndZRWRIVDVsTHRTSHZqYw?oc=5",
-      "source": "뉴데일리 충청세종",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "아산 풍기역지구 도시개발 본격화…4339세대 역세권 조성 뉴데일리 충청세종"
-    },
-    {
-      "id": "f3b999f745ffc5d2",
-      "title": "천안시, 12월 천안사랑카드 혜택 확대…연말 지역상권 활성화",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hQWFxMkxzcV9YUzlsaE5wNUxPU281MlhmNkg1U3h1MUwwLWlzSHNPSWNQSVNBcnlmTldBT1R2NWVza3FLLWZ4OFdCYmFfV0U4YjdRdGF3c3ExVlQ5bG5PdU01SnJMdUR5bXplRQ?oc=5",
-      "source": "농수축산신문",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "천안시, 12월 천안사랑카드 혜택 확대…연말 지역상권 활성화 농수축산신문"
-    },
-    {
-      "id": "be2964597df9e537",
-      "title": "성호전자, UAM 필름콘덴서 시장 진입…전기차 공급도 확대",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5STFpJbnlTOXRSallyR3FzVE1RZ2dIOFdnWmJ6OWI1RVR4V2NaaGdxYmtuZmt5TVVkNklKMFFTTVh0cGZTaWtxa1NwM0VzSG9NRG5HWDVJaHRhZGlOVUw0VWhqM2w4MkU?oc=5",
-      "source": "녹색경제신문",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "성호전자, UAM 필름콘덴서 시장 진입…전기차 공급도 확대 녹색경제신문"
-    },
-    {
-      "id": "4588c06bc9ffb904",
-      "title": "'수원 팔달구 이곳을 주목하라!' - 10개 행정동 잠재력 순위 — GTX-C·신분당선이 통과하는 동과 비켜가는 동, 얼마나 차이나게 될까?",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZRlZKMGxYU1RueGQ1Tm1UTjJiMDQtSW9jYUFBSDlVbnJVV2czSV9DZFN0c3pQWWo2V2M0OXZ5NW03Sm5rbW1INFFMQUpxZEx5NXJDRWtJTzQxYVVUclFkbE5CNVhMa1ZjbzNtSGNUdGJHYnlydWt5ajNkNUQ?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "'수원 팔달구 이곳을 주목하라!' - 10개 행정동 잠재력 순위 — GTX-C·신분당선이 통과하는 동과 비켜가는 동, 얼마나 차이나게 될까? 네이버 프리미엄콘텐츠"
-    },
-    {
-      "id": "662a7c0df972608a",
-      "title": "안양 관양동 수촌마을 A블록 재개발사업 '속도'",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qcE9CcDh0RTZnRF9mcU9lUTdpSjY4dnhUNWVNWEM3Mk4ybmpqdlBabkhIWWlzd2JBRW1LeUVtRmktS1BhZEFKZjUzU1lJX0I4T29tR0NKQlZyQjdubnR2bkFLU2swWXlnRFEtUmVmYw?oc=5",
-      "source": "기호일보",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "안양 관양동 수촌마을 A블록 재개발사업 '속도' 기호일보"
-    },
-    {
-      "id": "48d8ebec487be109",
-      "title": "양주 샘내마을의 4년…도시재생 그다음을 준비하다",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zYS16eEstLTl2QnZPcGFpRkQ4RVB5WVRFbGIyNjNGZS16LUQyOFd0eWlxRFRyeGFzYVc1aFp2Zlh5ckJMY25hUXY5NFNHLUxXZS1hR0Fza1JyeFRSTmdMZUwyQWZtQ1RXUkkwdWlFMA?oc=5",
-      "source": "기호일보",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "양주 샘내마을의 4년…도시재생 그다음을 준비하다 기호일보"
-    },
-    {
-      "id": "e97c0da0400e4dab",
-      "title": "유신, 하노이 도시철도 5개 노선 설계 용역 수주",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmhEMU1vTEZKLUhFb2dOY09JQWtBYjE0REt1RnM5MWhrMmJIQXpmOG1fOElhRlJyLThsa2o1LTdWZkZDTE9SWmNWMXBMdy1MczRidEw1NTJHRlY0eW56ZFJDTVBOREhzeHdqNUw2aTcyQVZqNVpkQ0pSQVoxSFZ0Mno5d1hTd0RF?oc=5",
-      "source": "글로벌이코노믹",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "유신, 하노이 도시철도 5개 노선 설계 용역 수주 글로벌이코노믹"
-    },
-    {
-      "id": "a5cf023519294501",
-      "title": "최현덕 남양주시장, 경주 ‘행복황촌’서 원도심 활성화 해법 찾다",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSHN1bHZOMWFuaFMwaE9JOGdoM194ZUJmWlh1NExWcndzYTUxQk5sNWxpY2syWkxsbWJDRFozdU80ZllmaEZ0WEpNMTEyWklTQ1JJUzk2V2JCc3JoWUJ6V3BfZnRrdXpoUmVZY0FUN2NndlZDcXA3X0VJRkxPRGhzUldmdkE0RDByTEFv?oc=5",
-      "source": "글로벌이코노믹",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "최현덕 남양주시장, 경주 ‘행복황촌’서 원도심 활성화 해법 찾다 글로벌이코노믹"
-    },
-    {
-      "id": "90fa7de71d07e3cd",
-      "title": "동작구, 이수미로 골목상권 축제 개최",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vNmJrTG5vRXJDSVotYjVyRlU0cXhMd3VfMmQ3a2JuVGdTNkt5Wmo2bkdnUGFjMHE0N1d3U3Q0U3RtbmF4eklnb29hb1QyandEMWVpOGlMMWttTUsyV2QySEZQc3R3eEZtazE0SjNWdFp2U2Vw?oc=5",
-      "source": "글로벌뉴스통신GNA",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "동작구, 이수미로 골목상권 축제 개최 글로벌뉴스통신GNA"
-    },
-    {
-      "id": "094a568b854b1070",
-      "title": "건축공간연구원, ‘제11차 건축도시정책연구네트워크’ 개최… 통합돌봄과 도시재생 연계 방안 모색",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DbXFHRFNFaTdwam5PUl83Njc1NHgzcUxMU25rcmxsbTlVUTl1TXprTjg4Y3FVR0YwYWVyRWxTTEFiRDRVQ1RfOU9RS05FRlZSQm96UGlOanVJMTRJaUFqVXJyOA?oc=5",
-      "source": "국토일보",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "건축공간연구원, ‘제11차 건축도시정책연구네트워크’ 개최… 통합돌봄과 도시재생 연계 방안 모색 국토일보"
-    },
-    {
-      "id": "2397f8a43a28991b",
-      "title": "국토용어사전",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU0FJQzBvckhZcnlvampkdENPYXRjOHFvcXlXWnNMSW43dVB5QkhxSmJnWkdWSEJCSEZDejdyN1VaNnBiWEZYd3JMbWozYUhSSktIUVdtV2Y2aVBnbkJ6cXRwcC11TlFHYmdGMlZiWW8wWThsYUFiMlQtNzZpUUN2UHk3WmJZSkI0TE1DWWZn?oc=5",
-      "source": "국토연구원",
-      "category": "연구",
-      "date": "2026-11-27",
-      "description": "국토용어사전 국토연구원"
-    },
-    {
-      "id": "ec324b152f6d54e3",
-      "title": "부산진구, 부산시 도시재생사업 추진평가 4년 연속 최우수상 수상",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYnNfdE9CdjFSVF9YQm5uWXMya2kycU1Id2JwN3BKMmlrYkRWdGRxM1l6ZjFVSENJQ3ZnQVplZnBmS0R3UmN5eVVJSTJ1X3dCRlB1dkRjT3hrZEI4WmM3LXlya3BDT3Qxek1VSnZLcU93SnNJUnoxTmRGNmEtUm9TMjVESmxqVUxpWTVITVI5X19FUk0?oc=5",
-      "source": "국제신문",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "부산진구, 부산시 도시재생사업 추진평가 4년 연속 최우수상 수상 국제신문"
-    },
-    {
-      "id": "4861fb80cb947373",
-      "title": "부산 북구, 부산광역시 2026년도 도시재생사업 평가 ‘최우수기관’ 선정",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcXdNM2NSaXAzMl9WUG90WkRZcGRpVEJzeU1jQjhYLTU5TVN0YlVsbHV1bXRKNDZJa3oxWHoxSmNXcF9lck9zMmx5ZkxnbTlRS2E5OFFESU1tdnowY3BjVU8zMUo2WG0zb1VGbVgwaHB1Z2hfcl9FcFdrZ2RFOWdKUnh6N25NdEFtSENEY1NR?oc=5",
-      "source": "국제신문",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "부산 북구, 부산광역시 2026년도 도시재생사업 평가 ‘최우수기관’ 선정 국제신문"
-    },
-    {
-      "id": "adb4010c413357ec",
-      "title": "서울시, 금천구 문성·정심·시흥 생활권중심 지구단위계획 재정비(안)“수정가결”",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vQ0NZcEo5R2oxTlBRZ1BISTluNVVaeEhEanVrYzY4b09YamZjOUlBMGsxWkhDT0hnZEtFMW9UbENEbjVkN1QyOHJSdUJBVGNFdnBYNGpqUmVtZHJ4R2xRZjhSZkrSAWdBVV95cUxOelY3RzBjYnJETEJ6RHIxVmlGb0ZkLWdGR013dzBZM2l1c0IzYzd2Q3ktLVR0eFpvc3FlNE5vcjFPV3M0RE53VzVSWHZhWkFHUkhydmoyRWtnYnFKS2ZDWVQ5WFgycHZv?oc=5",
-      "source": "국민기자뉴스",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "서울시, 금천구 문성·정심·시흥 생활권중심 지구단위계획 재정비(안)“수정가결” 국민기자뉴스"
-    },
-    {
-      "id": "5d03e36643e65ace",
-      "title": "용산전자상가 특별계획구역8, 공공기여 확대로 균형발전재원 추가 확보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LTmFyNFVkSnp6bDFTVVI1YWc2anoyNVZhWUhwbG9CRFVNNHE0bnhSOFJBY0tYYTZfcU1JVGZBNzluWmhFeGtGRWpKbzF2TTdiU1NTY1M2TDBqSHNKTTAwQmhqUEpmLUXSAWdBVV95cUxPS05hcjRVZEp6emwxU1VSNWFnNmp6MjVWYVlIcGxvQkRVTTRxNG54UjhSQWNLWGE2X3FNSVRmQTc5blpoRXhrRkVqSm8xdk03YlNTU2NTNkwwakhzSk0wMEJoalBKZi1F?oc=5",
-      "source": "국민기자뉴스",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "용산전자상가 특별계획구역8, 공공기여 확대로 균형발전재원 추가 확보 국민기자뉴스"
-    },
-    {
-      "id": "608e2c35c9355bf0",
-      "title": "파노라마 워크 기부채납, 내년으로 미룬다",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NU3A3bThvZGxVbHhJbU9XcEVyNnhqUG95UGE2dGY2cXlpX2xCdUVIMXNSb0Y5T0pITXpZLXRPcnExT053a190d2FtWnNPVjk1MjNuaWJ3Mm9rcDRhd0t1eUZqWHptQ1k?oc=5",
-      "source": "광양뉴스",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "파노라마 워크 기부채납, 내년으로 미룬다 광양뉴스"
-    },
-    {
-      "id": "9d97bc02284e5049",
-      "title": "최미정 시의원, 도시재생 운영 실태 '쓴소리' ··· 주민 자생력 강화 촉구",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LTmRRTkFzbUVBaVBEWllIQ0QxZUxnaVRuc0VNcjBDbjhPUktqVE9pb3l3bkpXMlhQVl9pOWZsbTJBYkRmMDVqVFl4NWswSENKZC14bFFBQ2htbjVqekx0M2txN2Zsc2s5TjVz0gFuQVVfeXFMUDgzczBORV9La3dJc3lRNXJFMWp3RzN5Vkp0SEVQOHFSZVZ2UklrVlNyVUFObzlvUnFIdmhNZWF6NW5wTE5rb095R1dnV2lhQTV0TTJSNU01SzVBYnNlWXB3YkJCbXZ1anoxVjdZZ3c?oc=5",
-      "source": "광명포스트",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "최미정 시의원, 도시재생 운영 실태 '쓴소리' ··· 주민 자생력 강화 촉구 광명포스트"
-    },
-    {
-      "id": "0231d90079dff077",
-      "title": "계룡 빈집 5년간 손본다…‘철거·재생’ 투트랙",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTWUFZRnZpa1RfNkl2endKMkVVaXdMSE9tSEQ5MW9BR1M2S1JVVmdHUHpSbG9ocVJhemJmdDRGbDZfYzBsZUtXLTFSUmxuNmR3N2dYb09ZNUFzSzRQa2xiVmpTNlNZbUd4ZFhXSg?oc=5",
-      "source": "공뉴스",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "계룡 빈집 5년간 손본다…‘철거·재생’ 투트랙 공뉴스"
-    },
-    {
-      "id": "595a0e290cd511b6",
-      "title": "황학동 만물시장 일대 大변신…최고 100m 통합개발",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95QjRmMk5zaUI3S1RBS3ZseXpNTFlUNHhldmN2LUR4ckJjbGZkazg5aXdyQ2pnalZ4OFh6X001WVRtYXBRbzlHSmMtVWJGaGhId0NJ?oc=5",
-      "source": "경제타임스",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "황학동 만물시장 일대 大변신…최고 100m 통합개발 경제타임스"
-    },
-    {
-      "id": "39c6265cd8be5dca",
-      "title": "남양주시, 한국능률협회 최고 경영자 조찬회서 왕숙 도시첨단산업단지 투자 유치 나서",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4RVpRenNySWtIRWd3RldQMUd4dTl1ajNuNXh4Y3NyYU44QjVyaFdsNjlUWkZxazhnUkpBV3JkaXZTaHMtMEpHM2tMMUowT0N1UWtPTVdiUmxtU2lDdE5sN013MG5XczQ?oc=5",
-      "source": "경인신문",
-      "category": "기사",
-      "date": "2026-11-27",
-      "description": "남양주시, 한국능률협회 최고 경영자 조찬회서 왕숙 도시첨단산업단지 투자 유치 나서 경인신문"
     }
   ]
 }
