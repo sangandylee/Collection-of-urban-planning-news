@@ -1,62 +1,66 @@
 {
-  "updated_at": "2026-12-03 20:56 KST",
-  "run_started_at": "2026-12-03T20:56:39.490233+09:00",
+  "updated_at": "2026-12-04 06:56 KST",
+  "run_started_at": "2026-12-04T06:56:08.152195+09:00",
   "coverage": {
-    "items": 32730,
-    "oldest": "2025-12-04",
+    "items": 32705,
+    "oldest": "2025-12-05",
     "newest": "2026-12-03",
-    "days_covered": 365,
+    "days_covered": 364,
     "complete": true
   },
   "today_counts": {
-    "정책": 4,
+    "정책": 0,
     "법령": 0,
-    "연구": 6,
-    "기사": 179
+    "연구": 0,
+    "기사": 0
   },
   "period_counts": {
     "weekly": {
-      "정책": 38,
-      "법령": 8,
-      "연구": 54,
-      "기사": 1254
+      "정책": 34,
+      "법령": 7,
+      "연구": 43,
+      "기사": 1037
     },
     "monthly": {
-      "정책": 126,
+      "정책": 120,
       "법령": 21,
-      "연구": 246,
-      "기사": 5909
+      "연구": 223,
+      "기사": 5659
     },
     "yearly": {
       "정책": 1386,
-      "법령": 684,
-      "연구": 1962,
-      "기사": 28698
+      "법령": 682,
+      "연구": 1946,
+      "기사": 28691
     }
   },
   "source_status": {
-    "국토교통부": "18건 수집",
-    "서울특별시": "2건 수집",
-    "경기도": "15건 수집",
-    "법령·입법": "13건 수집",
-    "연구기관": "41건 수집",
-    "지역연구원": "17건 수집",
-    "언론-도시계획": "12건 수집",
-    "언론-지구단위": "81건 수집",
-    "언론-정비사업": "99건 수집",
-    "언론-주택공급": "26건 수집",
-    "언론-지역정책": "8건 수집",
-    "언론-교통공간": "100건 수집",
-    "언론-도시재생": "100건 수집",
-    "언론-공업지역산업단지": "97건 수집",
-    "언론-스마트기후": "7건 수집",
-    "분야:정책": "35건 수집",
-    "분야:연구": "58건 수집",
-    "분야:법령": "13건 수집",
-    "분야:기사": "530건 수집"
+    "국토교통부": "수집 실패 1회",
+    "서울특별시": "수집 실패 1회",
+    "경기도": "수집 실패 1회",
+    "법령·입법": "수집 실패 1회",
+    "연구기관": "수집 실패 1회",
+    "지역연구원": "수집 실패 1회",
+    "언론-도시계획": "수집 실패 1회",
+    "언론-지구단위": "수집 실패 1회",
+    "언론-정비사업": "수집 실패 1회",
+    "언론-주택공급": "수집 실패 1회",
+    "언론-지역정책": "수집 실패 1회",
+    "언론-교통공간": "수집 실패 1회",
+    "언론-도시재생": "수집 실패 1회",
+    "언론-공업지역산업단지": "수집 실패 1회",
+    "언론-스마트기후": "수집 실패 1회"
   },
   "backfill_status": {},
   "municipal_notices": [
+    {
+      "city": "화성",
+      "title": "도시관리계획(시설:도로) 결정(경미한 변경) 및 실시계획(변경) 고시 [기안도시계획도로 소로2-4호선 개설공사]",
+      "url": "https://www.hscity.go.kr/www/gosi/BD_notice.do?q_currPage=1&q_rowPerPage=50",
+      "eum_url": "https://www.eum.go.kr/web/gs/gv/gvGosiList.jsp?startdt=2026-12-02&enddt=2026-12-06&zonenm=%EB%8F%84%EC%8B%9C%EA%B4%80%EB%A6%AC%EA%B3%84%ED%9A%8D%28%EC%8B%9C%EC%84%A4%3A%EB%8F%84%EB%A1%9C%29+%EA%B2%B0%EC%A0%95%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%29+%EB%B0%8F+%EC%8B%A4%EC%8B%9C%EA%B3%84%ED%9A%8D%28%EB%B3%80%EA%B2%BD%29+%EA%B3%A0%EC%8B%9C+%5B%EA%B8%B0%EC%95%88%EB%8F%84%EC%8B%9C%EA%B3%84%ED%9A%8D%EB%8F%84%EB%A1%9C+%EC%86%8C%EB%A1%9C2-4%ED%98%B8%EC%84%A0+%EA%B0%9C%EC%84%A4%EA%B3%B5%EC%82%AC%5D&pageNo=1",
+      "date": "2026-12-04",
+      "source_type": "화성시 고시공고"
+    },
     {
       "city": "화성",
       "title": "화성 도시관리계획[시설:공공청사] 결정 및 지형도면 고시 [마도 화학구조119안전센터 건립사업]",
@@ -91,9 +95,9 @@
     },
     {
       "city": "광명",
-      "title": "광명시흥 공공주택지구 수용재결신청서 열람공고(1차, 26수용1090)",
+      "title": "광명제9R구역 주택재개발정비사업 사업시행(경미한)변경인가 고시",
       "url": "https://www.gm.go.kr/pt/user/nftcBbs/BD_selectNftcBbsList.do?q_nftcBbsCode=1001",
-      "eum_url": "https://www.eum.go.kr/web/gs/gv/gvGosiList.jsp?startdt=2026-12-01&enddt=2026-12-05&zonenm=%EA%B4%91%EB%AA%85%EC%8B%9C%ED%9D%A5+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%A7%80%EA%B5%AC+%EC%88%98%EC%9A%A9%EC%9E%AC%EA%B2%B0%EC%8B%A0%EC%B2%AD%EC%84%9C+%EC%97%B4%EB%9E%8C%EA%B3%B5%EA%B3%A0%281%EC%B0%A8%2C+26%EC%88%98%EC%9A%A91090%29&pageNo=1",
+      "eum_url": "https://www.eum.go.kr/web/gs/gv/gvGosiList.jsp?startdt=2026-12-01&enddt=2026-12-05&zonenm=%EA%B4%91%EB%AA%85%EC%A0%9C9R%EA%B5%AC%EC%97%AD+%EC%A3%BC%ED%83%9D%EC%9E%AC%EA%B0%9C%EB%B0%9C%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85+%EC%82%AC%EC%97%85%EC%8B%9C%ED%96%89%28%EA%B2%BD%EB%AF%B8%ED%95%9C%29%EB%B3%80%EA%B2%BD%EC%9D%B8%EA%B0%80+%EA%B3%A0%EC%8B%9C&pageNo=1",
       "date": "2026-12-03",
       "source_type": "광명시 고시공고"
     },
@@ -147,64 +151,30 @@
     }
   ],
   "municipal_status": {
-    "수원": "수원 기본·도시관리계획 0건, 검색보완 0건 / 수원 지구단위계획 0건, 검색보완 0건",
-    "고양": "고양시 고시·도시계획 선별 0건, 검색보완 0건",
-    "화성": "화성시 고시공고 2건",
     "서울": "서울도시공간포털 결정고시 26건",
-    "과천": "과천시 고시공고 0건, 검색보완 0건",
+    "화성": "화성시 고시공고 3건",
     "광명": "광명시 고시공고 1건",
-    "성남": "성남 지구단위계획 고시·공고 SSLError, 검색보완 0건"
+    "과천": "과천시 고시공고 0건, 검색보완 RetryError",
+    "수원": "수원 지구단위계획 0건, 검색보완 RetryError / 수원 기본·도시관리계획 0건, 검색보완 RetryError",
+    "고양": "고양시 고시·도시계획 선별 0건, 검색보완 RetryError",
+    "성남": "성남 지구단위계획 고시·공고 SSLError, 검색보완 RetryError"
   },
   "seoul_housing_news": [],
-  "seoul_housing_status": "공식 목록 0건, 검색보완 0건",
+  "seoul_housing_status": "공식 목록 0건, 검색보완 RetryError",
   "seoul_housing_link": "https://housing.seoul.go.kr/site/main/tvReportedInfo/list?cp=2&pageSize=5",
-  "maintenance_updates": [
-    {
-      "id": "175bb321e2e8e1d9",
-      "title": "성현동 1021일대 모아타운 3구역 가로주택정비사업",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXE2Q3FvZUFNNGpMUXlIWnAxdUhwelFJemwwSGlyOWNCOGllc2c4cFlraWtaY1pGSUZVbGs5WGRzSDVWRDN4V0xBdGdUUkR5ZmVGMXVEZDd4WFBycU9Ob1A5RlA1NWIzR3NBRVZnTGVLN0diUjlnX3dJNkxRX0puaUY4TzBFUmk3UGhOaEliZ240U3FLeDBfazRLZHdNQ0FidkdwNUtPYVRVbnBpam9zSlhKTzg4ZGpSb0E?oc=5",
-      "source": "서울",
-      "category": "정비",
-      "date": "2026-12-02",
-      "description": "성현동 1021일대 모아타운 3구역 가로주택정비사업 정비사업 정보몽땅",
-      "city": "서울",
-      "source_type": "공식 정비사업 소식"
-    },
-    {
-      "id": "df96c7053ce0b19e",
-      "title": "아현1구역 공공재개발사업",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUF9vSFNYbTZNRXhTT2ZfWnFtOWJ3ejdtMWZPNVJNenVGX0ZId3VqLVFvb2ZSZnFMUHZ0RDU1NEZNVURuNGhybTVrc0lFZy1jUENVbndyN2dTME9GTWlyYVpOZ09GY1owMzBCTnhiVTdqVVppMkRVTTNHaFBhTnZIeVczUVNHdV9iTTVpeG4zZzBGUVNZZm9ZZ2twTm50NGpwNHF5RDdCOUtRRFM4TlNXLXFkM25OdkJOcnc?oc=5",
-      "source": "서울",
-      "category": "정비",
-      "date": "2026-12-02",
-      "description": "아현1구역 공공재개발사업 정비사업 정보몽땅",
-      "city": "서울",
-      "source_type": "공식 정비사업 소식"
-    },
-    {
-      "id": "959b4a5f04368554",
-      "title": "창동470구역 주택정비형 공공재개발사업(LH)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdkdSdGpCZjRSNDFxaVM4SmppSjBkQ1hiQ1FrOXhSWEkyNklCWTA2dVhBRTF2V3pDNVlDNy11c05qNzF5OVhMWVFGZVBzS01HODJTS1hJSHpZY3dxeFFGM3F2dGFfb3hBYmsxR3FNOUZfUFJ0SGdzaUxtb2JPVjR1ZmVIYjNnMzNxYXloMWM5cDNjd3VmWnB3RG9iU3JfV01ucmF6NjNqdjlqc0dhLTQ1cXR4UlhTMUZXS2c?oc=5",
-      "source": "서울",
-      "category": "정비",
-      "date": "2026-12-02",
-      "description": "창동470구역 주택정비형 공공재개발사업(LH) 정비사업 정보몽땅",
-      "city": "서울",
-      "source_type": "공식 정비사업 소식"
-    }
-  ],
+  "maintenance_updates": [],
   "maintenance_status": {
-    "고양": "0건",
-    "남양주": "0건",
-    "화성": "0건",
-    "수원": "0건",
-    "인천": "0건",
-    "평택": "0건",
-    "과천": "0건",
-    "성남": "0건",
-    "서울": "6건",
-    "광명": "0건",
-    "광주": "0건"
+    "남양주": "수집 실패: RetryError",
+    "인천": "수집 실패: RetryError",
+    "서울": "수집 실패: RetryError",
+    "수원": "수집 실패: RetryError",
+    "화성": "수집 실패: RetryError",
+    "고양": "수집 실패: RetryError",
+    "성남": "수집 실패: RetryError",
+    "평택": "수집 실패: RetryError",
+    "과천": "수집 실패: RetryError",
+    "광주": "수집 실패: RetryError",
+    "광명": "수집 실패: RetryError"
   },
   "items": [
     {
@@ -1685,7 +1655,7 @@
     },
     {
       "id": "e51e6167d0cf1562",
-      "title": "'도시와 농촌의 중심지 관리 - 지구단위계획과 농촌특화지구계획' 공동세미나",
+      "title": "'도시와 농촌의 중심지 관리",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORU1EYjVua1U4Zm42aExRMGJMZWM2a1NMWDR2RnUzUTR5UFNGanVidThYUGZlOEdGS0lRdml0T0tKOXJlUy1xdkE2cGNxRWlKN05qNnBuRHBnM2xCSTAtOGpHZkVYMWpDRWY2MkdoMU5HQmVfMEl6eHpIaEg2MWZhVzBHdDdPcVcxX05vT2VBcjMtZnIyTzJYSjhqWUhkdkhZTHV2dDJuSTZXT211TVhJZHNDNlRUbEZaVWxSUmhEazUyOXNPRlI4S2phY3ZtanJZ?oc=5",
       "source": "건축공간연구원",
       "category": "연구",
