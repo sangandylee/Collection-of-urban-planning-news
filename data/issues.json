@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-04 06:56 KST",
+  "updated_at": "2026-12-04 12:44 KST",
   "coverage": {
-    "items": 32705,
+    "items": 32873,
     "oldest": "2025-12-05",
-    "newest": "2026-12-03",
-    "days_covered": 364,
+    "newest": "2026-12-04",
+    "days_covered": 365,
     "complete": true
   },
   "weekly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 325,
-      "trend_label": "직전 동일기간보다 211건 감소",
+      "count": 347,
+      "trend_label": "직전 동일기간보다 190건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "사업·공급",
-            "text": "정비 추진·사업 추진·공급 확대 흐름이 12건의 자료에서 확인됐다.",
-            "evidence_count": 12
+            "text": "정비 추진·사업 추진·공급 확대 흐름이 9건의 자료에서 확인됐다.",
+            "evidence_count": 9
           },
           {
             "label": "정책·제도",
-            "text": "구역·사업 지정·제도 시행·규제 완화 관련 움직임이 3건의 자료에서 반복됐다.",
-            "evidence_count": 3
+            "text": "구역·사업 지정·제도 시행·규제 완화 관련 움직임이 5건의 자료에서 반복됐다.",
+            "evidence_count": 5
           }
         ],
         "note": "",
@@ -58,8 +58,8 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 242,
-      "trend_label": "직전 동일기간보다 1건 감소",
+      "count": 279,
+      "trend_label": "직전 동일기간보다 36건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -70,8 +70,8 @@
           },
           {
             "label": "사업·공급",
-            "text": "계획 수립·사업 추진 흐름이 6건의 자료에서 확인됐다.",
-            "evidence_count": 6
+            "text": "계획 수립·사업 추진 흐름이 7건의 자료에서 확인됐다.",
+            "evidence_count": 7
           }
         ],
         "note": "",
@@ -97,34 +97,34 @@
           "date": "2026-12-02"
         },
         {
-          "title": "제5차 국가철도망 계획안 윤곽…GTX-C 천안·아산 연장 별도 추진 > 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE14MUUtcDlIR0VQRDJxU3VwckVyNm9TeWwzV29FTXUxbDc1M0xid05rNkxIOGhKSGVhU2drUURtbXhacWc?oc=5",
-          "source": "천안신문",
-          "date": "2026-12-03"
+          "title": "‘103.6조 역대 최대 철도망’ 베일 벗었다…GTX-D·E·F 모두 포함",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CUlJXN1VBZW9vb0tTYy1ZZDhGTXFOZ0psMFE5WWM4VmNqYkZvSnlOT2VQcE5yX1FUUG41VklVM25uUllhbWlKM3IwQkVnRHN3SEhDUmJsWkRFUXBReEJ0VGZFb9IBY0FVX3lxTE9CUlJXN1VBZW9vb0tTYy1ZZDhGTXFOZ0psMFE5WWM4VmNqYkZvSnlOT2VQcE5yX1FUUG41VklVM25uUllhbWlKM3IwQkVnRHN3SEhDUmJsWkRFUXBReEJ0VGZFbw?oc=5",
+          "source": "채널A",
+          "date": "2026-12-04"
         }
       ]
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 221,
-      "trend_label": "직전 동일기간보다 68건 감소",
+      "count": 256,
+      "trend_label": "직전 동일기간보다 34건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "공간·생활권",
-            "text": "상권 변화·빈집 관리가 9건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 9
+            "text": "빈집 관리·상권 변화가 10건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 10
           },
           {
             "label": "정책·제도",
-            "text": "지원 확대·관리 강화 관련 움직임이 7건의 자료에서 반복됐다.",
-            "evidence_count": 7
+            "text": "지원 확대·관리 강화 관련 움직임이 8건의 자료에서 반복됐다.",
+            "evidence_count": 8
           },
           {
             "label": "사업·공급",
-            "text": "정비 추진·사업 추진 흐름이 3건의 자료에서 확인됐다.",
-            "evidence_count": 3
+            "text": "정비 추진·사업 추진 흐름이 4건의 자료에서 확인됐다.",
+            "evidence_count": 4
           }
         ],
         "note": "",
@@ -150,76 +150,28 @@
           "date": "2026-12-03"
         },
         {
-          "title": "동두천시, '빈집'의 재발견…도시재생대학 성황리 마무리",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kOEtfeHM3SEM1V0Y4a3dxbDRzOWRWSTRsaGFMZjBKaUJFZlA4YlF3Mkd5a2Z4R19IVndidXpXZ1Mta3hsWWVOMjlPbUE5dkQxMFpjWlNYNmZSVFlFZjZrYU5OUTlIZw?oc=5",
-          "source": "이로운넷",
-          "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "topic": "상권·골목경제·생활권",
-      "count": 135,
-      "trend_label": "직전 동일기간보다 49건 감소",
-      "analyzed_count": 15,
-      "summary": {
-        "points": [
-          {
-            "label": "공간·생활권",
-            "text": "상권 변화가 15건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 15
-          },
-          {
-            "label": "정책·제도",
-            "text": "지원 확대 관련 움직임이 2건의 자료에서 반복됐다.",
-            "evidence_count": 2
-          }
-        ],
-        "note": "",
-        "topic": "상권·골목경제·생활권"
-      },
-      "examples": [
-        {
-          "title": "부천시, 전통시장·골목상권 35곳서 ‘경기 살리기 통큰 세일’",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYV29PRFAxczF5VHIyM25CaDhXb2FGUFlwRm1FWUtTWVI2Q3I2ckYtVzZrTVM3N2ZNVTRvTURnMjFjckV3NjI5NXRB?oc=5",
-          "source": "경기평화신문",
+          "title": "강화군 남산마을 도시재생사업, 전국 최우수상...빈집 정비로 마을에 새 활력",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CSnYwanlmXzBfdXVqOWFMbkQ0RTZjd2tWYjBKVmRHd19UeFExOUx5RzlGNXV6TFpEUnZocEpZZHFIcDVrOWtYLUNuODc2SjlaLXo0R0s0M045UUVuU1I0Sjg1WS02Rk0?oc=5",
+          "source": "경인신문",
           "date": "2026-12-03"
-        },
-        {
-          "title": "파주시, 12월 4일부터 파주페이 연말 5% 환급 행사…전통시장·골목상권 활성화",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Makk0WEFSSVJvSURHZW5ZNFNLaW4tXzI4UzV6MU1sWlQ1WTdIOGpKLTZuQUhZUmVsUkhjNC1fRExTb1lxeUsxa051SHJWR2JQN21mQVFkcEpiVTgxb0pQZWJNVmFoVlk?oc=5",
-          "source": "파주에서신문",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "파주시, 전통시장·골목상권 파주페이 결제액 연말 5% 환급",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TYU9wSTVZOGtyUXpCNTlWeVd3M0lqVWNnMWptT3lxSFBPZ2ZaczYzakFWX1Z0d09oTXpmOVAwVTNOY0NYVF9ZQjdXN0FjdmNwNVRXOGZYQlI3MS13RHYzYWRPOFk?oc=5",
-          "source": "매일일보",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "춘천시, 전통시장·골목상권 활성화로 지역경제 회복 지원",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2SlE3M0dVSmNZdzhrandiYkVIYTRtRjNtOEdIMWdEY0RJNDVLZ1luRU9YVGNaaG0zVENub3pFTGwwZjhHQ3IyckRSTzNOYTUxdzdBQXBfQW5fZ2pUd20zb0F5VVk?oc=5",
-          "source": "https://www.entv.kr/",
-          "date": "2026-11-28"
         }
       ]
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 125,
-      "trend_label": "직전 동일기간보다 90건 감소",
+      "count": 146,
+      "trend_label": "직전 동일기간보다 71건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
-            "label": "사업·공급",
-            "text": "공급 확대·계획 수립·사업 준공 흐름이 9건의 자료에서 확인됐다.",
-            "evidence_count": 9
+            "label": "정책·제도",
+            "text": "구역·사업 지정·규제 완화 관련 움직임이 5건의 자료에서 반복됐다.",
+            "evidence_count": 5
           },
           {
-            "label": "정책·제도",
-            "text": "구역·사업 지정·규제 완화·계획·사업 승인 관련 움직임이 5건의 자료에서 반복됐다.",
+            "label": "사업·공급",
+            "text": "공급 확대·계획 수립·정비 추진 흐름이 5건의 자료에서 확인됐다.",
             "evidence_count": 5
           },
           {
@@ -259,9 +211,52 @@
       ]
     },
     {
-      "topic": "주택공급·공공주택",
-      "count": 30,
+      "topic": "상권·골목경제·생활권",
+      "count": 144,
       "trend_label": "직전 동일기간보다 40건 감소",
+      "analyzed_count": 15,
+      "summary": {
+        "points": [
+          {
+            "label": "공간·생활권",
+            "text": "상권 변화가 15건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 15
+          }
+        ],
+        "note": "",
+        "topic": "상권·골목경제·생활권"
+      },
+      "examples": [
+        {
+          "title": "부천 전통시장·골목상권 35곳 ‘통큰 세일’…최대 20% 환급",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZdTk2ajJ4YkRqUUZXWlQzMHVMUl9FS05CUjhXWnV4dGRXQ1NwVHVrSnYweTY4cTNFUmJqZmpOUHlyLUpGUEh1elJuVmc0VnVRbkZzNTJsWHJJYjVhZnZDSlVqN0ZiVjhhVWRCUndLMA?oc=5",
+          "source": "중부일보",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "종료 앞둔 `대구로` 판로 공백 없다…`전통시장 골목상권 서비스 계속 유지`",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QMEkyMHpBd0h6S0FnZVNDcHgtOUpTU3ZQRFBnQlRBYmJqYXVDNUd4bzJoZUxkeFZoX0lOUmVzX3JibThKbzVEbEdKaWxqM09nNmswQzZBbVNBam1xYzBkNlVn?oc=5",
+          "source": "매일신문",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "부천시, 전통시장·골목상권 35곳서 ‘경기 살리기 통큰 세일’",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYV29PRFAxczF5VHIyM25CaDhXb2FGUFlwRm1FWUtTWVI2Q3I2ckYtVzZrTVM3N2ZNVTRvTURnMjFjckV3NjI5NXRB?oc=5",
+          "source": "경기평화신문",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "파주시, 12월 4일부터 파주페이 연말 5% 환급 행사…전통시장·골목상권 활성화",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Makk0WEFSSVJvSURHZW5ZNFNLaW4tXzI4UzV6MU1sWlQ1WTdIOGpKLTZuQUhZUmVsUkhjNC1fRExTb1lxeUsxa051SHJWR2JQN21mQVFkcEpiVTgxb0pQZWJNVmFoVlk?oc=5",
+          "source": "파주에서신문",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "topic": "주택공급·공공주택",
+      "count": 32,
+      "trend_label": "직전 동일기간보다 38건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -293,23 +288,23 @@
           "date": "2026-12-01"
         },
         {
-          "title": "영종항공산단 18필지 첫 분양 돌입",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KZnRFbXJhcnhXSjAtX0RHWEhtNF81SmJlQ2RZaHp2QXZBYU5iaFQxb0ZQYm9mSFAwZ3dQcjRFd1h3cXcxeFhkWlZJVUVtZlVxdmNiYlNWejc3dnJXS05hZ3Q3Snd3Y0t3eEJkc1U5TQ?oc=5",
-          "source": "인천일보",
-          "date": "2026-12-03"
+          "title": "‘내방역 역세권 활성화사업’ 통합심의 통과",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBUlZLckJYU3NyQ3lFS3lvTHlSQ0MxRUc4XzVTd0k0TmFPLUhUVEFrNVoyQVlpR0JoSzQ5c0staGRRSkxqN0U1bEJsTHBmRWJlNnhyeDRNMjRfamZJSzI0dVFvYm94NTEt?oc=5",
+          "source": "한국주택경제신문",
+          "date": "2026-12-04"
         },
         {
-          "title": "최원용 시장, 평택지제역세권 GTX·우회도로 요구",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pSFl1by13WkVBLW9MUEtsN293bjdQNEtUYmIxaXkxa0dPT2VmRVFyakVIc2paNjA3RDVpbWhZQXg4MW9IUlhSRVlPcG9qQS1MTU1iSGViQlBvYWZ1S0M5SzBEdWM?oc=5",
-          "source": "서울경제TV",
-          "date": "2026-12-03"
+          "title": "금천구 독산동 1022 일대 재개발, 후보지 넓혀…편입 필지 9월 9일 이후 지분 쪼개기 분양권 제한",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96UDkwOXMzMFlXM1FnVFJUVThYRG0xamdfX1RvVVd5QTFsUkkzZnA2WkkyZy1XQVFXNC1JLWUzUGotXzRHcE5BdGs4RF85akhqb0hUQmpfWWpFYWk0U3ZENk11N280UWpZaHY0Zg?oc=5",
+          "source": "데일리하우징",
+          "date": "2026-12-04"
         }
       ]
     },
     {
       "topic": "토지·부동산시장",
-      "count": 18,
-      "trend_label": "직전 동일기간보다 6건 감소",
+      "count": 21,
+      "trend_label": "직전 동일기간보다 3건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -325,8 +320,8 @@
           },
           {
             "label": "공간·생활권",
-            "text": "역세권 재편·빈집 관리가 3건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 3
+            "text": "역세권 재편·개발밀도 변화·철도축 변화가 5건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 5
           }
         ],
         "note": "",
@@ -340,41 +335,41 @@
           "date": "2026-11-29"
         },
         {
+          "title": "내방역 역세권·현대연립 등 서초·구로서 총 1101가구 공급…정비사업 속도 [부동산360]",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qeVdGaEtHUDNiVG8wU0RValhwY3pGaUkyekxCRnQ5M1pKTXdOcGxRbVFyRjhtT2NBcEhZOGx0R2ZZS1pqV2p3RlhPbmh3TFVXZVB0eDNPck45eUhNdkFRcjIzYw?oc=5",
+          "source": "헤럴드경제",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "성수동 경수초 옆 11층짜리 IT업무시설 생긴다…용적률 560% 규모 [부동산360]",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92cDNJTGJ3cGcyMXRiSHF1c0RfazNvcEdvMjExLXVRR1ZCNmlHOUdrRFZKRzRLOU1Xd2tJZE40bWlFSWtmNnlqYzNjSUhGTDNYc2h0NVZB?oc=5",
+          "source": "헤럴드경제",
+          "date": "2026-12-04"
+        },
+        {
           "title": "수색역 앞 28층 장기전세 재개발 신설, 신사동 재개발은 86세대 줄어",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwempyaVEwb2dKQUd2eWR4Rlhha3JjRm83UXpFQVI2cDNDUFJJVG1MYU5vanNOdUsyRi1MMHVNRmNKdVBjZ3QxY3pOV2JqTWFFdVgtd2o1WUdpSkc4OG9iNXdDai0ydTQ?oc=5",
           "source": "은평시민신문",
           "date": "2026-12-03"
-        },
-        {
-          "title": "선도지구 지정, '재건축 보증수표' 아냐[아기곰의 부동산 산책]",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZeFkzenlZR2pVV0xOckluMmtmeWZlMFctbjNqUG4wVzMzNTNXLTJVSHdqbTAtQU9rVFNrdEpRSVVOUExMeDc3UGZ4bjlURnNtbTRjelMwT2czQ1FTZ19zWEJFLXZEcUltNGYzXw?oc=5",
-          "source": "한경매거진",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "구리 동구릉역세권 도심복합개발 운영위, 한국투자부동산신탁과 MOU…사업 추진 순조",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxSnFmZlFudmQwRjZ2bV9telRoNnpGSmNMa1Q3ck43SE1iRlpKaFpxRzNwV2V4SExKV0hMYnU5eTF0bWc3dkl3MF9kTVZJZzFBUnktSUFEbm9ueGNCOE1WNlJUUUpZYjJmUU5ob25rSFQ?oc=5",
-          "source": "인천일보",
-          "date": "2026-12-02"
         }
       ]
     },
     {
       "topic": "산업단지·지역산업 전환",
-      "count": 12,
-      "trend_label": "직전 동일기간보다 10건 감소",
-      "analyzed_count": 10,
+      "count": 14,
+      "trend_label": "직전 동일기간보다 8건 감소",
+      "analyzed_count": 12,
       "summary": {
         "points": [
           {
             "label": "공간·생활권",
-            "text": "산업입지 변화가 6건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 6
+            "text": "산업입지 변화가 7건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 7
           },
           {
             "label": "사업·공급",
-            "text": "사업 추진·기능·기업 유치·공간·시설 조성 흐름이 5건의 자료에서 확인됐다.",
-            "evidence_count": 5
+            "text": "기능·기업 유치·사업 추진·공간·시설 조성 흐름이 6건의 자료에서 확인됐다.",
+            "evidence_count": 6
           },
           {
             "label": "정책·제도",
@@ -386,6 +381,12 @@
         "topic": "산업단지·지역산업 전환"
       },
       "examples": [
+        {
+          "title": "남양주시, 왕숙 도시첨단산업단지 주요 행정절차 마무리…경제자족도시 도약",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fMlctMHRURnRwc0N4UzFhOE4xczh3SjlUR29reVljRVNfRHltb3FXa2pLQTN4ellQdEVQaU5Cd2pkUVB6aUdVZlNsTmUwdnBhOU1PS2tNT0xTSEw1dldvWmZwRTdNZ1hfM1pLZ296NmQ?oc=5",
+          "source": "더 데일리가드",
+          "date": "2026-12-03"
+        },
         {
           "title": "의정부시, '의정부다락원지구 도시첨단산업단지 추진' TF 본격 가동",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiUi14TXpjS1lnVDhUT2dvMXctYTlBTHAza0ZsOGYwQ0JIQlBsWGZXdDQyR21SR0w1bUhBNHF3cVp4N1dnUjZobWljQ21EMS1faFJWZEJGRDI2aTdKYUstblJETFltcmZQNEZPYmlIZHMtUdIBckFVX3lxTFBiUi14TXpjS1lnVDhUT2dvMXctYTlBTHAza0ZsOGYwQ0JIQlBsWGZXdDQyR21SR0w1bUhBNHF3cVp4N1dnUjZobWljQ21EMS1faFJWZEJGRDI2aTdKYUstblJETFltcmZQNEZPYmlIZHMtUQ?oc=5",
@@ -403,74 +404,43 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iMC00ajBhWjBIUjZzeXlvTDdWUUpNRUJQdnFCT05DbVUwcl9JVU8zeWtBcTBNWFhiR3R0WVhwd3RYOFNCSWxoMW5HcmNQNGpqcFNEVTBXUi1EY3VO?oc=5",
           "source": "뉴스핌",
           "date": "2026-12-01"
-        },
-        {
-          "title": "남양주시, 한국전자전(KES)서 왕숙 도시첨단산업단지 투자유치 나선다:경인투데이뉴스",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3bkw3TmhodS04RVB1MnJEVEEzM0g0M0V2cEM5X1VSR0tWOWhaQUJiVnA2QXJXUG9nWjNjQ2xGMFNGRmg2RjhxUEZQZklrODJ1eTNTWGI3Q0NpbmtqRmVrQWZDWGl0TXgzOGpGRWowQnIxbDhHZXI00gFfQVVfeXFMTkJpOXVkaDNwQ0dxeGs4aDBMcjM4Y25XMDQ5aWk3RktOVmx5YnZaazU1RnJkZi1tZndlMDFEUEU2d2pxcG9XSkV2VTRudVMzWWlkY0VWNUVXRF9JNkJ6T0U?oc=5",
-          "source": "경인투데이뉴스",
-          "date": "2026-12-01"
-        }
-      ]
-    },
-    {
-      "topic": "스마트시티·AI·디지털전환",
-      "count": 12,
-      "trend_label": "직전 동일기간보다 4건 증가",
-      "analyzed_count": 11,
-      "summary": {
-        "points": [],
-        "note": "관련 제목들 사이에서 2건 이상 반복된 공통 흐름이 뚜렷하지 않아 대표 자료만 제시합니다.",
-        "topic": "스마트시티·AI·디지털전환"
-      },
-      "examples": [
-        {
-          "title": "인공지능 기반 플랫폼 활용, 도시문제 해결하는 스마트도시 구현",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45c0puaF9LN1owUkxSLWZmdWFpRGhIVHlEQU1TeHN3ZGFuVjBiNzVVMkdOVkdnRnNtN2tqLUlxU1RhejFHYUVyRlVtUEticEVTZHhrR2Z0bmlTU3BmQzhaVFFvSzFCM2tzeXZpVXJwYVRNR1Jubzlj?oc=5",
-          "source": "국토교통부",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "김해·고양·서초 등 8곳 '스마트도시' 인증…AI 서비스 두각",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oRWF3bE00V1lidXNkcVdVbnJPM2xpcy1kUHZxTXBTTGp5VTJ5bVd0d25XSlhiU2djTXVXZE00N1U5ajdoLWszeVVLM1VXbGlOVVpZamtUZlNkZw?oc=5",
-          "source": "파이낸셜뉴스",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "김해·고양·서초 등 8곳 스마트도시 인증…AI로 도시 안전·행정 혁신",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51ZlNldTU3M1NuWmlQZHdhRjdKN1BjTVFfU1JUMERxeWxnZlNDcUNUOGJPYlRNdktERElhN3JNa0ZhYzJnZWg1UkxFMWItUQ?oc=5",
-          "source": "전자신문",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "울산·강원·경북, AI 초광역 스마트도시권 구축 머리 맞댄다",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lRHB6aWhhNFNMa1A1VFJURXc1YmRPeGs4azFHVGlXMTc1SnM1NXdjTnIxQ3VMTWFvOUlHRWFQZTRTeFJXMTkxUzFCcWlrbjhWNzM5cGlwQ1RZeUo1aDdHNGQza196WGhqaG1fZ1pkQWc?oc=5",
-          "source": "울산종합일보",
-          "date": "2026-12-03"
         }
       ]
     },
     {
       "topic": "도시안전·재난 대응",
-      "count": 12,
-      "trend_label": "직전 동일기간보다 4건 증가",
-      "analyzed_count": 12,
+      "count": 14,
+      "trend_label": "직전 동일기간보다 6건 증가",
+      "analyzed_count": 14,
       "summary": {
         "points": [
           {
             "label": "공간·생활권",
-            "text": "상권 변화가 7건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 7
+            "text": "상권 변화가 8건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 8
           },
           {
             "label": "정책·제도",
-            "text": "사업 공모 관련 움직임이 2건의 자료에서 반복됐다.",
-            "evidence_count": 2
+            "text": "사업 공모·지원 확대 관련 움직임이 3건의 자료에서 반복됐다.",
+            "evidence_count": 3
           }
         ],
         "note": "",
         "topic": "도시안전·재난 대응"
       },
       "examples": [
+        {
+          "title": "구리시상권활성화재단 '와구리살롱' 올해 운영 성료…지역 상권에 활력",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DNnV0NmRidHRNS3p0Nm9rRGh0ZUJOUm1PaVhwMEZIYWNnc0VCWGpTWmhFb3BydVoyU0tKbUF3dHFQczhJQWZxemxVbVlVdkZrSXJRVzUwdkdwRjNxTXZxeUM0ZDRrdw?oc=5",
+          "source": "이로운넷",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "원주시, 소상공인·중앙시장 화재복구 지원센터 원도심 이전",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS0JmdXN1Z2pSYU5XWHFGLWQzT3hFYjVYUDJFNmJud2J3VUExQ21oX1BDeTEzVWhlUGRJLUVrUjlEZzhwTkljWTFvRnNXRno0M1RyWWdRSFNtX1JaekNZTEdLYlRlRHlLNm1uTDFLd1RXOGFzcUYxb2YtMlc2ZGQ0VA?oc=5",
+          "source": "연합뉴스",
+          "date": "2026-12-04"
+        },
         {
           "title": "구리상권활성화재단, 시민 시선으로 지역 상권 매력 발굴",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1URGF3Q3lrSUM0UlVXd1NVLWU1QmRVZm9xQUl3bFlrb2x6MVVKWUVDRjFZcHA4Tm16Z0VuOTZ0YUhENnJBYzgwNFk0WUlFTU5MWm8xazNtZjkwU2FBVjd3UkhteTdJTWo5eUl2VmtB?oc=5",
@@ -482,18 +452,54 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LTkVEaTZzck1tSHVHNllpdHhtcTVNZS1oendDQWxmZjVERzFwZVpFRXdiOU04THBYWmZtZm4waXdoOWRMVVN4eTh5M09VWjIxdFhmSjVGNmJrV2Jh?oc=5",
           "source": "강원타임즈",
           "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "topic": "지역소멸·균형발전",
+      "count": 12,
+      "trend_label": "직전 동일기간보다 25건 감소",
+      "analyzed_count": 12,
+      "summary": {
+        "points": [
+          {
+            "label": "공간·생활권",
+            "text": "지역소멸·철도축 변화·빈집 관리가 5건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 5
+          },
+          {
+            "label": "사업·공급",
+            "text": "계획 수립 흐름이 2건의 자료에서 확인됐다.",
+            "evidence_count": 2
+          }
+        ],
+        "note": "",
+        "topic": "지역소멸·균형발전"
+      },
+      "examples": [
+        {
+          "title": "“5극3특 균형발전 신호탄”…NH농협금융지주, 전남광주에 ‘NH금융허브’ 띄웠다",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CRVlIT3BNM2FaNW1FTkRTN21WdXNpY2labVFaRm5lcGY4WWE3Y2I4dExkLWJ1Yl9ta2xOdlhYY0hBQzc1Y2hjcGlQcTNSYlJqVHFFRW5TSFplTGw1a0VtMGFyVmc0WEYxbE1EclRKZGE?oc=5",
+          "source": "스마트경제",
+          "date": "2026-11-30"
         },
         {
-          "title": "구리시상권활성화재단, ‘우리동네 PICK! 쇼츠 공모전’ 시상식 개최",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXQ1BKLXN2bmoySXlXQmVYbkd1cnpzTENFbDV4Nmp6YXgxRWRCbkJNSEZfbmZKU1ZCcW9MNEh5MEpTZWhaZ3kxai1oX3hBSG1FMTZxdmt3?oc=5",
-          "source": "뉴스21 통신",
-          "date": "2026-12-02"
+          "title": "5차 철도망, 5극3특·메가프로젝트 연계…GTX D·E·F 구축",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uSWw5M2ZPYWNZZzdWVkpzS1RZWUJOdjhuM1JHRmc1c3lRdUs5OHpXdHh0OTdOSVBPSG9vcmxKdjFvZmg3OVF6UTdmMFdEbGNSRDR2SG1UeDRtaDTSAWBBVV95cUxQdkhWdU9yS1o4NEFGOWh3dHhzQ2VjdW03elVoMlhlWjVNaXNNenpfc0gwdVctWXl6YXZ5UDFSZElIX3RNbmp1OFlCNTJqQlZfdm5zSFhhVGVtX1hEYUEySEg?oc=5",
+          "source": "연합뉴스",
+          "date": "2026-12-04"
         },
         {
-          "title": "구리시상권활성화재단, 하반기 ‘우리동네 PICK! 짧은 영상 공모전’ 마무리",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56MEZPdi16eklUM0pHU2d1czJTOEtnbWxuVVVFR29MM01IZEl2Q1YxU1Z4WkRDN1I1aHBfc1RIOV9FeHB2N3ZFRXF3?oc=5",
-          "source": "경기평화신문",
-          "date": "2026-12-02"
+          "title": "천안시, 원도심 활성화·균형발전 성과…도시재생 기관표창",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CMnpIQWZyNUJ4ak8wa0d1eURTVzhnUnVGYnN0VnlHVXFkSDREd0JjYlNoOXRsTWxCRnVVb2xkeHFDTWdpamVoQ2k2eU0xZUFtdHp6MVJXU1ZOQm1jeXliNnhoSkhXbnpGU1E?oc=5",
+          "source": "충청매일",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "전국 첫 광역통합 전남광주, 정부 재원 20조원 확보···국가균형발전 새 이정표",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EbmtnRTl4QXhCNHJXWkZXLWJsYkllNk83c2hkX3RmWG9iN3Zncm5IYld2X0V2dEtOVWU5cVk2d2tYREViOUEwdWExZmt4dlp5dXdzM3FCSE9QUdIBX0FVX3lxTE5YUC0yNDJiNjhiWGg5RUlfSG55YUpDT1pZMlVuNWQ2UTYzWTlhelpoMW4wX3VRNC0xR09GdTZCQXVRcktLOXNyUXVNYTk5TFIxZ1BOY1VaMW5BSVdwaEI4?oc=5",
+          "source": "경향신문",
+          "date": "2026-12-03"
         }
       ]
     }
@@ -501,8 +507,8 @@
   "monthly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 2047,
-      "trend_label": "직전 동일기간보다 379건 증가",
+      "count": 2070,
+      "trend_label": "직전 동일기간보다 402건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -549,8 +555,8 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 1269,
-      "trend_label": "직전 동일기간보다 59건 증가",
+      "count": 1306,
+      "trend_label": "직전 동일기간보다 96건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -561,8 +567,8 @@
           },
           {
             "label": "사업·공급",
-            "text": "계획 수립·사업 추진 흐름이 7건의 자료에서 확인됐다.",
-            "evidence_count": 7
+            "text": "계획 수립·사업 추진 흐름이 6건의 자료에서 확인됐다.",
+            "evidence_count": 6
           }
         ],
         "note": "",
@@ -597,25 +603,25 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 949,
-      "trend_label": "직전 동일기간보다 50건 증가",
+      "count": 985,
+      "trend_label": "직전 동일기간보다 86건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "공간·생활권",
-            "text": "빈집 관리·상권 변화가 10건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 10
+            "text": "빈집 관리·상권 변화가 11건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 11
           },
           {
             "label": "정책·제도",
-            "text": "지원 확대·관리 강화·사업 공모 관련 움직임이 8건의 자료에서 반복됐다.",
-            "evidence_count": 8
+            "text": "지원 확대·관리 강화·사업 공모 관련 움직임이 9건의 자료에서 반복됐다.",
+            "evidence_count": 9
           },
           {
             "label": "사업·공급",
-            "text": "정비 추진·사업 추진 흐름이 3건의 자료에서 확인됐다.",
-            "evidence_count": 3
+            "text": "정비 추진·사업 추진 흐름이 4건의 자료에서 확인됐다.",
+            "evidence_count": 4
           }
         ],
         "note": "",
@@ -650,8 +656,8 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 780,
-      "trend_label": "직전 동일기간보다 161건 감소",
+      "count": 803,
+      "trend_label": "직전 동일기간보다 138건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -703,8 +709,8 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 686,
-      "trend_label": "직전 동일기간보다 13건 증가",
+      "count": 695,
+      "trend_label": "직전 동일기간보다 22건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -724,6 +730,18 @@
       },
       "examples": [
         {
+          "title": "부천 전통시장·골목상권 35곳 ‘통큰 세일’…최대 20% 환급",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZdTk2ajJ4YkRqUUZXWlQzMHVMUl9FS05CUjhXWnV4dGRXQ1NwVHVrSnYweTY4cTNFUmJqZmpOUHlyLUpGUEh1elJuVmc0VnVRbkZzNTJsWHJJYjVhZnZDSlVqN0ZiVjhhVWRCUndLMA?oc=5",
+          "source": "중부일보",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "종료 앞둔 `대구로` 판로 공백 없다…`전통시장 골목상권 서비스 계속 유지`",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QMEkyMHpBd0h6S0FnZVNDcHgtOUpTU3ZQRFBnQlRBYmJqYXVDNUd4bzJoZUxkeFZoX0lOUmVzX3JibThKbzVEbEdKaWxqM09nNmswQzZBbVNBam1xYzBkNlVn?oc=5",
+          "source": "매일신문",
+          "date": "2026-12-03"
+        },
+        {
           "title": "부천시, 전통시장·골목상권 35곳서 ‘경기 살리기 통큰 세일’",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYV29PRFAxczF5VHIyM25CaDhXb2FGUFlwRm1FWUtTWVI2Q3I2ckYtVzZrTVM3N2ZNVTRvTURnMjFjckV3NjI5NXRB?oc=5",
           "source": "경기평화신문",
@@ -734,25 +752,13 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Makk0WEFSSVJvSURHZW5ZNFNLaW4tXzI4UzV6MU1sWlQ1WTdIOGpKLTZuQUhZUmVsUkhjNC1fRExTb1lxeUsxa051SHJWR2JQN21mQVFkcEpiVTgxb0pQZWJNVmFoVlk?oc=5",
           "source": "파주에서신문",
           "date": "2026-11-30"
-        },
-        {
-          "title": "파주시, 전통시장·골목상권 파주페이 결제액 연말 5% 환급",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TYU9wSTVZOGtyUXpCNTlWeVd3M0lqVWNnMWptT3lxSFBPZ2ZaczYzakFWX1Z0d09oTXpmOVAwVTNOY0NYVF9ZQjdXN0FjdmNwNVRXOGZYQlI3MS13RHYzYWRPOFk?oc=5",
-          "source": "매일일보",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "춘천시, 전통시장·골목상권 활성화로 지역경제 회복 지원",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2SlE3M0dVSmNZdzhrandiYkVIYTRtRjNtOEdIMWdEY0RJNDVLZ1luRU9YVGNaaG0zVENub3pFTGwwZjhHQ3IyckRSTzNOYTUxdzdBQXBfQW5fZ2pUd20zb0F5VVk?oc=5",
-          "source": "https://www.entv.kr/",
-          "date": "2026-11-28"
         }
       ]
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 214,
-      "trend_label": "직전 동일기간보다 33건 증가",
+      "count": 217,
+      "trend_label": "직전 동일기간보다 36건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -804,25 +810,25 @@
     },
     {
       "topic": "토지·부동산시장",
-      "count": 133,
-      "trend_label": "직전 동일기간보다 108건 감소",
+      "count": 136,
+      "trend_label": "직전 동일기간보다 105건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
-            "label": "정책·제도",
-            "text": "구역·사업 지정·규제 완화 관련 움직임이 5건의 자료에서 반복됐다.",
+            "label": "공간·생활권",
+            "text": "역세권 재편·개발밀도 변화·철도축 변화가 5건의 자료에서 공간 변화의 핵심으로 나타났다.",
             "evidence_count": 5
           },
           {
-            "label": "시장·비용",
-            "text": "거래 변화·가격 변동 문제가 5건의 자료에서 주요 관심사로 나타났다.",
-            "evidence_count": 5
+            "label": "정책·제도",
+            "text": "구역·사업 지정·규제 완화 관련 움직임이 4건의 자료에서 반복됐다.",
+            "evidence_count": 4
           },
           {
             "label": "사업·공급",
-            "text": "정비 추진·사업 추진 흐름이 3건의 자료에서 확인됐다.",
-            "evidence_count": 3
+            "text": "정비 추진·공급 확대·사업 추진 흐름이 4건의 자료에서 확인됐다.",
+            "evidence_count": 4
           }
         ],
         "note": "",
@@ -842,39 +848,39 @@
           "date": "2026-11-15"
         },
         {
-          "title": "수색역 앞 28층 장기전세 재개발 신설, 신사동 재개발은 86세대 줄어",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwempyaVEwb2dKQUd2eWR4Rlhha3JjRm83UXpFQVI2cDNDUFJJVG1MYU5vanNOdUsyRi1MMHVNRmNKdVBjZ3QxY3pOV2JqTWFFdVgtd2o1WUdpSkc4OG9iNXdDai0ydTQ?oc=5",
-          "source": "은평시민신문",
-          "date": "2026-12-03"
+          "title": "내방역 역세권·현대연립 등 서초·구로서 총 1101가구 공급…정비사업 속도 [부동산360]",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qeVdGaEtHUDNiVG8wU0RValhwY3pGaUkyekxCRnQ5M1pKTXdOcGxRbVFyRjhtT2NBcEhZOGx0R2ZZS1pqV2p3RlhPbmh3TFVXZVB0eDNPck45eUhNdkFRcjIzYw?oc=5",
+          "source": "헤럴드경제",
+          "date": "2026-12-04"
         },
         {
-          "title": "선도지구 지정, '재건축 보증수표' 아냐[아기곰의 부동산 산책]",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZeFkzenlZR2pVV0xOckluMmtmeWZlMFctbjNqUG4wVzMzNTNXLTJVSHdqbTAtQU9rVFNrdEpRSVVOUExMeDc3UGZ4bjlURnNtbTRjelMwT2czQ1FTZ19zWEJFLXZEcUltNGYzXw?oc=5",
-          "source": "한경매거진",
-          "date": "2026-12-02"
+          "title": "성수동 경수초 옆 11층짜리 IT업무시설 생긴다…용적률 560% 규모 [부동산360]",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92cDNJTGJ3cGcyMXRiSHF1c0RfazNvcEdvMjExLXVRR1ZCNmlHOUdrRFZKRzRLOU1Xd2tJZE40bWlFSWtmNnlqYzNjSUhGTDNYc2h0NVZB?oc=5",
+          "source": "헤럴드경제",
+          "date": "2026-12-04"
         }
       ]
     },
     {
       "topic": "지역소멸·균형발전",
-      "count": 130,
-      "trend_label": "직전 동일기간보다 34건 증가",
+      "count": 131,
+      "trend_label": "직전 동일기간보다 35건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "공간·생활권",
-            "text": "지역소멸·철도축 변화·빈집 관리가 6건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 6
-          },
-          {
-            "label": "사업·공급",
-            "text": "계획 수립 흐름이 3건의 자료에서 확인됐다.",
-            "evidence_count": 3
+            "text": "지역소멸·철도축 변화·빈집 관리가 7건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 7
           },
           {
             "label": "정책·제도",
             "text": "지원 확대 관련 움직임이 2건의 자료에서 반복됐다.",
+            "evidence_count": 2
+          },
+          {
+            "label": "사업·공급",
+            "text": "계획 수립 흐름이 2건의 자료에서 확인됐다.",
             "evidence_count": 2
           }
         ],
@@ -889,6 +895,12 @@
           "date": "2026-11-30"
         },
         {
+          "title": "5차 철도망, 5극3특·메가프로젝트 연계…GTX D·E·F 구축",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uSWw5M2ZPYWNZZzdWVkpzS1RZWUJOdjhuM1JHRmc1c3lRdUs5OHpXdHh0OTdOSVBPSG9vcmxKdjFvZmg3OVF6UTdmMFdEbGNSRDR2SG1UeDRtaDTSAWBBVV95cUxQdkhWdU9yS1o4NEFGOWh3dHhzQ2VjdW03elVoMlhlWjVNaXNNenpfc0gwdVctWXl6YXZ5UDFSZElIX3RNbmp1OFlCNTJqQlZfdm5zSFhhVGVtX1hEYUEySEg?oc=5",
+          "source": "연합뉴스",
+          "date": "2026-12-04"
+        },
+        {
           "title": "천안시, 원도심 활성화·균형발전 성과…도시재생 기관표창",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CMnpIQWZyNUJ4ak8wa0d1eURTVzhnUnVGYnN0VnlHVXFkSDREd0JjYlNoOXRsTWxCRnVVb2xkeHFDTWdpamVoQ2k2eU0xZUFtdHp6MVJXU1ZOQm1jeXliNnhoSkhXbnpGU1E?oc=5",
           "source": "충청매일",
@@ -899,19 +911,13 @@
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EbmtnRTl4QXhCNHJXWkZXLWJsYkllNk83c2hkX3RmWG9iN3Zncm5IYld2X0V2dEtOVWU5cVk2d2tYREViOUEwdWExZmt4dlp5dXdzM3FCSE9QUdIBX0FVX3lxTE5YUC0yNDJiNjhiWGg5RUlfSG55YUpDT1pZMlVuNWQ2UTYzWTlhelpoMW4wX3VRNC0xR09GdTZCQXVRcktLOXNyUXVNYTk5TFIxZ1BOY1VaMW5BSVdwaEI4?oc=5",
           "source": "경향신문",
           "date": "2026-12-03"
-        },
-        {
-          "title": "신안군, 소멸 위기 넘어 지속가능한 섬으로…지방소멸대응기금 100억 확보",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tVF9YaGNCOTBkbkU0Zy1HcDRtUmFCTmtmS1ctS2FvWVZOMnhBeFNoWnBIZ19WUWZpX1RiOGQ1RzlkbjVDeUdtRjVWYy1hSjdkcTYwQlFuYnc0aElrSVFfeEY5VC1IVVRDVUNxWdIBcEFVX3lxTE04X0hqSjBmWFMtYXBYaDVvME5BNWFqN0cwdm5iekJscjllcVpaYjd0RmszMEVfQklWWTZ2ZjdOMFJoeU5YbUo1T0ZWMndkYjNWYjBBZ3ptU0trUk4wVWNKV2pPUnAxa0VSMnlLa3pRcms?oc=5",
-          "source": "글로벌경제신문",
-          "date": "2026-12-02"
         }
       ]
     },
     {
       "topic": "컴팩트시티·미래도시",
-      "count": 85,
-      "trend_label": "직전 동일기간보다 74건 감소",
+      "count": 86,
+      "trend_label": "직전 동일기간보다 73건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -922,8 +928,8 @@
           },
           {
             "label": "안전·환경",
-            "text": "안전관리이 4건의 자료에서 주요 대응 과제로 나타났다.",
-            "evidence_count": 4
+            "text": "안전관리이 3건의 자료에서 주요 대응 과제로 나타났다.",
+            "evidence_count": 3
           },
           {
             "label": "공간·생활권",
@@ -935,6 +941,12 @@
         "topic": "컴팩트시티·미래도시"
       },
       "examples": [
+        {
+          "title": "K-UAM 기술력 세계에 알렸다…13개 기관 국제협력 확대",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVFlMMFpNSWt2ZHBndVQzQVl6SUdiN2c2aTFVeHVPcDV0bEo2cjJxNXJ2Ni1pN2FNbjVTbFVYSGpHVVdLQkFMeTl4NEFINjlpelVadnh0a1hFandJaUs4Ry1FdE0?oc=5",
+          "source": "에너지안전신문",
+          "date": "2026-12-04"
+        },
         {
           "title": "[김창덕의 미래항공교통] 정부,'네오 K-UAM' 추진...한국에 안착할 eVTOL의 조건은",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KcUEtVm5LQWlnYVdTaTVPb2JfVWprQUZFdFVTYl9EVVJmOVk5Z09kTjkwbUltTERCdGlfNEtXRG9MR1ZxX0lTU2w4TlN3R09QRENEWEl2RGxLUDFFQk9DQjd4WWFOcUI5Q3NfVE4yRThoZw?oc=5",
@@ -952,19 +964,13 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xa1pIVkctOUVheDNEWGJ5VDFvX2lnQlk0MnVpRHRDRFNVcHdJT21YVll0U3RhbEMyeFZNeFR4cjQ2My1MczJ3NjkyczI1LVFjU2ZINy1fMjRRbi1XbGtrbVJzclFnTDNLemVaVDhn?oc=5",
           "source": "산업인뉴스",
           "date": "2026-11-27"
-        },
-        {
-          "title": "성호전자, UAM용 필름콘덴서 공급…KAI 기체 장착",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3R2pXVS1KVWRVVEF3N0hDLWtId05xdGZEMjNidXozNXZ2TDJ6RVhubGFPTU1rc21Ob29mMVhQcFFSMmpTOEtOYUZHNDdEcGxNazByNFlUUEVTZWc4RE11MHc4WjJia3N40gFsQVVfeXFMT1JpbUJITGdENHVpMlNqc250MXNOMEdTQnQtNWduY25ETXJZU3lsSjJhTTZNU0ZhRXBWRGQya1lwQ3hjbl9fNk5JS3ZlS1J3eUFNb2NPMVdFMGVTMmxUU2hnWW56REVFcndOOEUt?oc=5",
-          "source": "블로터",
-          "date": "2026-11-27"
         }
       ]
     },
     {
       "topic": "산업단지·지역산업 전환",
-      "count": 83,
-      "trend_label": "직전 동일기간보다 30건 증가",
+      "count": 85,
+      "trend_label": "직전 동일기간보다 32건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -975,14 +981,20 @@
           },
           {
             "label": "사업·공급",
-            "text": "사업 추진·기능·기업 유치·공간·시설 조성 흐름이 9건의 자료에서 확인됐다.",
-            "evidence_count": 9
+            "text": "사업 추진·기능·기업 유치·공간·시설 조성 흐름이 8건의 자료에서 확인됐다.",
+            "evidence_count": 8
           }
         ],
         "note": "",
         "topic": "산업단지·지역산업 전환"
       },
       "examples": [
+        {
+          "title": "남양주시, 왕숙 도시첨단산업단지 주요 행정절차 마무리…경제자족도시 도약",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fMlctMHRURnRwc0N4UzFhOE4xczh3SjlUR29reVljRVNfRHltb3FXa2pLQTN4ellQdEVQaU5Cd2pkUVB6aUdVZlNsTmUwdnBhOU1PS2tNT0xTSEw1dldvWmZwRTdNZ1hfM1pLZ296NmQ?oc=5",
+          "source": "더 데일리가드",
+          "date": "2026-12-03"
+        },
         {
           "title": "의정부시, '의정부다락원지구 도시첨단산업단지 추진' TF 본격 가동",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiUi14TXpjS1lnVDhUT2dvMXctYTlBTHAza0ZsOGYwQ0JIQlBsWGZXdDQyR21SR0w1bUhBNHF3cVp4N1dnUjZobWljQ21EMS1faFJWZEJGRDI2aTdKYUstblJETFltcmZQNEZPYmlIZHMtUdIBckFVX3lxTFBiUi14TXpjS1lnVDhUT2dvMXctYTlBTHAza0ZsOGYwQ0JIQlBsWGZXdDQyR21SR0w1bUhBNHF3cVp4N1dnUjZobWljQ21EMS1faFJWZEJGRDI2aTdKYUstblJETFltcmZQNEZPYmlIZHMtUQ?oc=5",
@@ -1000,12 +1012,6 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iMC00ajBhWjBIUjZzeXlvTDdWUUpNRUJQdnFCT05DbVUwcl9JVU8zeWtBcTBNWFhiR3R0WVhwd3RYOFNCSWxoMW5HcmNQNGpqcFNEVTBXUi1EY3VO?oc=5",
           "source": "뉴스핌",
           "date": "2026-12-01"
-        },
-        {
-          "title": "남양주시, 한국전자전(KES)서 왕숙 도시첨단산업단지 투자유치 나선다:경인투데이뉴스",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3bkw3TmhodS04RVB1MnJEVEEzM0g0M0V2cEM5X1VSR0tWOWhaQUJiVnA2QXJXUG9nWjNjQ2xGMFNGRmg2RjhxUEZQZklrODJ1eTNTWGI3Q0NpbmtqRmVrQWZDWGl0TXgzOGpGRWowQnIxbDhHZXI00gFfQVVfeXFMTkJpOXVkaDNwQ0dxeGs4aDBMcjM4Y25XMDQ5aWk3RktOVmx5YnZaazU1RnJkZi1tZndlMDFEUEU2d2pxcG9XSkV2VTRudVMzWWlkY0VWNUVXRF9JNkJ6T0U?oc=5",
-          "source": "경인투데이뉴스",
-          "date": "2026-12-01"
         }
       ]
     }
@@ -1013,7 +1019,7 @@
   "yearly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 9170,
+      "count": 9193,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1061,7 +1067,7 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 6431,
+      "count": 6468,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1109,7 +1115,7 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 4964,
+      "count": 5000,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1126,8 +1132,8 @@
           },
           {
             "label": "사업·공급",
-            "text": "정비 추진·사업 추진 흐름이 3건의 자료에서 확인됐다.",
-            "evidence_count": 3
+            "text": "정비 추진·사업 추진 흐름이 4건의 자료에서 확인됐다.",
+            "evidence_count": 4
           }
         ],
         "note": "",
@@ -1162,7 +1168,7 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 4924,
+      "count": 4947,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1215,7 +1221,7 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 3254,
+      "count": 3263,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1236,6 +1242,18 @@
       },
       "examples": [
         {
+          "title": "부천 전통시장·골목상권 35곳 ‘통큰 세일’…최대 20% 환급",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZdTk2ajJ4YkRqUUZXWlQzMHVMUl9FS05CUjhXWnV4dGRXQ1NwVHVrSnYweTY4cTNFUmJqZmpOUHlyLUpGUEh1elJuVmc0VnVRbkZzNTJsWHJJYjVhZnZDSlVqN0ZiVjhhVWRCUndLMA?oc=5",
+          "source": "중부일보",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "종료 앞둔 `대구로` 판로 공백 없다…`전통시장 골목상권 서비스 계속 유지`",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QMEkyMHpBd0h6S0FnZVNDcHgtOUpTU3ZQRFBnQlRBYmJqYXVDNUd4bzJoZUxkeFZoX0lOUmVzX3JibThKbzVEbEdKaWxqM09nNmswQzZBbVNBam1xYzBkNlVn?oc=5",
+          "source": "매일신문",
+          "date": "2026-12-03"
+        },
+        {
           "title": "부천시, 전통시장·골목상권 35곳서 ‘경기 살리기 통큰 세일’",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYV29PRFAxczF5VHIyM25CaDhXb2FGUFlwRm1FWUtTWVI2Q3I2ckYtVzZrTVM3N2ZNVTRvTURnMjFjckV3NjI5NXRB?oc=5",
           "source": "경기평화신문",
@@ -1246,24 +1264,12 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Makk0WEFSSVJvSURHZW5ZNFNLaW4tXzI4UzV6MU1sWlQ1WTdIOGpKLTZuQUhZUmVsUkhjNC1fRExTb1lxeUsxa051SHJWR2JQN21mQVFkcEpiVTgxb0pQZWJNVmFoVlk?oc=5",
           "source": "파주에서신문",
           "date": "2026-11-30"
-        },
-        {
-          "title": "파주시, 전통시장·골목상권 파주페이 결제액 연말 5% 환급",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TYU9wSTVZOGtyUXpCNTlWeVd3M0lqVWNnMWptT3lxSFBPZ2ZaczYzakFWX1Z0d09oTXpmOVAwVTNOY0NYVF9ZQjdXN0FjdmNwNVRXOGZYQlI3MS13RHYzYWRPOFk?oc=5",
-          "source": "매일일보",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "춘천시, 전통시장·골목상권 활성화로 지역경제 회복 지원",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2SlE3M0dVSmNZdzhrandiYkVIYTRtRjNtOEdIMWdEY0RJNDVLZ1luRU9YVGNaaG0zVENub3pFTGwwZjhHQ3IyckRSTzNOYTUxdzdBQXBfQW5fZ2pUd20zb0F5VVk?oc=5",
-          "source": "https://www.entv.kr/",
-          "date": "2026-11-28"
         }
       ]
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 1230,
+      "count": 1233,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1316,7 +1322,7 @@
     },
     {
       "topic": "토지·부동산시장",
-      "count": 1051,
+      "count": 1054,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1369,7 +1375,7 @@
     },
     {
       "topic": "컴팩트시티·미래도시",
-      "count": 913,
+      "count": 914,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1381,8 +1387,8 @@
           },
           {
             "label": "안전·환경",
-            "text": "안전관리이 4건의 자료에서 주요 대응 과제로 나타났다.",
-            "evidence_count": 4
+            "text": "안전관리이 3건의 자료에서 주요 대응 과제로 나타났다.",
+            "evidence_count": 3
           },
           {
             "label": "공간·생활권",
@@ -1394,6 +1400,12 @@
         "topic": "컴팩트시티·미래도시"
       },
       "examples": [
+        {
+          "title": "K-UAM 기술력 세계에 알렸다…13개 기관 국제협력 확대",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVFlMMFpNSWt2ZHBndVQzQVl6SUdiN2c2aTFVeHVPcDV0bEo2cjJxNXJ2Ni1pN2FNbjVTbFVYSGpHVVdLQkFMeTl4NEFINjlpelVadnh0a1hFandJaUs4Ry1FdE0?oc=5",
+          "source": "에너지안전신문",
+          "date": "2026-12-04"
+        },
         {
           "title": "[김창덕의 미래항공교통] 정부,'네오 K-UAM' 추진...한국에 안착할 eVTOL의 조건은",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KcUEtVm5LQWlnYVdTaTVPb2JfVWprQUZFdFVTYl9EVVJmOVk5Z09kTjkwbUltTERCdGlfNEtXRG9MR1ZxX0lTU2w4TlN3R09QRENEWEl2RGxLUDFFQk9DQjd4WWFOcUI5Q3NfVE4yRThoZw?oc=5",
@@ -1411,26 +1423,20 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xa1pIVkctOUVheDNEWGJ5VDFvX2lnQlk0MnVpRHRDRFNVcHdJT21YVll0U3RhbEMyeFZNeFR4cjQ2My1MczJ3NjkyczI1LVFjU2ZINy1fMjRRbi1XbGtrbVJzclFnTDNLemVaVDhn?oc=5",
           "source": "산업인뉴스",
           "date": "2026-11-27"
-        },
-        {
-          "title": "성호전자, UAM용 필름콘덴서 공급…KAI 기체 장착",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3R2pXVS1KVWRVVEF3N0hDLWtId05xdGZEMjNidXozNXZ2TDJ6RVhubGFPTU1rc21Ob29mMVhQcFFSMmpTOEtOYUZHNDdEcGxNazByNFlUUEVTZWc4RE11MHc4WjJia3N40gFsQVVfeXFMT1JpbUJITGdENHVpMlNqc250MXNOMEdTQnQtNWduY25ETXJZU3lsSjJhTTZNU0ZhRXBWRGQya1lwQ3hjbl9fNk5JS3ZlS1J3eUFNb2NPMVdFMGVTMmxUU2hnWW56REVFcndOOEUt?oc=5",
-          "source": "블로터",
-          "date": "2026-11-27"
         }
       ]
     },
     {
       "topic": "지역소멸·균형발전",
-      "count": 586,
+      "count": 587,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "공간·생활권",
-            "text": "인구 변화·지역소멸·교통체계 변화가 8건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 8
+            "text": "인구 변화·지역소멸·철도축 변화가 9건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 9
           },
           {
             "label": "사업·공급",
@@ -1470,7 +1476,7 @@
     },
     {
       "topic": "공업지역·산업단지 제도",
-      "count": 568,
+      "count": 569,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
