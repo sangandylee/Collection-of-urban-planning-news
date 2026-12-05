@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05 13:01 KST",
+  "updated_at": "2026-12-05 20:20 KST",
   "coverage": {
-    "items": 33130,
+    "items": 33169,
     "oldest": "2025-12-06",
     "newest": "2026-12-05",
     "days_covered": 365,
@@ -10,8 +10,8 @@
   "weekly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 391,
-      "trend_label": "직전 동일기간보다 150건 감소",
+      "count": 403,
+      "trend_label": "직전 동일기간보다 138건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -58,26 +58,32 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 371,
-      "trend_label": "직전 동일기간보다 134건 증가",
+      "count": 384,
+      "trend_label": "직전 동일기간보다 147건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "공간·생활권",
-            "text": "철도축 변화·역세권 재편·교통체계 변화가 15건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "text": "철도축 변화·교통체계 변화·역세권 재편가 15건의 자료에서 공간 변화의 핵심으로 나타났다.",
             "evidence_count": 15
           },
           {
             "label": "사업·공급",
-            "text": "계획 수립·사업 추진 흐름이 7건의 자료에서 확인됐다.",
-            "evidence_count": 7
+            "text": "계획 수립·사업 추진 흐름이 6건의 자료에서 확인됐다.",
+            "evidence_count": 6
           }
         ],
         "note": "",
         "topic": "철도·광역교통·역세권"
       },
       "examples": [
+        {
+          "title": "안산시, GTX-F·인천공항행 KTX 국가철도망 계획안 반영… 광역교통망 확충 청신호",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4X2pPdmtVZE5YenB1N0F3SDJoTXpXQ3d4UlhPQ0NYS0VPRkczaW82UVJkd0JuZGxLRUNzWFhzUm1KRml1R0lsMW9KOHhFSnNSeU9kcklIMFEzWHZtWnhBeGRoX2lWb3hKN0E?oc=5",
+          "source": "천지일보",
+          "date": "2026-12-05"
+        },
         {
           "title": "부천시, GTX 3개 노선 '국가철도망안 반영'…역세권 개발 구상 추진",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JdmRvbmJjRTFKLTd3bVRnY2l3cjZwQ1otNHIwOE5yYUpXT0dKUlFnd3BYR0pXZm04YlBZYUpiNGNZd2RoLVJGUmZBUy1iZw?oc=5",
@@ -95,19 +101,13 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGS3paOUdPWGRVTGZIbFFZVVhHaGJOOEJQV2N4MUkzQnRnM0NqYlhvdXJtQUNHTnhqRGVfTy1mYXhYRkFPaUZueENrbC1fMzBNSEV2UVNQQl9YcWFYNjdRT0tpQkxVT3Zwb2ZHYWJn?oc=5",
           "source": "영종뉴스",
           "date": "2026-12-02"
-        },
-        {
-          "title": "'5차 철도망' 평택지제역, 선로는 넓어진다…‘메가역세권’ 가를 GTX",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3WjduclA3WWMxcGw2VEVPQjJMWnlDTFpKNGNhVmZQVlpMMFN5bGdBVmpESXc5ekp1bUkzWFVBOWlndVMwODR3dkxmejNGRmtteEdSaFg0YTE2Mk1tLWZyMGdJS3plbUVkanc?oc=5",
-          "source": "OBC 뉴스",
-          "date": "2026-12-02"
         }
       ]
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 300,
-      "trend_label": "직전 동일기간보다 10건 증가",
+      "count": 306,
+      "trend_label": "직전 동일기간보다 16건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -159,15 +159,15 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 167,
-      "trend_label": "직전 동일기간보다 51건 감소",
+      "count": 173,
+      "trend_label": "직전 동일기간보다 45건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "사업·공급",
-            "text": "계획 수립·공급 확대·정비 추진 흐름이 7건의 자료에서 확인됐다.",
-            "evidence_count": 7
+            "text": "계획 수립·공급 확대·정비 추진 흐름이 8건의 자료에서 확인됐다.",
+            "evidence_count": 8
           },
           {
             "label": "정책·제도",
@@ -176,8 +176,8 @@
           },
           {
             "label": "시장·비용",
-            "text": "거래 변화 문제가 4건의 자료에서 주요 관심사로 나타났다.",
-            "evidence_count": 4
+            "text": "거래 변화·사업성 문제가 5건의 자료에서 주요 관심사로 나타났다.",
+            "evidence_count": 5
           }
         ],
         "note": "",
@@ -212,8 +212,8 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 151,
-      "trend_label": "직전 동일기간보다 38건 감소",
+      "count": 154,
+      "trend_label": "직전 동일기간보다 35건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -308,8 +308,8 @@
     },
     {
       "topic": "토지·부동산시장",
-      "count": 22,
-      "trend_label": "직전 동일기간보다 1건 증가",
+      "count": 23,
+      "trend_label": "직전 동일기간보다 2건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -324,9 +324,9 @@
             "evidence_count": 5
           },
           {
-            "label": "시장·비용",
-            "text": "거래 변화·가격 변동 문제가 4건의 자료에서 주요 관심사로 나타났다.",
-            "evidence_count": 4
+            "label": "사업·공급",
+            "text": "정비 추진·공급 확대·사업 추진 흐름이 3건의 자료에서 확인됐다.",
+            "evidence_count": 3
           }
         ],
         "note": "",
@@ -340,6 +340,12 @@
           "date": "2026-11-29"
         },
         {
+          "title": "재건축 ‘다수결의 함정’…상가 소유자 차별 시 ‘부메랑’[똑똑한부동산]",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1NneFVhTkg2eHRWdHRlU21MUnlBTlFYSlpuT0JseG1ubUg2NVBobXJXMlBqaDY4bk1oaVFkNnVzajNqdk9QbG55OFlEVTZ3STE5bVpZQkpkZldQaHJhX3N5bXMwaHRMTmhVMWw4X0pRQjUybHhQc0MwTnpSWk92eg?oc=5",
+          "source": "이데일리",
+          "date": "2026-12-05"
+        },
+        {
           "title": "내방역 역세권·현대연립 등 서초·구로서 총 1101가구 공급…정비사업 속도 [부동산360]",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qeVdGaEtHUDNiVG8wU0RValhwY3pGaUkyekxCRnQ5M1pKTXdOcGxRbVFyRjhtT2NBcEhZOGx0R2ZZS1pqV2p3RlhPbmh3TFVXZVB0eDNPck45eUhNdkFRcjIzYw?oc=5",
           "source": "헤럴드경제",
@@ -350,12 +356,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92cDNJTGJ3cGcyMXRiSHF1c0RfazNvcEdvMjExLXVRR1ZCNmlHOUdrRFZKRzRLOU1Xd2tJZE40bWlFSWtmNnlqYzNjSUhGTDNYc2h0NVZB?oc=5",
           "source": "헤럴드경제",
           "date": "2026-12-04"
-        },
-        {
-          "title": "수색역 앞 28층 장기전세 재개발 신설, 신사동 재개발은 86세대 줄어",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwempyaVEwb2dKQUd2eWR4Rlhha3JjRm83UXpFQVI2cDNDUFJJVG1MYU5vanNOdUsyRi1MMHVNRmNKdVBjZ3QxY3pOV2JqTWFFdVgtd2o1WUdpSkc4OG9iNXdDai0ydTQ?oc=5",
-          "source": "은평시민신문",
-          "date": "2026-12-03"
         }
       ]
     },
@@ -512,8 +512,8 @@
   "monthly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 2022,
-      "trend_label": "직전 동일기간보다 316건 증가",
+      "count": 2034,
+      "trend_label": "직전 동일기간보다 328건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -560,8 +560,8 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 1355,
-      "trend_label": "직전 동일기간보다 176건 증가",
+      "count": 1368,
+      "trend_label": "직전 동일기간보다 189건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -572,14 +572,20 @@
           },
           {
             "label": "사업·공급",
-            "text": "계획 수립·사업 추진 흐름이 7건의 자료에서 확인됐다.",
-            "evidence_count": 7
+            "text": "계획 수립·사업 추진 흐름이 8건의 자료에서 확인됐다.",
+            "evidence_count": 8
           }
         ],
         "note": "",
         "topic": "철도·광역교통·역세권"
       },
       "examples": [
+        {
+          "title": "안산시, GTX-F·인천공항행 KTX 국가철도망 계획안 반영… 광역교통망 확충 청신호",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4X2pPdmtVZE5YenB1N0F3SDJoTXpXQ3d4UlhPQ0NYS0VPRkczaW82UVJkd0JuZGxLRUNzWFhzUm1KRml1R0lsMW9KOHhFSnNSeU9kcklIMFEzWHZtWnhBeGRoX2lWb3hKN0E?oc=5",
+          "source": "천지일보",
+          "date": "2026-12-05"
+        },
         {
           "title": "부천시, GTX 3개 노선 '국가철도망안 반영'…역세권 개발 구상 추진",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JdmRvbmJjRTFKLTd3bVRnY2l3cjZwQ1otNHIwOE5yYUpXT0dKUlFnd3BYR0pXZm04YlBZYUpiNGNZd2RoLVJGUmZBUy1iZw?oc=5",
@@ -597,19 +603,13 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGS3paOUdPWGRVTGZIbFFZVVhHaGJOOEJQV2N4MUkzQnRnM0NqYlhvdXJtQUNHTnhqRGVfTy1mYXhYRkFPaUZueENrbC1fMzBNSEV2UVNQQl9YcWFYNjdRT0tpQkxVT3Zwb2ZHYWJn?oc=5",
           "source": "영종뉴스",
           "date": "2026-12-02"
-        },
-        {
-          "title": "'5차 철도망' 평택지제역, 선로는 넓어진다…‘메가역세권’ 가를 GTX",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3WjduclA3WWMxcGw2VEVPQjJMWnlDTFpKNGNhVmZQVlpMMFN5bGdBVmpESXc5ekp1bUkzWFVBOWlndVMwODR3dkxmejNGRmtteEdSaFg0YTE2Mk1tLWZyMGdJS3plbUVkanc?oc=5",
-          "source": "OBC 뉴스",
-          "date": "2026-12-02"
         }
       ]
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 992,
-      "trend_label": "직전 동일기간보다 99건 증가",
+      "count": 998,
+      "trend_label": "직전 동일기간보다 105건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -661,8 +661,8 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 804,
-      "trend_label": "직전 동일기간보다 137건 감소",
+      "count": 810,
+      "trend_label": "직전 동일기간보다 131건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -714,8 +714,8 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 670,
-      "trend_label": "직전 동일기간보다 12건 감소",
+      "count": 673,
+      "trend_label": "직전 동일기간보다 9건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -814,6 +814,59 @@
       ]
     },
     {
+      "topic": "토지·부동산시장",
+      "count": 136,
+      "trend_label": "직전 동일기간보다 100건 감소",
+      "analyzed_count": 15,
+      "summary": {
+        "points": [
+          {
+            "label": "정책·제도",
+            "text": "구역·사업 지정·규제 완화·제도 시행 관련 움직임이 5건의 자료에서 반복됐다.",
+            "evidence_count": 5
+          },
+          {
+            "label": "사업·공급",
+            "text": "정비 추진·공급 확대·사업 추진 흐름이 4건의 자료에서 확인됐다.",
+            "evidence_count": 4
+          },
+          {
+            "label": "공간·생활권",
+            "text": "역세권 재편·개발밀도 변화·철도축 변화가 4건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 4
+          }
+        ],
+        "note": "",
+        "topic": "토지·부동산시장"
+      },
+      "examples": [
+        {
+          "title": "경기도, “전세사기 예방서비스 제공 중개사무소, 12월부터 네이버부동산에서 확인하세요”",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWC15ODdheHJ6NDNPUHB2VzFMYzBoNWhnQm5GZ0xmQ3p1MU9keXEyQjJqRGs5dERKMC12OWRaY0RkdlNETnQwMERMUE5fMm1TUFdvcEpzV2FLNzlFbmRmRGZOX0owYW9XS2VQN0N3SGMxU0ZWZFROWHNTdDIzR3pKQXFxVUg?oc=5",
+          "source": "경기도",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "[부동산 손품노트] '닥공' 발표보다 정비사업 일정표 확인하라 … 서울 집값 핵심변수 총정리",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOZTB5MEp1Yk9wZ2p5MVJWYzEyellvOUhhT0Nna1E3NmlSeWl0YVlUYnd4cmtQY3hOaUpCN1MtZmRaSEV4cEhQNk5EcDdRUUhkZzJDNGQzU3U?oc=5",
+          "source": "매일경제",
+          "date": "2026-11-15"
+        },
+        {
+          "title": "재건축 ‘다수결의 함정’…상가 소유자 차별 시 ‘부메랑’[똑똑한부동산]",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1NneFVhTkg2eHRWdHRlU21MUnlBTlFYSlpuT0JseG1ubUg2NVBobXJXMlBqaDY4bk1oaVFkNnVzajNqdk9QbG55OFlEVTZ3STE5bVpZQkpkZldQaHJhX3N5bXMwaHRMTmhVMWw4X0pRQjUybHhQc0MwTnpSWk92eg?oc=5",
+          "source": "이데일리",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "내방역 역세권·현대연립 등 서초·구로서 총 1101가구 공급…정비사업 속도 [부동산360]",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qeVdGaEtHUDNiVG8wU0RValhwY3pGaUkyekxCRnQ5M1pKTXdOcGxRbVFyRjhtT2NBcEhZOGx0R2ZZS1pqV2p3RlhPbmh3TFVXZVB0eDNPck45eUhNdkFRcjIzYw?oc=5",
+          "source": "헤럴드경제",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
       "topic": "지역소멸·균형발전",
       "count": 135,
       "trend_label": "직전 동일기간보다 42건 증가",
@@ -857,59 +910,6 @@
           "title": "5차 철도망, 5극3특 지원·GTX 신설…고용유발 90만명·경제효과 362조",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FWDcyRE5KemZRVFdzWUJOajRYbUtJRGhrMURnT0xDb1VweUlyTDlVa3hsOG5HYjZrVmlwQThZelduNVBVVXlaU3BTaW0wajJYZWZJOWtibFRpc3lfZVFPX01XZVk?oc=5",
           "source": "매일일보",
-          "date": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "topic": "토지·부동산시장",
-      "count": 135,
-      "trend_label": "직전 동일기간보다 101건 감소",
-      "analyzed_count": 15,
-      "summary": {
-        "points": [
-          {
-            "label": "정책·제도",
-            "text": "구역·사업 지정·규제 완화·제도 시행 관련 움직임이 5건의 자료에서 반복됐다.",
-            "evidence_count": 5
-          },
-          {
-            "label": "공간·생활권",
-            "text": "역세권 재편·개발밀도 변화·철도축 변화가 5건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 5
-          },
-          {
-            "label": "사업·공급",
-            "text": "정비 추진·공급 확대·사업 추진 흐름이 4건의 자료에서 확인됐다.",
-            "evidence_count": 4
-          }
-        ],
-        "note": "",
-        "topic": "토지·부동산시장"
-      },
-      "examples": [
-        {
-          "title": "경기도, “전세사기 예방서비스 제공 중개사무소, 12월부터 네이버부동산에서 확인하세요”",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWC15ODdheHJ6NDNPUHB2VzFMYzBoNWhnQm5GZ0xmQ3p1MU9keXEyQjJqRGs5dERKMC12OWRaY0RkdlNETnQwMERMUE5fMm1TUFdvcEpzV2FLNzlFbmRmRGZOX0owYW9XS2VQN0N3SGMxU0ZWZFROWHNTdDIzR3pKQXFxVUg?oc=5",
-          "source": "경기도",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "[부동산 손품노트] '닥공' 발표보다 정비사업 일정표 확인하라 … 서울 집값 핵심변수 총정리",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOZTB5MEp1Yk9wZ2p5MVJWYzEyellvOUhhT0Nna1E3NmlSeWl0YVlUYnd4cmtQY3hOaUpCN1MtZmRaSEV4cEhQNk5EcDdRUUhkZzJDNGQzU3U?oc=5",
-          "source": "매일경제",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "내방역 역세권·현대연립 등 서초·구로서 총 1101가구 공급…정비사업 속도 [부동산360]",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qeVdGaEtHUDNiVG8wU0RValhwY3pGaUkyekxCRnQ5M1pKTXdOcGxRbVFyRjhtT2NBcEhZOGx0R2ZZS1pqV2p3RlhPbmh3TFVXZVB0eDNPck45eUhNdkFRcjIzYw?oc=5",
-          "source": "헤럴드경제",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "성수동 경수초 옆 11층짜리 IT업무시설 생긴다…용적률 560% 규모 [부동산360]",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92cDNJTGJ3cGcyMXRiSHF1c0RfazNvcEdvMjExLXVRR1ZCNmlHOUdrRFZKRzRLOU1Xd2tJZE40bWlFSWtmNnlqYzNjSUhGTDNYc2h0NVZB?oc=5",
-          "source": "헤럴드경제",
           "date": "2026-12-04"
         }
       ]
@@ -1019,7 +1019,7 @@
   "yearly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 9254,
+      "count": 9266,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1067,7 +1067,7 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 6564,
+      "count": 6577,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1079,14 +1079,20 @@
           },
           {
             "label": "사업·공급",
-            "text": "계획 수립·사업 추진 흐름이 7건의 자료에서 확인됐다.",
-            "evidence_count": 7
+            "text": "계획 수립·사업 추진 흐름이 8건의 자료에서 확인됐다.",
+            "evidence_count": 8
           }
         ],
         "note": "",
         "topic": "철도·광역교통·역세권"
       },
       "examples": [
+        {
+          "title": "안산시, GTX-F·인천공항행 KTX 국가철도망 계획안 반영… 광역교통망 확충 청신호",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4X2pPdmtVZE5YenB1N0F3SDJoTXpXQ3d4UlhPQ0NYS0VPRkczaW82UVJkd0JuZGxLRUNzWFhzUm1KRml1R0lsMW9KOHhFSnNSeU9kcklIMFEzWHZtWnhBeGRoX2lWb3hKN0E?oc=5",
+          "source": "천지일보",
+          "date": "2026-12-05"
+        },
         {
           "title": "부천시, GTX 3개 노선 '국가철도망안 반영'…역세권 개발 구상 추진",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JdmRvbmJjRTFKLTd3bVRnY2l3cjZwQ1otNHIwOE5yYUpXT0dKUlFnd3BYR0pXZm04YlBZYUpiNGNZd2RoLVJGUmZBUy1iZw?oc=5",
@@ -1104,18 +1110,12 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGS3paOUdPWGRVTGZIbFFZVVhHaGJOOEJQV2N4MUkzQnRnM0NqYlhvdXJtQUNHTnhqRGVfTy1mYXhYRkFPaUZueENrbC1fMzBNSEV2UVNQQl9YcWFYNjdRT0tpQkxVT3Zwb2ZHYWJn?oc=5",
           "source": "영종뉴스",
           "date": "2026-12-02"
-        },
-        {
-          "title": "'5차 철도망' 평택지제역, 선로는 넓어진다…‘메가역세권’ 가를 GTX",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3WjduclA3WWMxcGw2VEVPQjJMWnlDTFpKNGNhVmZQVlpMMFN5bGdBVmpESXc5ekp1bUkzWFVBOWlndVMwODR3dkxmejNGRmtteEdSaFg0YTE2Mk1tLWZyMGdJS3plbUVkanc?oc=5",
-          "source": "OBC 뉴스",
-          "date": "2026-12-02"
         }
       ]
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 5052,
+      "count": 5058,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1168,7 +1168,7 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 4974,
+      "count": 4980,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1221,7 +1221,7 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 3280,
+      "count": 3283,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1286,7 +1286,7 @@
           },
           {
             "label": "정책·제도",
-            "text": "제도 시행·구역·사업 지정·계획·사업 승인 관련 움직임이 3건의 자료에서 반복됐다.",
+            "text": "제도 시행·계획·사업 승인·구역·사업 지정 관련 움직임이 3건의 자료에서 반복됐다.",
             "evidence_count": 3
           }
         ],
@@ -1322,7 +1322,7 @@
     },
     {
       "topic": "토지·부동산시장",
-      "count": 1055,
+      "count": 1056,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
