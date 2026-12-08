@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-08 22:49 KST",
+  "updated_at": "2026-12-09 06:31 KST",
   "monthly": [
     {
       "word": "정비사업(재건축·재개발)",
-      "count": 2002
+      "count": 1902
     },
     {
       "word": "도시재생",
-      "count": 554
+      "count": 541
     },
     {
       "word": "조합",
-      "count": 499
+      "count": 472
     },
     {
       "word": "GTX",
-      "count": 461
+      "count": 449
     },
     {
       "word": "원도심",
-      "count": 444
+      "count": 440
     },
     {
       "word": "골목상권",
-      "count": 367
+      "count": 353
     },
     {
       "word": "역세권",
-      "count": 342
-    },
-    {
-      "word": "도시철도",
-      "count": 242
+      "count": 326
     },
     {
       "word": "필지",
-      "count": 226
+      "count": 213
+    },
+    {
+      "word": "도시철도",
+      "count": 211
     },
     {
       "word": "빈집",
-      "count": 173
+      "count": 168
     },
     {
       "word": "광역교통",
-      "count": 141
+      "count": 146
     },
     {
       "word": "용적률",
-      "count": 126
+      "count": 123
     },
     {
       "word": "철도지하화",
@@ -55,89 +55,89 @@
     },
     {
       "word": "개발밀도",
-      "count": 99
+      "count": 98
     },
     {
       "word": "균형발전",
-      "count": 96
+      "count": 90
     },
     {
       "word": "공공기여",
-      "count": 83
-    },
-    {
-      "word": "UAM·PAV",
-      "count": 73
+      "count": 82
     },
     {
       "word": "노후계획도시",
-      "count": 63
+      "count": 60
     },
     {
-      "word": "산업단지",
-      "count": 59
+      "word": "UAM·PAV",
+      "count": 57
     },
     {
       "word": "전통시장",
-      "count": 57
+      "count": 56
+    },
+    {
+      "word": "산업단지",
+      "count": 55
     }
   ],
   "quarterly": [
     {
       "word": "정비사업(재건축·재개발)",
-      "count": 4835
+      "count": 4788
     },
     {
       "word": "원도심",
-      "count": 1226
+      "count": 1220
     },
     {
       "word": "도시재생",
-      "count": 1136
+      "count": 1104
     },
     {
       "word": "조합",
-      "count": 1091
+      "count": 1082
     },
     {
       "word": "골목상권",
-      "count": 1063
+      "count": 1052
     },
     {
       "word": "역세권",
-      "count": 1053
+      "count": 1036
     },
     {
       "word": "GTX",
-      "count": 1024
+      "count": 1018
     },
     {
       "word": "도시철도",
-      "count": 706
+      "count": 696
     },
     {
       "word": "필지",
-      "count": 688
+      "count": 683
     },
     {
       "word": "용적률",
-      "count": 557
+      "count": 556
     },
     {
       "word": "빈집",
-      "count": 545
+      "count": 531
     },
     {
       "word": "UAM·PAV",
-      "count": 349
+      "count": 327
     },
     {
       "word": "광역교통",
-      "count": 277
+      "count": 282
     },
     {
       "word": "개발밀도",
-      "count": 260
+      "count": 257
     },
     {
       "word": "산업단지",
@@ -148,16 +148,16 @@
       "count": 190
     },
     {
-      "word": "지구단위계획",
-      "count": 189
+      "word": "전통시장",
+      "count": 183
     },
     {
-      "word": "전통시장",
-      "count": 184
+      "word": "지구단위계획",
+      "count": 176
     },
     {
       "word": "노후계획도시",
-      "count": 164
+      "count": 157
     },
     {
       "word": "공공기여",
@@ -167,43 +167,43 @@
   "yearly": [
     {
       "word": "정비사업(재건축·재개발)",
-      "count": 9075
+      "count": 9071
     },
     {
       "word": "원도심",
-      "count": 2263
+      "count": 2266
     },
     {
       "word": "도시재생",
-      "count": 2116
+      "count": 2118
     },
     {
       "word": "역세권",
-      "count": 1984
+      "count": 1985
     },
     {
       "word": "골목상권",
-      "count": 1831
+      "count": 1834
     },
     {
       "word": "조합",
-      "count": 1749
+      "count": 1751
     },
     {
       "word": "GTX",
-      "count": 1584
+      "count": 1587
     },
     {
       "word": "도시철도",
-      "count": 1492
+      "count": 1493
     },
     {
       "word": "필지",
-      "count": 1417
+      "count": 1419
     },
     {
       "word": "용적률",
-      "count": 1175
+      "count": 1176
     },
     {
       "word": "빈집",
@@ -215,7 +215,7 @@
     },
     {
       "word": "광역교통",
-      "count": 523
+      "count": 528
     },
     {
       "word": "개발밀도",
@@ -239,7 +239,7 @@
     },
     {
       "word": "노후계획도시",
-      "count": 345
+      "count": 344
     },
     {
       "word": "공공주택",
