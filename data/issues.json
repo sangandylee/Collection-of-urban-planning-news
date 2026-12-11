@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-11 20:53 KST",
+  "updated_at": "2026-12-12 03:52 KST",
   "coverage": {
-    "items": 34396,
-    "oldest": "2025-12-12",
+    "items": 34419,
+    "oldest": "2025-12-14",
     "newest": "2026-12-11",
-    "days_covered": 365,
+    "days_covered": 363,
     "complete": true
   },
   "weekly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 321,
-      "trend_label": "직전 동일기간보다 122건 감소",
+      "count": 318,
+      "trend_label": "직전 동일기간보다 123건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -27,8 +27,8 @@
           },
           {
             "label": "시장·비용",
-            "text": "공사비·비용 부담 문제가 3건의 자료에서 주요 관심사로 나타났다.",
-            "evidence_count": 3
+            "text": "공사비 문제가 2건의 자료에서 주요 관심사로 나타났다.",
+            "evidence_count": 2
           }
         ],
         "note": "",
@@ -54,29 +54,29 @@
           "date": "2026-12-10"
         },
         {
-          "title": "[건국대 도시정비사업전문가과정 14기] “재개발·재건축, 미래 도시의 변화를 읽어야”",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92LTVXM3pkdUd6MFN5MlFZdG5nV1l2SXcwLUV3REhxSnA2WHczWXAxTHNXZ0ZwYVY2ZU5MU1lrOUE1Q2dTTDczOFR5ZllpblRDMFZ6WWhrNV9BYy1EWE15c2NoRHF6SXVNUzd5RdIBcEFVX3lxTE5qUDNKU1FhaWZ2YThuM2l6bE1reVFkbjRzaGRtQnlSZmhhWmVycHBYb3hhVnE3TXEwRGhpU2pjZUFBcWJoZHdadHBoZFlCS194ZEd0ekpUNWRtajV0ZEQxSmJ4cUFFVjJEQlItOW9XQ0w?oc=5",
-          "source": "한국도시환경헤럴드",
-          "date": "2026-12-08"
+          "title": "우리자산신탁, 부천 한아름마을 재건축 예비사업시행자 지정 신청",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sZTJEZ0lsQndRVmNjdzl5RmtpdGxqeVdDMTA1MzhwUGZJSzdINkN1WUFTdUp3aDdsZ1dsbXRZUHRNRW5kUEdfRDFDWm9EWUdXcmo5Z3JCajAwbHBoZ05FOTVhV1ZsNk4wYWRkT0FkWGYzX1RyZ1HSAWZBVV95cUxNTlA3YllveGxLRGlnVU5ySWdGcUNTdEF4SDJIeDRYNzZVVl9qVkx2dWlWX2t1eDNyM25XSm5XaW1lUi13NlEtU0dJNXptRUk5WmlQLUhVTkJ4MEJNQXRzRk9DbWJRWmc?oc=5",
+          "source": "동아일보",
+          "date": "2026-12-10"
         }
       ]
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 309,
-      "trend_label": "직전 동일기간보다 70건 감소",
+      "count": 288,
+      "trend_label": "직전 동일기간보다 118건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "공간·생활권",
-            "text": "철도축 변화·교통체계 변화·역세권 재편가 15건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "text": "철도축 변화·교통체계 변화·생활권 변화가 15건의 자료에서 공간 변화의 핵심으로 나타났다.",
             "evidence_count": 15
           },
           {
             "label": "사업·공급",
-            "text": "계획 수립·사업 추진 흐름이 6건의 자료에서 확인됐다.",
-            "evidence_count": 6
+            "text": "계획 수립·사업 추진 흐름이 5건의 자료에서 확인됐다.",
+            "evidence_count": 5
           }
         ],
         "note": "",
@@ -111,8 +111,8 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 283,
-      "trend_label": "직전 동일기간보다 30건 감소",
+      "count": 278,
+      "trend_label": "직전 동일기간보다 38건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -164,8 +164,8 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 210,
-      "trend_label": "직전 동일기간보다 27건 증가",
+      "count": 205,
+      "trend_label": "직전 동일기간보다 21건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -217,8 +217,8 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 91,
-      "trend_label": "직전 동일기간보다 76건 감소",
+      "count": 95,
+      "trend_label": "직전 동일기간보다 63건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -229,8 +229,8 @@
           },
           {
             "label": "정책·제도",
-            "text": "관리 강화·지원 확대·구역·사업 지정 관련 움직임이 3건의 자료에서 반복됐다.",
-            "evidence_count": 3
+            "text": "지원 확대·구역·사업 지정·관리 강화 관련 움직임이 4건의 자료에서 반복됐다.",
+            "evidence_count": 4
           }
         ],
         "note": "",
@@ -265,8 +265,8 @@
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 54,
-      "trend_label": "직전 동일기간보다 15건 증가",
+      "count": 55,
+      "trend_label": "직전 동일기간보다 18건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -318,8 +318,8 @@
     },
     {
       "topic": "컴팩트시티·미래도시",
-      "count": 31,
-      "trend_label": "직전 동일기간보다 29건 증가",
+      "count": 32,
+      "trend_label": "직전 동일기간보다 30건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -332,12 +332,23 @@
             "label": "공간·생활권",
             "text": "철도축 변화가 3건의 자료에서 공간 변화의 핵심으로 나타났다.",
             "evidence_count": 3
+          },
+          {
+            "label": "정책·제도",
+            "text": "관리 강화·구역·사업 지정 관련 움직임이 2건의 자료에서 반복됐다.",
+            "evidence_count": 2
           }
         ],
         "note": "",
         "topic": "컴팩트시티·미래도시"
       },
       "examples": [
+        {
+          "title": "항공안전기술원, 2028년 UAM 상용화 대비 글로벌 인증 협력 강화",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaTDVEUkhjcGV1V3NWZGdYR01Mc3o1bDVYR2VtaFRNNE9kcEpzRjYtaU5YMXRQOUtfYlFGU0pPV2FiaWR3WWtab2ZYSnZjUlQ2dE1KLWlja0s4TS1sQlJzZnFCenFjUW1JMEUw?oc=5",
+          "source": "비즈월드",
+          "date": "2026-12-11"
+        },
         {
           "title": "항공안전기술원, 2026년 K-UAM 국제 콘퍼런스 개최",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91Uktwb3hqdXREdTZjZ1BneEd3RFN0aFR4Sjh5c3BHNldDQTExQWN6MHRiZ1Q2U3oxVGNzd1F1YUZGZkhVX3RYSk1YblB2WFNBZG1BNUVuVlYzUmVzeDRpSFo1b1R2Nk81SGdR?oc=5",
@@ -355,19 +366,13 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lYm1OV3pVLXVaT1p0b1hUY2ZIWG1hRlNRRnNRZkFTYU54V01OYkQyYTVVTmZvUUNGbEllVFNMZFE4U0wydTk0WE1hUGh2M2cyUmd2LVMwQ040MjJpWUJDZXJfRlFLcHpp0gFsQVVfeXFMT3VmUU1LYXdFZFo3aDNBaVZTVFdSdF92cDZJYU1EWnc3eWtwajN2ZFg5aTVyakFwV1ViT2p5Y1BHSlF2T01EMUJKcUF3VmhoRUpsdTc2Y0J6Z1VUNDNEei1LZlNYMUFEbV9BZTJ3?oc=5",
           "source": "블로터",
           "date": "2026-12-10"
-        },
-        {
-          "title": "제주도, 2027년 UAM 시범운용구역 지정 앞두고 민관 연합체 재편",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKUHNYQUstV1htc0NfcFhBMDAzRGl5UHBMSFQxN1FrRnFuamZOME1Dc01Md21EeGNibjRHWms0QmxCWVpNWDFJZnRMTHp2dnNlTVRZVw?oc=5",
-          "source": "제주팟닷컴",
-          "date": "2026-12-09"
         }
       ]
     },
     {
       "topic": "지역소멸·균형발전",
       "count": 26,
-      "trend_label": "직전 동일기간보다 9건 증가",
+      "trend_label": "직전 동일기간보다 8건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -408,62 +413,9 @@
       ]
     },
     {
-      "topic": "토지·부동산시장",
-      "count": 20,
-      "trend_label": "직전 동일기간보다 6건 감소",
-      "analyzed_count": 15,
-      "summary": {
-        "points": [
-          {
-            "label": "사업·공급",
-            "text": "정비 추진·공급 확대·사업 추진 흐름이 9건의 자료에서 확인됐다.",
-            "evidence_count": 9
-          },
-          {
-            "label": "시장·비용",
-            "text": "지가 변화·공사비·거래 변화 문제가 7건의 자료에서 주요 관심사로 나타났다.",
-            "evidence_count": 7
-          },
-          {
-            "label": "정책·제도",
-            "text": "지원 확대·규제 완화 관련 움직임이 3건의 자료에서 반복됐다.",
-            "evidence_count": 3
-          }
-        ],
-        "note": "",
-        "topic": "토지·부동산시장"
-      },
-      "examples": [
-        {
-          "title": "정부, 민간정비사업 현장밀착지원 본격화…공사비 협상 초기부터 부동산원 참여",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WcExRZ1ZkNE9ZeDgyMUJ5bERrTDVBdkZWX1o4VkR6d0c3WTR3alBMZ3QwRFVHX2dxeTdnejRfUHhDdXJ6UjlxdkNpN254b2p5OFIwa3Bnb3VjSlJJYnVxdXFDQzFEZFdfN1I4Q280QTJHdGc?oc=5",
-          "source": "하우징헤럴드",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "[단독] 부동산원, ‘주택정책지원단’ 운영…성북·안양 전역 정비사업 밀착지원",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qaGhJd28tUm9HUWQwU2JGU3RKV2FKVjVKdk55UVpHZlhlUGt4ZzFERnhqa3RQZVFQUVNBX191RDNhblFGdmNHcmRwRDRTbmhHaVE3aWdjbEk4cVE?oc=5",
-          "source": "에너지경제신문",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "강동구청역 역세권 218가구 공급…강남·서초 도심에 고층 업무복합시설 들어선다 [부동산360]",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1d1Mwbi15VjFjVlZBUnZIVzRROGI5UG1qdjVmdFRiRTBvS2JIZTdIbm5jcGJmOC0zUkpFaGlZcVR5ZUNpYU54MW9hWlNQeGxYZ0tKR1liUQ?oc=5",
-          "source": "헤럴드경제",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "부평 청천1지구 종교용지 용도변경 추진…토지가치 상승분 공공기여 심의 예정",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BWHRMSjU0eVRET2hjUC1HY2lSTExJQ3NxajRodlBIbDVkTXZqa1F5ampKY29JSjJ1NUlxTjZ6VHp6ajVQc1lveGNPX25YeG9FNTQ0bWF1RDh5WlZDbHE4?oc=5",
-          "source": "자치의정브리핑",
-          "date": "2026-12-10"
-        }
-      ]
-    },
-    {
       "topic": "관광·지역개발",
       "count": 20,
-      "trend_label": "직전 동일기간보다 8건 증가",
+      "trend_label": "직전 동일기간보다 9건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -512,24 +464,77 @@
           "date": "2026-12-10"
         }
       ]
-    }
-  ],
-  "monthly": [
+    },
     {
-      "topic": "재건축·재개발·정비사업",
-      "count": 1928,
-      "trend_label": "직전 동일기간보다 7건 감소",
+      "topic": "토지·부동산시장",
+      "count": 19,
+      "trend_label": "직전 동일기간보다 8건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "사업·공급",
-            "text": "정비 추진·사업 추진·공급 확대 흐름이 12건의 자료에서 확인됐다.",
-            "evidence_count": 12
+            "text": "정비 추진·공급 확대·사업 추진 흐름이 9건의 자료에서 확인됐다.",
+            "evidence_count": 9
+          },
+          {
+            "label": "시장·비용",
+            "text": "지가 변화·공사비·거래 변화 문제가 7건의 자료에서 주요 관심사로 나타났다.",
+            "evidence_count": 7
           },
           {
             "label": "정책·제도",
-            "text": "제도 시행·지원 확대·구역·사업 지정 관련 움직임이 4건의 자료에서 반복됐다.",
+            "text": "지원 확대·규제 완화 관련 움직임이 3건의 자료에서 반복됐다.",
+            "evidence_count": 3
+          }
+        ],
+        "note": "",
+        "topic": "토지·부동산시장"
+      },
+      "examples": [
+        {
+          "title": "정부, 민간정비사업 현장밀착지원 본격화…공사비 협상 초기부터 부동산원 참여",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WcExRZ1ZkNE9ZeDgyMUJ5bERrTDVBdkZWX1o4VkR6d0c3WTR3alBMZ3QwRFVHX2dxeTdnejRfUHhDdXJ6UjlxdkNpN254b2p5OFIwa3Bnb3VjSlJJYnVxdXFDQzFEZFdfN1I4Q280QTJHdGc?oc=5",
+          "source": "하우징헤럴드",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "[단독] 부동산원, ‘주택정책지원단’ 운영…성북·안양 전역 정비사업 밀착지원",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qaGhJd28tUm9HUWQwU2JGU3RKV2FKVjVKdk55UVpHZlhlUGt4ZzFERnhqa3RQZVFQUVNBX191RDNhblFGdmNHcmRwRDRTbmhHaVE3aWdjbEk4cVE?oc=5",
+          "source": "에너지경제신문",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "강동구청역 역세권 218가구 공급…강남·서초 도심에 고층 업무복합시설 들어선다 [부동산360]",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1d1Mwbi15VjFjVlZBUnZIVzRROGI5UG1qdjVmdFRiRTBvS2JIZTdIbm5jcGJmOC0zUkpFaGlZcVR5ZUNpYU54MW9hWlNQeGxYZ0tKR1liUQ?oc=5",
+          "source": "헤럴드경제",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "부평 청천1지구 종교용지 용도변경 추진…토지가치 상승분 공공기여 심의 예정",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BWHRMSjU0eVRET2hjUC1HY2lSTExJQ3NxajRodlBIbDVkTXZqa1F5ampKY29JSjJ1NUlxTjZ6VHp6ajVQc1lveGNPX25YeG9FNTQ0bWF1RDh5WlZDbHE4?oc=5",
+          "source": "자치의정브리핑",
+          "date": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "monthly": [
+    {
+      "topic": "재건축·재개발·정비사업",
+      "count": 1852,
+      "trend_label": "직전 동일기간보다 97건 감소",
+      "analyzed_count": 15,
+      "summary": {
+        "points": [
+          {
+            "label": "사업·공급",
+            "text": "정비 추진·사업 추진 흐름이 11건의 자료에서 확인됐다.",
+            "evidence_count": 11
+          },
+          {
+            "label": "정책·제도",
+            "text": "제도 시행·구역·사업 지정·지원 확대 관련 움직임이 4건의 자료에서 반복됐다.",
             "evidence_count": 4
           },
           {
@@ -570,8 +575,8 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 1373,
-      "trend_label": "직전 동일기간보다 69건 증가",
+      "count": 1335,
+      "trend_label": "직전 동일기간보다 31건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -618,8 +623,8 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 1143,
-      "trend_label": "직전 동일기간보다 258건 증가",
+      "count": 1107,
+      "trend_label": "직전 동일기간보다 223건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -671,8 +676,8 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 848,
-      "trend_label": "직전 동일기간보다 150건 감소",
+      "count": 817,
+      "trend_label": "직전 동일기간보다 167건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -724,8 +729,8 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 644,
-      "trend_label": "직전 동일기간보다 98건 감소",
+      "count": 633,
+      "trend_label": "직전 동일기간보다 95건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -772,7 +777,7 @@
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 228,
+      "count": 223,
       "trend_label": "직전 동일기간보다 49건 증가",
       "analyzed_count": 15,
       "summary": {
@@ -825,8 +830,8 @@
     },
     {
       "topic": "지역소멸·균형발전",
-      "count": 138,
-      "trend_label": "직전 동일기간보다 48건 증가",
+      "count": 130,
+      "trend_label": "직전 동일기간보다 44건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -868,8 +873,8 @@
     },
     {
       "topic": "토지·부동산시장",
-      "count": 117,
-      "trend_label": "직전 동일기간보다 143건 감소",
+      "count": 112,
+      "trend_label": "직전 동일기간보다 148건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -922,7 +927,7 @@
     {
       "topic": "컴팩트시티·미래도시",
       "count": 62,
-      "trend_label": "직전 동일기간보다 145건 감소",
+      "trend_label": "직전 동일기간보다 146건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -935,12 +940,23 @@
             "label": "공간·생활권",
             "text": "철도축 변화가 3건의 자료에서 공간 변화의 핵심으로 나타났다.",
             "evidence_count": 3
+          },
+          {
+            "label": "정책·제도",
+            "text": "관리 강화·구역·사업 지정 관련 움직임이 2건의 자료에서 반복됐다.",
+            "evidence_count": 2
           }
         ],
         "note": "",
         "topic": "컴팩트시티·미래도시"
       },
       "examples": [
+        {
+          "title": "항공안전기술원, 2028년 UAM 상용화 대비 글로벌 인증 협력 강화",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaTDVEUkhjcGV1V3NWZGdYR01Mc3o1bDVYR2VtaFRNNE9kcEpzRjYtaU5YMXRQOUtfYlFGU0pPV2FiaWR3WWtab2ZYSnZjUlQ2dE1KLWlja0s4TS1sQlJzZnFCenFjUW1JMEUw?oc=5",
+          "source": "비즈월드",
+          "date": "2026-12-11"
+        },
         {
           "title": "항공안전기술원, 2026년 K-UAM 국제 콘퍼런스 개최",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91Uktwb3hqdXREdTZjZ1BneEd3RFN0aFR4Sjh5c3BHNldDQTExQWN6MHRiZ1Q2U3oxVGNzd1F1YUZGZkhVX3RYSk1YblB2WFNBZG1BNUVuVlYzUmVzeDRpSFo1b1R2Nk81SGdR?oc=5",
@@ -958,19 +974,13 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lYm1OV3pVLXVaT1p0b1hUY2ZIWG1hRlNRRnNRZkFTYU54V01OYkQyYTVVTmZvUUNGbEllVFNMZFE4U0wydTk0WE1hUGh2M2cyUmd2LVMwQ040MjJpWUJDZXJfRlFLcHpp0gFsQVVfeXFMT3VmUU1LYXdFZFo3aDNBaVZTVFdSdF92cDZJYU1EWnc3eWtwajN2ZFg5aTVyakFwV1ViT2p5Y1BHSlF2T01EMUJKcUF3VmhoRUpsdTc2Y0J6Z1VUNDNEei1LZlNYMUFEbV9BZTJ3?oc=5",
           "source": "블로터",
           "date": "2026-12-10"
-        },
-        {
-          "title": "제주도, 2027년 UAM 시범운용구역 지정 앞두고 민관 연합체 재편",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKUHNYQUstV1htc0NfcFhBMDAzRGl5UHBMSFQxN1FrRnFuamZOME1Dc01Md21EeGNibjRHWms0QmxCWVpNWDFJZnRMTHp2dnNlTVRZVw?oc=5",
-          "source": "제주팟닷컴",
-          "date": "2026-12-09"
         }
       ]
     },
     {
       "topic": "산업단지·지역산업 전환",
-      "count": 59,
-      "trend_label": "직전 동일기간보다 4건 감소",
+      "count": 56,
+      "trend_label": "직전 동일기간보다 8건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -1019,7 +1029,7 @@
   "yearly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 9588,
+      "count": 9596,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1067,7 +1077,7 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 6875,
+      "count": 6882,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1115,7 +1125,7 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 5338,
+      "count": 5344,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1168,7 +1178,7 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 5186,
+      "count": 5184,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1221,7 +1231,7 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 3377,
+      "count": 3381,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1375,7 +1385,7 @@
     },
     {
       "topic": "컴팩트시티·미래도시",
-      "count": 945,
+      "count": 946,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1389,12 +1399,23 @@
             "label": "공간·생활권",
             "text": "철도축 변화가 3건의 자료에서 공간 변화의 핵심으로 나타났다.",
             "evidence_count": 3
+          },
+          {
+            "label": "정책·제도",
+            "text": "관리 강화·구역·사업 지정 관련 움직임이 2건의 자료에서 반복됐다.",
+            "evidence_count": 2
           }
         ],
         "note": "",
         "topic": "컴팩트시티·미래도시"
       },
       "examples": [
+        {
+          "title": "항공안전기술원, 2028년 UAM 상용화 대비 글로벌 인증 협력 강화",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaTDVEUkhjcGV1V3NWZGdYR01Mc3o1bDVYR2VtaFRNNE9kcEpzRjYtaU5YMXRQOUtfYlFGU0pPV2FiaWR3WWtab2ZYSnZjUlQ2dE1KLWlja0s4TS1sQlJzZnFCenFjUW1JMEUw?oc=5",
+          "source": "비즈월드",
+          "date": "2026-12-11"
+        },
         {
           "title": "항공안전기술원, 2026년 K-UAM 국제 콘퍼런스 개최",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91Uktwb3hqdXREdTZjZ1BneEd3RFN0aFR4Sjh5c3BHNldDQTExQWN6MHRiZ1Q2U3oxVGNzd1F1YUZGZkhVX3RYSk1YblB2WFNBZG1BNUVuVlYzUmVzeDRpSFo1b1R2Nk81SGdR?oc=5",
@@ -1412,18 +1433,12 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lYm1OV3pVLXVaT1p0b1hUY2ZIWG1hRlNRRnNRZkFTYU54V01OYkQyYTVVTmZvUUNGbEllVFNMZFE4U0wydTk0WE1hUGh2M2cyUmd2LVMwQ040MjJpWUJDZXJfRlFLcHpp0gFsQVVfeXFMT3VmUU1LYXdFZFo3aDNBaVZTVFdSdF92cDZJYU1EWnc3eWtwajN2ZFg5aTVyakFwV1ViT2p5Y1BHSlF2T01EMUJKcUF3VmhoRUpsdTc2Y0J6Z1VUNDNEei1LZlNYMUFEbV9BZTJ3?oc=5",
           "source": "블로터",
           "date": "2026-12-10"
-        },
-        {
-          "title": "제주도, 2027년 UAM 시범운용구역 지정 앞두고 민관 연합체 재편",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKUHNYQUstV1htc0NfcFhBMDAzRGl5UHBMSFQxN1FrRnFuamZOME1Dc01Md21EeGNibjRHWms0QmxCWVpNWDFJZnRMTHp2dnNlTVRZVw?oc=5",
-          "source": "제주팟닷컴",
-          "date": "2026-12-09"
         }
       ]
     },
     {
       "topic": "지역소멸·균형발전",
-      "count": 618,
+      "count": 619,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
