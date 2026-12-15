@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16 01:21 KST",
+  "updated_at": "2026-12-16 07:24 KST",
   "coverage": {
-    "items": 35180,
+    "items": 35217,
     "oldest": "2025-12-17",
     "newest": "2026-12-15",
     "days_covered": 364,
@@ -10,20 +10,20 @@
   "weekly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 347,
-      "trend_label": "직전 동일기간보다 50건 감소",
+      "count": 356,
+      "trend_label": "직전 동일기간보다 41건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "정책·제도",
-            "text": "제도 시행·구역·사업 지정·계획·사업 승인 관련 움직임이 8건의 자료에서 반복됐다.",
+            "text": "구역·사업 지정·제도 시행·계획·사업 승인 관련 움직임이 8건의 자료에서 반복됐다.",
             "evidence_count": 8
           },
           {
             "label": "사업·공급",
-            "text": "정비 추진·사업 추진 흐름이 6건의 자료에서 확인됐다.",
-            "evidence_count": 6
+            "text": "정비 추진·사업 추진 흐름이 5건의 자료에서 확인됐다.",
+            "evidence_count": 5
           }
         ],
         "note": "",
@@ -58,14 +58,14 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 198,
-      "trend_label": "직전 동일기간보다 189건 감소",
+      "count": 204,
+      "trend_label": "직전 동일기간보다 184건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "공간·생활권",
-            "text": "상권 변화·인구 변화·빈집 관리가 2건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "text": "빈집 관리·상권 변화가 2건의 자료에서 공간 변화의 핵심으로 나타났다.",
             "evidence_count": 2
           }
         ],
@@ -101,8 +101,8 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 195,
-      "trend_label": "직전 동일기간보다 256건 감소",
+      "count": 202,
+      "trend_label": "직전 동일기간보다 249건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -118,7 +118,7 @@
           },
           {
             "label": "정책·제도",
-            "text": "제도 시행 관련 움직임이 4건의 자료에서 반복됐다.",
+            "text": "제도 시행·관리 강화 관련 움직임이 4건의 자료에서 반복됐다.",
             "evidence_count": 4
           }
         ],
@@ -154,8 +154,8 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 174,
-      "trend_label": "직전 동일기간보다 36건 감소",
+      "count": 178,
+      "trend_label": "직전 동일기간보다 32건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -207,8 +207,8 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 109,
-      "trend_label": "직전 동일기간보다 14건 감소",
+      "count": 112,
+      "trend_label": "직전 동일기간보다 11건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -234,6 +234,12 @@
           "date": "2026-12-15"
         },
         {
+          "title": "대구시의회, 골목상권 활성화 '지역 맞춤형 AI 활용지원' 연구 돌입",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5US1NTSi1HYk1nMDVWZU9PSVdGdzBkWFA2aDdOa1o3cGE2U1gxNXY5X2pVcThZTkJCR3hyOHR6OFZTek00ZW9oOW9Fb3RxSldmSjAtMGpNNzVvUnpzYVI5dU94NlQyZw?oc=5",
+          "source": "포커스데일리",
+          "date": "2026-12-15"
+        },
+        {
           "title": "오세훈, 도쿄 골목상권 방문… 서울 겨울축제와 연계 모색",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hdmNhMUJLelZnbkQ0aWZoeVN1ZFVtaEtrWHhFYU1WdURzMzg4Z3V1a2Z6QnJ0aWZrWVUxN3dyUTJsX3pma1VPaVNpdDNMY3JDWDV5U0NYMk1ybE1DWnliZk0xTFJGVE9wSHc?oc=5",
           "source": "천지일보",
@@ -244,26 +250,20 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tYldIX2NQZlpXOTRzcXJ1WWpacDBac3VSTmROcC1YZ1NDLXk3VmlJUktOcWg1Q3NKM0FhcWN3VVEzSktRYzZyN0dzUUdCNmNZaXpNc254WFlqM2NJWXZERFVTc1FYUQ?oc=5",
           "source": "잉크뉴스",
           "date": "2026-12-15"
-        },
-        {
-          "title": "도화1동 제일새길상인회, 인천시 ‘골목상권 공동체’ 지정",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1seWhzUEg2MkR1U3gtRWZWNl9GbDRhSG1zTVd4azFIQ1VUN29EeUluWmtqWUl6ZFhCYVhZUldKdldVVHZYTjFVNnN6ZWZfbndlUEZMaUxpUldQY0p2Wmh3WnpmZ29pNTlP?oc=5",
-          "source": "인천교육일보",
-          "date": "2026-12-15"
         }
       ]
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 53,
-      "trend_label": "직전 동일기간보다 12건 증가",
+      "count": 56,
+      "trend_label": "직전 동일기간보다 15건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "사업·공급",
-            "text": "정비 추진·공급 확대 흐름이 9건의 자료에서 확인됐다.",
-            "evidence_count": 9
+            "text": "정비 추진·공급 확대 흐름이 10건의 자료에서 확인됐다.",
+            "evidence_count": 10
           },
           {
             "label": "정책·제도",
@@ -272,8 +272,8 @@
           },
           {
             "label": "공간·생활권",
-            "text": "개발밀도 변화·역세권 재편가 4건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 4
+            "text": "개발밀도 변화가 2건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 2
           }
         ],
         "note": "",
@@ -287,29 +287,29 @@
           "date": "2026-12-15"
         },
         {
-          "title": "주택공급 법안, 10건 중 6건은 국회가 늑장…용적률 완화 법안도",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hQ3ljWjQwOUl0cG5DQlJTTlVqSUxac1Z2dzBweVJyRExiMzI3N0hRXzlsU3I3eWpjQ2FNaWROLWo1eGNQZGpmellxNHJBdFVfU3EzOU54SVkwOGlnZFJJWDRlODVOWnd2NlBJQTdra3lKV0lnMWfSAWZBVV95cUxPRnBBMlNZN0dPQjhVYngxSXJMMmxXWExVNHJ3VDJWRE9LbThsbEhjcnFPTWVXX1BvYzdzOWthQnAwOVJfWTltMWFKN2IwTG5rNGl6T0g0Z3ZBSGJFUDZLb1dGc19ZZUE?oc=5",
-          "source": "동아일보",
+          "title": "분담금만 수억원 아파트 재건축… 분양 신청 전 노후 자금 흐름 살펴야",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1dIaDlwa1JuWDYxeHIyRTdGVUZPV3hiMHBrTU53ZWJUTElwSnVpYXRrN3lOdXk1cGlFb1QzTmc0UFhrZ05vSkVud0k3UzhwY2Mtb2lOTnVZQTByRnBHT2Rsb3o3SV8wVUphYW9kNHEzRk9oeDR5aE9PU09zTkxIOWRsV1VPb2RReDVWd0hB?oc=5",
+          "source": "조선일보",
           "date": "2026-12-15"
         },
         {
-          "title": "주택공급 법안 65% 국회에 묶였다…정비사업 규제완화 '하세월'",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OM05ZVTE4Zk5iMFFGUDMzak0yN2k2SGZzbi13THNCUjNGMlBKYjVMSXpwcE1rRW5kMzhBaFoxckhjLWEwSER5aFFaMFJHNTdna1U4a1cxTUFld9IBVEFVX3lxTE5mVmZPY0szWWNVdktuZmg4TDUxeXZrOFNGenEzcXNqNmE0NW9nNzB3OTVpMHF3Z0JCMlhIVFFPTHFaUk9FUlN5WGdhX3IzRUZNQ2Y2MA?oc=5",
-          "source": "더팩트",
+          "title": "주택공급 법안 65.2% 미반영…건산연 “정비사업 병목부터 풀어야”",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdXNMV3BwcFIyTFhCRG9xYmxlVnN2akZ3Z3M4bVBacHlQQlFmTF9yRFhWVC1nZUM3Q3RISDMwLWdYcU5iZXVSY2JueWNKTmhfb3JYSEUyV2NTcW9hd20yaUx4bWFZdk85ZHlNdNIBcEFVX3lxTFBEWTNUeW56NnV4R3I2N2RKdVlGTUFzZHFyUnRHckFQU0EwdHRuZ05zRWNoR1BlVHdwMU1ybnZSNXJ6SGIyLXZEVHgydmg2QUp5MHhwQ3VPV1BSUmFGN2pBV2JDRWgwQWtDa0Q3VVo4cFU?oc=5",
+          "source": "전기신문",
           "date": "2026-12-15"
         },
         {
-          "title": "주택공급 법안 3건 중 2건 국회 계류…정비사업 활성화 '제자리'",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kUmxyRkt5cDItdFZjT0kyWUdCQXg1T3Z3cTBYdXNpcE9XTkFDb0RBRmlhdjBfcThGU3M2M0VJVmlhdVNmbURRSEZSWGRramlHVDlCbEtPeEVodUhUV2xSQmFueU1jaUV0WElZQTBSZEtaN0NrclpvYdIBeEFVX3lxTE9kUmxyRkt5cDItdFZjT0kyWUdCQXg1T3Z3cTBYdXNpcE9XTkFDb0RBRmlhdjBfcThGU3M2M0VJVmlhdVNmbURRSEZSWGRramlHVDlCbEtPeEVodUhUV2xSQmFueU1jaUV0WElZQTBSZEtaN0NrclpvYQ?oc=5",
-          "source": "뉴시스",
+          "title": "대치선경 재건축 제동…임대주택 피하려던 얕은수 걸렸다",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kRUNIeldTMEJmMFJVUzFVZkwzdHdmMDF5MXpIaFNJbjh4Q29PV0N1UnVuVV9GRjJhaWR5SjVWTXJxRjFJNkxIX3c0V1YtbEFBWjFWaDhDQ056dk5OcGpEblB0ZV9XMHR3V19BQVctQURpU3RlTFNFa1I0V0Q4Y0nSAXNBVV95cUxQWjJRYlJ6Q081dWRINVNtQk1CUE5NSVprUExCNVR5eDFDRmtDWXBIWUphUEJBQVhncmFiR3duWmlLWFdmaTdtQUV2VlBWVkwyR2pENFVSSjZsWjdNMG1ER0hVMTluTVdNYkVuSXREeTVQUVcw?oc=5",
+          "source": "땅집고",
           "date": "2026-12-15"
         }
       ]
     },
     {
       "topic": "토지·부동산시장",
-      "count": 30,
-      "trend_label": "직전 동일기간보다 7건 증가",
+      "count": 31,
+      "trend_label": "직전 동일기간보다 8건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -517,8 +517,8 @@
   "monthly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 1911,
-      "trend_label": "직전 동일기간보다 51건 감소",
+      "count": 1920,
+      "trend_label": "직전 동일기간보다 42건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -565,8 +565,8 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 1363,
-      "trend_label": "직전 동일기간보다 102건 증가",
+      "count": 1370,
+      "trend_label": "직전 동일기간보다 109건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -613,8 +613,8 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 1190,
-      "trend_label": "직전 동일기간보다 378건 증가",
+      "count": 1197,
+      "trend_label": "직전 동일기간보다 385건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -666,8 +666,8 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 845,
-      "trend_label": "직전 동일기간보다 95건 감소",
+      "count": 849,
+      "trend_label": "직전 동일기간보다 91건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -719,8 +719,8 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 635,
-      "trend_label": "직전 동일기간보다 103건 감소",
+      "count": 638,
+      "trend_label": "직전 동일기간보다 100건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -767,8 +767,8 @@
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 230,
-      "trend_label": "직전 동일기간보다 60건 증가",
+      "count": 234,
+      "trend_label": "직전 동일기간보다 64건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -873,8 +873,8 @@
     },
     {
       "topic": "토지·부동산시장",
-      "count": 122,
-      "trend_label": "직전 동일기간보다 139건 감소",
+      "count": 123,
+      "trend_label": "직전 동일기간보다 138건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -885,8 +885,8 @@
           },
           {
             "label": "시장·비용",
-            "text": "가격 변동 문제가 2건의 자료에서 주요 관심사로 나타났다.",
-            "evidence_count": 2
+            "text": "가격 변동·지가 변화 문제가 3건의 자료에서 주요 관심사로 나타났다.",
+            "evidence_count": 3
           }
         ],
         "note": "",
@@ -1024,7 +1024,7 @@
   "yearly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 9842,
+      "count": 9851,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1072,7 +1072,7 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 7037,
+      "count": 7044,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1120,7 +1120,7 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 5494,
+      "count": 5501,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1173,7 +1173,7 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 5285,
+      "count": 5289,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1226,7 +1226,7 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 3470,
+      "count": 3473,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1274,7 +1274,7 @@
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 1321,
+      "count": 1325,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1327,7 +1327,7 @@
     },
     {
       "topic": "토지·부동산시장",
-      "count": 1103,
+      "count": 1104,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
