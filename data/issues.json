@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17 04:35 KST",
+  "updated_at": "2026-12-17 11:57 KST",
   "coverage": {
-    "items": 35483,
+    "items": 35472,
     "oldest": "2025-12-18",
     "newest": "2026-12-16",
     "days_covered": 364,
@@ -164,8 +164,8 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 145,
-      "trend_label": "직전 동일기간보다 101건 감소",
+      "count": 144,
+      "trend_label": "직전 동일기간보다 102건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -676,8 +676,8 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 837,
-      "trend_label": "직전 동일기간보다 138건 감소",
+      "count": 836,
+      "trend_label": "직전 동일기간보다 139건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -1178,7 +1178,7 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 5317,
+      "count": 5316,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {

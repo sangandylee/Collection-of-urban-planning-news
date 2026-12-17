@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17 04:35 KST",
-  "run_started_at": "2026-12-17T04:35:54.979476+09:00",
+  "updated_at": "2026-12-17 11:57 KST",
+  "run_started_at": "2026-12-17T11:57:09.506125+09:00",
   "coverage": {
-    "items": 35483,
+    "items": 35472,
     "oldest": "2025-12-18",
     "newest": "2026-12-16",
     "days_covered": 364,
@@ -18,42 +18,38 @@
     "weekly": {
       "정책": 29,
       "법령": 0,
-      "연구": 48,
+      "연구": 42,
       "기사": 1032
     },
     "monthly": {
       "정책": 161,
       "법령": 20,
-      "연구": 234,
+      "연구": 223,
       "기사": 5939
     },
     "yearly": {
       "정책": 1441,
       "법령": 661,
-      "연구": 2053,
+      "연구": 2042,
       "기사": 31328
     }
   },
   "source_status": {
-    "국토교통부": "15건 수집",
-    "서울특별시": "11건 수집",
-    "경기도": "18건 수집",
-    "법령·입법": "18건 수집",
-    "연구기관": "94건 수집",
-    "지역연구원": "19건 수집",
-    "언론-도시계획": "13건 수집",
-    "언론-지구단위": "94건 수집",
-    "언론-정비사업": "98건 수집",
-    "언론-주택공급": "36건 수집",
-    "언론-지역정책": "31건 수집",
-    "언론-교통공간": "100건 수집",
-    "언론-도시재생": "100건 수집",
-    "언론-공업지역산업단지": "97건 수집",
-    "언론-스마트기후": "13건 수집",
-    "분야:정책": "44건 수집",
-    "분야:연구": "113건 수집",
-    "분야:법령": "18건 수집",
-    "분야:기사": "582건 수집"
+    "국토교통부": "수집 실패 1회",
+    "서울특별시": "수집 실패 1회",
+    "경기도": "수집 실패 1회",
+    "법령·입법": "수집 실패 1회",
+    "연구기관": "수집 실패 1회",
+    "지역연구원": "수집 실패 1회",
+    "언론-도시계획": "수집 실패 1회",
+    "언론-지구단위": "수집 실패 1회",
+    "언론-정비사업": "수집 실패 1회",
+    "언론-주택공급": "수집 실패 1회",
+    "언론-지역정책": "수집 실패 1회",
+    "언론-교통공간": "수집 실패 1회",
+    "언론-도시재생": "수집 실패 1회",
+    "언론-공업지역산업단지": "수집 실패 1회",
+    "언론-스마트기후": "수집 실패 1회"
   },
   "backfill_status": {},
   "municipal_notices": [
@@ -64,6 +60,22 @@
       "eum_url": "https://www.eum.go.kr/web/gs/gv/gvGosiList.jsp?startdt=2026-12-15&enddt=2026-12-19&zonenm=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C+2026-732+%EB%8F%84%EC%8B%9C%EA%B4%80%EB%A6%AC%EA%B3%84%ED%9A%8D%28%EC%84%9C%EC%9A%B8%EB%B0%9C%EC%82%B0%EC%A7%80%EA%B5%AC+%EC%A7%80%EA%B5%AC%EB%8B%A8%EC%9C%84%EA%B3%84%ED%9A%8D%29+%EA%B2%B0%EC%A0%95%28%EB%B3%80%EA%B2%BD%29+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C&pageNo=1",
       "date": "2026-12-17",
       "source_type": "서울도시공간포털 결정고시"
+    },
+    {
+      "city": "서울",
+      "title": "노원구 2026-104 도시관리계획(상계(1,2단계) 택지개발지구 지구단위계획) 결정(경미한 변경) 및 지형도면 고시",
+      "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001",
+      "eum_url": "https://www.eum.go.kr/web/gs/gv/gvGosiList.jsp?startdt=2026-12-15&enddt=2026-12-19&zonenm=%EB%85%B8%EC%9B%90%EA%B5%AC+2026-104+%EB%8F%84%EC%8B%9C%EA%B4%80%EB%A6%AC%EA%B3%84%ED%9A%8D%28%EC%83%81%EA%B3%84%281%2C2%EB%8B%A8%EA%B3%84%29+%ED%83%9D%EC%A7%80%EA%B0%9C%EB%B0%9C%EC%A7%80%EA%B5%AC+%EC%A7%80%EA%B5%AC%EB%8B%A8%EC%9C%84%EA%B3%84%ED%9A%8D%29+%EA%B2%B0%EC%A0%95%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%29+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C&pageNo=1",
+      "date": "2026-12-17",
+      "source_type": "서울도시공간포털 결정고시"
+    },
+    {
+      "city": "광명",
+      "title": "광명 도시계획시설(근린공원, 연결녹지)사업 공사 완료 공고",
+      "url": "https://www.gm.go.kr/pt/user/nftcBbs/BD_selectNftcBbsList.do?q_nftcBbsCode=1001",
+      "eum_url": "https://www.eum.go.kr/web/gs/gv/gvGosiList.jsp?startdt=2026-12-15&enddt=2026-12-19&zonenm=%EA%B4%91%EB%AA%85+%EB%8F%84%EC%8B%9C%EA%B3%84%ED%9A%8D%EC%8B%9C%EC%84%A4%28%EA%B7%BC%EB%A6%B0%EA%B3%B5%EC%9B%90%2C+%EC%97%B0%EA%B2%B0%EB%85%B9%EC%A7%80%29%EC%82%AC%EC%97%85+%EA%B3%B5%EC%82%AC+%EC%99%84%EB%A3%8C+%EA%B3%B5%EA%B3%A0&pageNo=1",
+      "date": "2026-12-17",
+      "source_type": "광명시 고시공고"
     },
     {
       "city": "화성",
@@ -120,75 +132,33 @@
       "eum_url": "https://www.eum.go.kr/web/gs/gv/gvGosiList.jsp?startdt=2026-12-01&enddt=2026-12-05&zonenm=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C+2026-680+%EB%AF%B8%EC%95%84%EC%A4%91%EC%8B%AC%EC%9E%AC%EC%A0%95%EB%B9%84%EC%B4%89%EC%A7%84%EC%A7%80%EA%B5%AC+%EC%9E%AC%EC%A0%95%EB%B9%84%EC%B4%89%EC%A7%84%EA%B3%84%ED%9A%8D%28%EA%B0%95%EB%B6%815%EA%B5%AC%EC%97%AD%29%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%29+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C&pageNo=1",
       "date": "2026-12-03",
       "source_type": "서울도시공간포털 결정고시"
-    },
-    {
-      "city": "서울",
-      "title": "서울특별시 2026-691 도시관리계획(국제교류복합지구 지구단위계획 및 잠실 스포츠MICE 복합공간 특별계획구역 세부개발계획) 결정(변경) 및 지형도면 고시",
-      "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001",
-      "eum_url": "https://www.eum.go.kr/web/gs/gv/gvGosiList.jsp?startdt=2026-12-01&enddt=2026-12-05&zonenm=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C+2026-691+%EB%8F%84%EC%8B%9C%EA%B4%80%EB%A6%AC%EA%B3%84%ED%9A%8D%28%EA%B5%AD%EC%A0%9C%EA%B5%90%EB%A5%98%EB%B3%B5%ED%95%A9%EC%A7%80%EA%B5%AC+%EC%A7%80%EA%B5%AC%EB%8B%A8%EC%9C%84%EA%B3%84%ED%9A%8D+%EB%B0%8F+%EC%9E%A0%EC%8B%A4+%EC%8A%A4%ED%8F%AC%EC%B8%A0MICE+%EB%B3%B5%ED%95%A9%EA%B3%B5%EA%B0%84+%ED%8A%B9%EB%B3%84%EA%B3%84%ED%9A%8D%EA%B5%AC%EC%97%AD+%EC%84%B8%EB%B6%80%EA%B0%9C%EB%B0%9C%EA%B3%84%ED%9A%8D%29+%EA%B2%B0%EC%A0%95%28%EB%B3%80%EA%B2%BD%29+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C&pageNo=1",
-      "date": "2026-12-03",
-      "source_type": "서울도시공간포털 결정고시"
     }
   ],
   "municipal_status": {
-    "서울": "서울도시공간포털 결정고시 34건",
     "화성": "화성시 고시공고 1건",
-    "과천": "과천시 고시공고 0건, 검색보완 0건",
-    "광명": "광명시 고시공고 0건, 검색보완 0건",
-    "성남": "성남 지구단위계획 고시·공고 ConnectTimeout, 검색보완 0건",
-    "고양": "고양시 고시·도시계획 선별 ConnectTimeout, 검색보완 0건",
-    "수원": "수원 지구단위계획 ConnectTimeout, 검색보완 0건 / 수원 기본·도시관리계획 ConnectTimeout, 검색보완 0건"
+    "서울": "서울도시공간포털 결정고시 33건",
+    "광명": "광명시 고시공고 1건",
+    "과천": "과천시 고시공고 0건, 검색보완 RetryError",
+    "고양": "고양시 고시·도시계획 선별 ConnectTimeout, 검색보완 RetryError",
+    "성남": "성남 지구단위계획 고시·공고 ConnectTimeout, 검색보완 RetryError",
+    "수원": "수원 기본·도시관리계획 ConnectTimeout, 검색보완 RetryError / 수원 지구단위계획 ConnectTimeout, 검색보완 RetryError"
   },
   "seoul_housing_news": [],
-  "seoul_housing_status": "공식 목록 0건, 검색보완 0건",
+  "seoul_housing_status": "공식 목록 0건, 검색보완 RetryError",
   "seoul_housing_link": "https://housing.seoul.go.kr/site/main/tvReportedInfo/list?cp=2&pageSize=5",
-  "maintenance_updates": [
-    {
-      "id": "a4a454efcc8a3aed",
-      "title": "인왕산 자락, 성곽과 어울리는 행촌동 210-2 일대 신속통합기획 확정 > 보도자료",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqZldEb2VDcUJSRlhDenhYdXZrLVFVb0hhdVY5Z1RPTDFjVmdNNk01VXhvV2JtOGZsNjNEQUIxb3JpbXZUSjlIZzBIQ3V3Wm10c041enJsX2dGRXV2UG5EY3J1eWV6NmdWb3BvNzZkMWNYZFh1R1o3TmhR?oc=5",
-      "source": "서울",
-      "category": "정비",
-      "date": "2026-12-16",
-      "description": "인왕산 자락, 성곽과 어울리는 행촌동 210-2 일대 신속통합기획 확정 > 보도자료 | 서울특별시 서울특별시",
-      "city": "서울",
-      "source_type": "공식 정비사업 소식"
-    },
-    {
-      "id": "ab486e736ec2680c",
-      "title": "현저동 1-5번지 일대 모아타운 가로주택정비사업 조합",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnBXMGNhdDZCbTktbmFhZV8wQ1RwbmdLNjJlaDdVYnFocldLUE1xVjNSQmdRaFNEc0RzY21jZHNFbS1vOUIzZFBhMjl4T1JrXzZXcm5JeXRfR0NWNEwtV3kwcmFMc1Y5SnJVM1V0STJTX0dSN1BfajQtOGpaQkdNUy1FbUZXeER1NVYxUFRteGpxTTNIc3RvUUVyRzRfa050ZUJVZ285aFVQQmNKQlN4Zm9DT0t2dXJGZ1E?oc=5",
-      "source": "서울",
-      "category": "정비",
-      "date": "2026-12-16",
-      "description": "현저동 1-5번지 일대 모아타운 가로주택정비사업 조합 정비사업 정보몽땅",
-      "city": "서울",
-      "source_type": "공식 정비사업 소식"
-    },
-    {
-      "id": "57caa6eb0530afd8",
-      "title": "성현동 1021일대 모아타운 1구역 가로주택정비사업",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2lLR1BGdUdFNDRSWlVWenpxTGIwZVNFSkoya09xam9UUlVIdU5LMllvSmlzb1lIRkNHVk12a19jbU9MRnJaOU1lckxLa1N0cFpFOW0zZExSc2RIeHVSSnBnWnkxUnpQdHRHRnVkWmJOTWVBUnpYbGdGMDlvbG1qNGxn?oc=5",
-      "source": "서울",
-      "category": "정비",
-      "date": "2026-12-15",
-      "description": "성현동 1021일대 모아타운 1구역 가로주택정비사업 정비사업 정보몽땅",
-      "city": "서울",
-      "source_type": "공식 정비사업 소식"
-    }
-  ],
+  "maintenance_updates": [],
   "maintenance_status": {
-    "남양주": "0건",
-    "화성": "0건",
-    "인천": "0건",
-    "수원": "0건",
-    "고양": "0건",
-    "서울": "10건",
-    "평택": "0건",
-    "과천": "0건",
-    "성남": "0건",
-    "광주": "0건",
-    "광명": "0건"
+    "인천": "수집 실패: RetryError",
+    "남양주": "수집 실패: RetryError",
+    "수원": "수집 실패: RetryError",
+    "화성": "수집 실패: RetryError",
+    "고양": "수집 실패: RetryError",
+    "서울": "수집 실패: RetryError",
+    "과천": "수집 실패: RetryError",
+    "광주": "수집 실패: RetryError",
+    "성남": "수집 실패: RetryError",
+    "평택": "수집 실패: RetryError",
+    "광명": "수집 실패: RetryError"
   },
   "items": [
     {
@@ -1894,7 +1864,7 @@
     },
     {
       "id": "80bdaae04742694c",
-      "title": "“강릉은 이미 하나의 정원”…자연·역사문화 기반 정원도시 조성 제안(2026.12.16. 환경과조경) | 언론기사",
+      "title": "“강릉은 이미 하나의 정원”…자연·역사문화 기반 정원도시 조성 제안(2026.12.16. 환경과조경)",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXh4OW80OXlBcUlyRTJHR3RrX0xQX3U1UnJVRDV2LURVeFVqNUdyRHlNY05lSHVKdzYtR0ZDOG9SR1lyN3p5RUx5SXVCc2hyRFYyN0xXdWNFdmQ3OV9EbDdZcEM3SmFvNTFiemxjcmM5NnRoZHhPSDQxdXE4V24wRmgyMFc1Zw?oc=5",
       "source": "건축공간연구원",
       "category": "연구",
