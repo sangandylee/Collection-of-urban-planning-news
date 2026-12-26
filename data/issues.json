@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-26 18:15 KST",
+  "updated_at": "2026-12-27 00:49 KST",
   "coverage": {
-    "items": 37066,
-    "oldest": "2025-12-27",
+    "items": 37083,
+    "oldest": "2025-12-28",
     "newest": "2026-12-26",
-    "days_covered": 365,
+    "days_covered": 364,
     "complete": true
   },
   "weekly": [
     {
       "topic": "철도·광역교통·역세권",
-      "count": 271,
-      "trend_label": "직전 동일기간보다 39건 증가",
+      "count": 265,
+      "trend_label": "직전 동일기간보다 37건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -22,8 +22,8 @@
           },
           {
             "label": "사업·공급",
-            "text": "계획 수립·사업 착공·공급 확대 흐름이 9건의 자료에서 확인됐다.",
-            "evidence_count": 9
+            "text": "계획 수립·사업 추진·사업 착공 흐름이 7건의 자료에서 확인됐다.",
+            "evidence_count": 7
           },
           {
             "label": "시장·비용",
@@ -48,23 +48,23 @@
           "date": "2026-12-26"
         },
         {
-          "title": "고준호 전 도의원, ‘파주시 경의중앙선 지하화, 정부 철도지하화 종합계획 확정 반영’에 재정부담 설명이 우선이라 주장",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLV3M3TnJBUU9lVDQ5X3RXZWFoWDRySzVtQ2tzRWhsSW5fM0wwN0x3VUVSYWxzY0V0YzhUVlZJOEM3Rm14R2RwRmhXMkwyNW53ZXlCLUh3MldoMTZiX09nUnRWdHpyUzQ?oc=5",
-          "source": "파주에서신문",
-          "date": "2026-12-25"
+          "title": "부산도시철도 개인정보 유출 의심…앱 비밀번호 등 7개 항목",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PQzY3cHJ4aHV3UUV2NFhYMmhJSm9FS1hVRHR5MlhQU25WX2tsYk04THdZY2xGaHF6TGt3eDItSlh3VFN3akt5amsxOVh3eWpOelVIX1Bic0EwRkFydk1XQjF2ZHprel9OLWxSXzcwOVBvYmlGMTVTQQ?oc=5",
+          "source": "부산일보",
+          "date": "2026-12-26"
         },
         {
-          "title": "군포시민이 뽑은 올해 최고 시정 성과는 'GTX-C 착공'...광역교통망 확충 기대감 반영",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1USkdqamRsWVp0Z2hfUG5vTFZVeFJ0eHpsaGxXZnNTTHJ4S0FiYjVucGNaNTVhQ0NDTDNCMGdoUi1kcDMwTmF0UHd5S3ZaSEJMaHpOS2pTcklGb0JfMERGdFVWUmdDV0VfS2pzblNZTQ?oc=5",
-          "source": "기호일보",
-          "date": "2026-12-25"
+          "title": "부산도시철도 '개인정보 유출'",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yZm1hTlMyc2VoVzROQXdSaDVmd2xRQWpWcU5tbUIwZDVSdTk4bzlKa3BoQ3RmbWh3cGdobmExQVJYX0QyOUswWUx2ZUwycGFBVlBUZw?oc=5",
+          "source": "부산경남대표방송 KNN 뉴스",
+          "date": "2026-12-26"
         }
       ]
     },
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 265,
-      "trend_label": "직전 동일기간보다 152건 감소",
+      "count": 253,
+      "trend_label": "직전 동일기간보다 150건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -111,15 +111,15 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 227,
-      "trend_label": "직전 동일기간보다 57건 감소",
+      "count": 216,
+      "trend_label": "직전 동일기간보다 42건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "공간·생활권",
-            "text": "빈집 관리가 10건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 10
+            "text": "빈집 관리가 9건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 9
           },
           {
             "label": "사업·공급",
@@ -164,8 +164,8 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 181,
-      "trend_label": "직전 동일기간보다 3건 감소",
+      "count": 165,
+      "trend_label": "직전 동일기간보다 24건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -217,8 +217,8 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 111,
-      "trend_label": "직전 동일기간보다 67건 감소",
+      "count": 104,
+      "trend_label": "직전 동일기간보다 65건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -270,19 +270,19 @@
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 42,
-      "trend_label": "직전 동일기간보다 6건 증가",
+      "count": 39,
+      "trend_label": "직전 동일기간보다 1건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "사업·공급",
-            "text": "공급 확대·사업 착공·계획 수립 흐름이 8건의 자료에서 확인됐다.",
-            "evidence_count": 8
+            "text": "공급 확대·계획 수립·사업 착공 흐름이 9건의 자료에서 확인됐다.",
+            "evidence_count": 9
           },
           {
             "label": "공간·생활권",
-            "text": "역세권 재편·빈집 관리·교통체계 변화가 8건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "text": "역세권 재편·빈집 관리가 8건의 자료에서 공간 변화의 핵심으로 나타났다.",
             "evidence_count": 8
           },
           {
@@ -322,62 +322,9 @@
       ]
     },
     {
-      "topic": "토지·부동산시장",
-      "count": 23,
-      "trend_label": "직전 동일기간보다 10건 감소",
-      "analyzed_count": 15,
-      "summary": {
-        "points": [
-          {
-            "label": "사업·공급",
-            "text": "정비 추진·공급 확대·계획 수립 흐름이 7건의 자료에서 확인됐다.",
-            "evidence_count": 7
-          },
-          {
-            "label": "정책·제도",
-            "text": "구역·사업 지정·새 제도 도입·규제 완화 관련 움직임이 6건의 자료에서 반복됐다.",
-            "evidence_count": 6
-          },
-          {
-            "label": "시장·비용",
-            "text": "거래 변화·지가 변화 문제가 5건의 자료에서 주요 관심사로 나타났다.",
-            "evidence_count": 5
-          }
-        ],
-        "note": "",
-        "topic": "토지·부동산시장"
-      },
-      "examples": [
-        {
-          "title": "서산 지곡지구 944필지 토지거래허가구역 지정",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zNjZhY21qWkFxZS1wM3c0NWlLXy1wc0RsWmdFY0JQWkZDVVZBOTFGYVMxazNxbEZsMmNnV0RvRnJEcXMwcXFIV0Z3NjhsOWFOemFPOTUtaTRYbE83c3pPR2FpSVdKVzI2ZDNFSWFR?oc=5",
-          "source": "충청투데이",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "잠실은 관광·양재는 R&D…서울 주요거점 개발 밑그림 나왔다 [부동산360]",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFaXJTUVJCbkNRamRYYm15V2hjS21GUmxqTWJFa0d2cjRWMkZ0aXNmWFRVaVVuVkFUZXRhNmJMXzFWbnpURzJKcmc2eHlicjhhcUVPbXVB?oc=5",
-          "source": "헤럴드경제",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "삼양사거리역·왕십리역 일대 719가구 공급…고속터미널역 인근엔 20층 업무시설 [부동산360]",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53Mm13d1JOYS0zYzh4bENLSTMwWGxSOWp1RENjT3dPZ2FmbHBlcmlUc285clY4N0psdW84UHY4QWNQcFFiY3VRRGFYODhDVVVGcnlXZ0pB?oc=5",
-          "source": "헤럴드경제",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "서산 지곡지구 944필지, 3년간 토지거래허가제",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sSzVMcjd4MlFFWVQ0b3FLRVhsaGFuLVFYbXBZNzFqNEQ1bGdGZ3BCdXpfbWdwVkJmMmMzcnZKN0hYOE5LZTR3aXJiSk5yd0lWa2YtMEV4NGJYZU5INmZCUWJFZDBWTm5RQi1yaGhmLU55UQ?oc=5",
-          "source": "투데이충남",
-          "date": "2026-12-24"
-        }
-      ]
-    },
-    {
       "topic": "지역소멸·균형발전",
-      "count": 22,
-      "trend_label": "직전 동일기간보다 2건 감소",
+      "count": 21,
+      "trend_label": "직전 동일기간보다 1건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -423,6 +370,59 @@
           "title": "민선 9기 경기도 출범 첫 해. 재정의 틀 바꾸고 미래산업·민생·균형발전 새 길 열다",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVnV2dEMtN1RHZmJIcXBhQ2V3aFNWTW1XQUxiUlM2OVpyM1VlZnFFVVhaU3ZCb25lbzRKWERBOXdOTEZ1ZlBtc0dROXFqMl93TkFkWUN3aEFGYXhYVmxVUWZnOTNVdElMNnNkT1hzV1pxNFhYYzJjWUtobUhjVUU3QmVOclI?oc=5",
           "source": "경기도",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "topic": "토지·부동산시장",
+      "count": 21,
+      "trend_label": "직전 동일기간보다 10건 감소",
+      "analyzed_count": 15,
+      "summary": {
+        "points": [
+          {
+            "label": "사업·공급",
+            "text": "정비 추진·공급 확대·계획 수립 흐름이 7건의 자료에서 확인됐다.",
+            "evidence_count": 7
+          },
+          {
+            "label": "정책·제도",
+            "text": "구역·사업 지정·규제 완화·새 제도 도입 관련 움직임이 6건의 자료에서 반복됐다.",
+            "evidence_count": 6
+          },
+          {
+            "label": "시장·비용",
+            "text": "거래 변화·지가 변화 문제가 5건의 자료에서 주요 관심사로 나타났다.",
+            "evidence_count": 5
+          }
+        ],
+        "note": "",
+        "topic": "토지·부동산시장"
+      },
+      "examples": [
+        {
+          "title": "서산 지곡지구 944필지 토지거래허가구역 지정",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zNjZhY21qWkFxZS1wM3c0NWlLXy1wc0RsWmdFY0JQWkZDVVZBOTFGYVMxazNxbEZsMmNnV0RvRnJEcXMwcXFIV0Z3NjhsOWFOemFPOTUtaTRYbE83c3pPR2FpSVdKVzI2ZDNFSWFR?oc=5",
+          "source": "충청투데이",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "잠실은 관광·양재는 R&D…서울 주요거점 개발 밑그림 나왔다 [부동산360]",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFaXJTUVJCbkNRamRYYm15V2hjS21GUmxqTWJFa0d2cjRWMkZ0aXNmWFRVaVVuVkFUZXRhNmJMXzFWbnpURzJKcmc2eHlicjhhcUVPbXVB?oc=5",
+          "source": "헤럴드경제",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "삼양사거리역·왕십리역 일대 719가구 공급…고속터미널역 인근엔 20층 업무시설 [부동산360]",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53Mm13d1JOYS0zYzh4bENLSTMwWGxSOWp1RENjT3dPZ2FmbHBlcmlUc285clY4N0psdW84UHY4QWNQcFFiY3VRRGFYODhDVVVGcnlXZ0pB?oc=5",
+          "source": "헤럴드경제",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "서산 지곡지구 944필지, 3년간 토지거래허가제",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sSzVMcjd4MlFFWVQ0b3FLRVhsaGFuLVFYbXBZNzFqNEQ1bGdGZ3BCdXpfbWdwVkJmMmMzcnZKN0hYOE5LZTR3aXJiSk5yd0lWa2YtMEV4NGJYZU5INmZCUWJFZDBWTm5RQi1yaGhmLU55UQ?oc=5",
+          "source": "투데이충남",
           "date": "2026-12-24"
         }
       ]
@@ -477,9 +477,9 @@
     },
     {
       "topic": "관광·지역개발",
-      "count": 8,
-      "trend_label": "직전 동일기간보다 1건 감소",
-      "analyzed_count": 8,
+      "count": 6,
+      "trend_label": "직전 동일기간보다 4건 감소",
+      "analyzed_count": 6,
       "summary": {
         "points": [
           {
@@ -489,13 +489,8 @@
           },
           {
             "label": "사업·공급",
-            "text": "사업 추진·계획 수립 흐름이 4건의 자료에서 확인됐다.",
-            "evidence_count": 4
-          },
-          {
-            "label": "정책·제도",
-            "text": "규제 완화·구역·사업 지정 관련 움직임이 2건의 자료에서 반복됐다.",
-            "evidence_count": 2
+            "text": "사업 추진·계획 수립 흐름이 3건의 자료에서 확인됐다.",
+            "evidence_count": 3
           }
         ],
         "note": "",
@@ -532,8 +527,8 @@
   "monthly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 1581,
-      "trend_label": "직전 동일기간보다 647건 감소",
+      "count": 1513,
+      "trend_label": "직전 동일기간보다 730건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -580,8 +575,8 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 1310,
-      "trend_label": "직전 동일기간보다 27건 감소",
+      "count": 1283,
+      "trend_label": "직전 동일기간보다 7건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -592,8 +587,8 @@
           },
           {
             "label": "사업·공급",
-            "text": "계획 수립·사업 추진·사업 착공 흐름이 10건의 자료에서 확인됐다.",
-            "evidence_count": 10
+            "text": "계획 수립·사업 추진 흐름이 8건의 자료에서 확인됐다.",
+            "evidence_count": 8
           }
         ],
         "note": "",
@@ -628,8 +623,8 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 1185,
-      "trend_label": "직전 동일기간보다 267건 증가",
+      "count": 1144,
+      "trend_label": "직전 동일기간보다 222건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -676,8 +671,8 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 839,
-      "trend_label": "직전 동일기간보다 113건 감소",
+      "count": 802,
+      "trend_label": "직전 동일기간보다 97건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -729,8 +724,8 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 600,
-      "trend_label": "직전 동일기간보다 151건 감소",
+      "count": 567,
+      "trend_label": "직전 동일기간보다 166건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -772,8 +767,8 @@
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 201,
-      "trend_label": "직전 동일기간보다 21건 감소",
+      "count": 191,
+      "trend_label": "직전 동일기간보다 30건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -825,8 +820,8 @@
     },
     {
       "topic": "토지·부동산시장",
-      "count": 117,
-      "trend_label": "직전 동일기간보다 123건 감소",
+      "count": 114,
+      "trend_label": "직전 동일기간보다 96건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -837,7 +832,7 @@
           },
           {
             "label": "정책·제도",
-            "text": "구역·사업 지정·새 제도 도입·규제 완화 관련 움직임이 5건의 자료에서 반복됐다.",
+            "text": "구역·사업 지정·규제 완화·새 제도 도입 관련 움직임이 5건의 자료에서 반복됐다.",
             "evidence_count": 5
           },
           {
@@ -878,8 +873,8 @@
     },
     {
       "topic": "지역소멸·균형발전",
-      "count": 100,
-      "trend_label": "직전 동일기간보다 34건 감소",
+      "count": 96,
+      "trend_label": "직전 동일기간보다 40건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -931,8 +926,8 @@
     },
     {
       "topic": "컴팩트시티·미래도시",
-      "count": 71,
-      "trend_label": "직전 동일기간보다 54건 감소",
+      "count": 62,
+      "trend_label": "직전 동일기간보다 65건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -979,8 +974,8 @@
     },
     {
       "topic": "관광·지역개발",
-      "count": 51,
-      "trend_label": "직전 동일기간보다 5건 증가",
+      "count": 50,
+      "trend_label": "직전 동일기간보다 3건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -1034,7 +1029,7 @@
   "yearly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 10292,
+      "count": 10297,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1082,7 +1077,7 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 7456,
+      "count": 7464,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1130,7 +1125,7 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 5883,
+      "count": 5885,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1147,7 +1142,7 @@
           },
           {
             "label": "정책·제도",
-            "text": "지원 확대·사업 공모 관련 움직임이 2건의 자료에서 반복됐다.",
+            "text": "사업 공모·지원 확대 관련 움직임이 2건의 자료에서 반복됐다.",
             "evidence_count": 2
           }
         ],
@@ -1183,7 +1178,7 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 5574,
+      "count": 5577,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1236,7 +1231,7 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 3682,
+      "count": 3684,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
