@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26 11:42 KST",
-  "run_started_at": "2026-12-26T11:42:49.707394+09:00",
+  "updated_at": "2026-12-26 18:15 KST",
+  "run_started_at": "2026-12-26T18:15:53.714285+09:00",
   "coverage": {
-    "items": 37048,
+    "items": 37066,
     "oldest": "2025-12-27",
     "newest": "2026-12-26",
     "days_covered": 365,
@@ -12,48 +12,48 @@
     "정책": 0,
     "법령": 0,
     "연구": 0,
-    "기사": 5
+    "기사": 16
   },
   "period_counts": {
     "weekly": {
-      "정책": 37,
+      "정책": 38,
       "법령": 1,
       "연구": 58,
-      "기사": 1000
+      "기사": 1018
     },
     "monthly": {
-      "정책": 191,
+      "정책": 192,
       "법령": 24,
-      "연구": 268,
-      "기사": 5387
+      "연구": 267,
+      "기사": 5405
     },
     "yearly": {
-      "정책": 1490,
+      "정책": 1491,
       "법령": 654,
-      "연구": 2154,
-      "기사": 32750
+      "연구": 2153,
+      "기사": 32768
     }
   },
   "source_status": {
-    "국토교통부": "12건 수집",
-    "서울특별시": "11건 수집",
-    "경기도": "16건 수집",
-    "법령·입법": "27건 수집",
-    "연구기관": "91건 수집",
-    "지역연구원": "22건 수집",
-    "언론-도시계획": "8건 수집",
+    "국토교통부": "11건 수집",
+    "서울특별시": "12건 수집",
+    "경기도": "17건 수집",
+    "법령·입법": "28건 수집",
+    "연구기관": "92건 수집",
+    "지역연구원": "20건 수집",
+    "언론-도시계획": "9건 수집",
     "언론-지구단위": "96건 수집",
     "언론-정비사업": "97건 수집",
-    "언론-주택공급": "43건 수집",
+    "언론-주택공급": "42건 수집",
     "언론-지역정책": "31건 수집",
     "언론-교통공간": "100건 수집",
     "언론-도시재생": "100건 수집",
     "언론-공업지역산업단지": "94건 수집",
-    "언론-스마트기후": "4건 수집",
-    "분야:정책": "39건 수집",
-    "분야:연구": "113건 수집",
-    "분야:기사": "573건 수집",
-    "분야:법령": "27건 수집"
+    "언론-스마트기후": "3건 수집",
+    "분야:정책": "40건 수집",
+    "분야:연구": "112건 수집",
+    "분야:법령": "28건 수집",
+    "분야:기사": "572건 수집"
   },
   "backfill_status": {},
   "municipal_notices": [
@@ -110,8 +110,8 @@
     "서울": "서울도시공간포털 결정고시 HTTPError",
     "화성": "화성시 고시공고 5건",
     "고양": "고양시 고시·도시계획 선별 0건, 검색보완 0건",
+    "수원": "수원 지구단위계획 1건 / 수원 기본·도시관리계획 0건, 검색보완 0건",
     "과천": "과천시 고시공고 0건, 검색보완 0건",
-    "수원": "수원 기본·도시관리계획 0건, 검색보완 0건 / 수원 지구단위계획 1건",
     "광명": "광명시 고시공고 0건, 검색보완 0건",
     "성남": "성남 지구단위계획 고시·공고 SSLError, 검색보완 0건"
   },
@@ -160,13 +160,22 @@
     "인천": "0건",
     "수원": "0건",
     "서울": "3건",
+    "과천": "0건",
     "평택": "0건",
     "성남": "0건",
     "광주": "0건",
-    "과천": "0건",
     "광명": "0건"
   },
   "items": [
+    {
+      "id": "672c3a94a67ce206",
+      "title": "새 상가 말고 돈으로 달라니…은마 재건축 덮친 '9000억 복병' [이슬기의 새집다오]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tZ2FLZUJvNk11cVpYS2dBVGFRVU1NR3FSdWpSNkx3bXZFN21sRFhPQ1dodWVOXzFEV1RXWkJNLXJDcThVdUpDRnJOTkhNY0VlMGd6WUVtOUhHUQ?oc=5",
+      "source": "한국경제",
+      "category": "기사",
+      "date": "2026-12-26",
+      "description": "새 상가 말고 돈으로 달라니…은마 재건축 덮친 '9000억 복병' [이슬기의 새집다오] 한국경제"
+    },
     {
       "id": "5f0e03ccd3ded467",
       "title": "잠실광역중심·창동역·청량리 시장…서울시, 도시건축공동위서 9건 모두 통과",
@@ -177,6 +186,24 @@
       "description": "잠실광역중심·창동역·청량리 시장…서울시, 도시건축공동위서 9건 모두 통과 톱뉴스"
     },
     {
+      "id": "5b81e6279cf5003b",
+      "title": "원도심 성탄 불빛, 내년 1월까지 이어진다",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYUxOSWxZelVlcmtqSWt0TUJ4VVlWTXZTcG5hbkI4bHFBTmZaR05Yd29qVXVNeHktc1hlT0s2cG9QcmdHNXpoNlB6dDhqMHZMY0w2SUprY09mckF2R1dGTkxNWEgtMURYN0ZiR0Nzek9zTGJjT0Z1NHlIVmJXdGVVTkVvWVlBTzg?oc=5",
+      "source": "전북도민일보",
+      "category": "기사",
+      "date": "2026-12-26",
+      "description": "원도심 성탄 불빛, 내년 1월까지 이어진다 전북도민일보"
+    },
+    {
+      "id": "6944a9d19e8ff3eb",
+      "title": "밀도 높은 심리전과 예측할 수 없는 반전",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aakJuUkZoSUQ1bV9PX3NxdXN5QlMzb2t5RWNuSTQ0b1pRM1h1TVlIRXladFhXdFhVUFlRUUNqRDg2UjJjaGhzWVlQRm9mS2Q4SEZndG9fd0xrYlZYMm90enNidnoyNXc?oc=5",
+      "source": "우리문화신문",
+      "category": "기사",
+      "date": "2026-12-26",
+      "description": "밀도 높은 심리전과 예측할 수 없는 반전 우리문화신문"
+    },
+    {
       "id": "3fbb372bc3bd5708",
       "title": "베이징∼허베이 구간 광역 도시철도 시범운영 시작",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RZ0xEbVJKN3JYMEpUWUNEal9LSnRiTVBzRnpZbmIyLWtPd1VsdHVzdDNONi1GaVd1QVhHWE9SeG9rclJvVGNsdzRtbVg4MWxYbmJHOGN6M1hNTGfSAWBBVV95cUxNQmFpazFrQTlBNnN2Y3ZfTENJckdkSFFKQ3p4UERxR3c2djdBRnR6eVZLTHNxZXNnaWxacGVOU3FDU3VkeFhnOUVVWFBXd19ZUmsxak5JYnBpdkJUN0JqSEE?oc=5",
@@ -184,6 +211,15 @@
       "category": "기사",
       "date": "2026-12-26",
       "description": "베이징∼허베이 구간 광역 도시철도 시범운영 시작 연합뉴스"
+    },
+    {
+      "id": "ba33a169b5f40362",
+      "title": "부산도시철도 모바일앱에서 개인정보 유출 의심돼 조사",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NVjdqU3pVUGM5eXFxdUQ0d1dhTXpPNV9mVmFrb1FDQWZlZnZXeXNkWTNiZ1Vack5kb3E0VXprdmJva2pOdUNFMi1MTWpfdFVfdF91OEl1ZTJMVjjSAWBBVV95cUxQbmNYdmJiZ0s0YUQtWlV5alpyMHA1TnJxTkFrUDl5bHBWS0ZYN1lTQ0JEcVctM0gxcnVMb283MGY3YVVTTnJyUC1aaDJycklYRmlKY0E0M3FRci0teHFoZTk?oc=5",
+      "source": "연합뉴스",
+      "category": "기사",
+      "date": "2026-12-26",
+      "description": "부산도시철도 모바일앱에서 개인정보 유출 의심돼 조사 연합뉴스"
     },
     {
       "id": "5eb199f7f486b645",
@@ -202,6 +238,69 @@
       "category": "기사",
       "date": "2026-12-26",
       "description": "[기획] 여수시, “골목상권에는 활력을, 청년에게는 일자리와 정착 기반을” > 뉴스 더코리아"
+    },
+    {
+      "id": "29f50fc853bd25ca",
+      "title": "구리시상권활성화재단, 2026년 제7회 이사회 개최 > 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GemNULUFsc3RnemRmcUlfSFJ0NXlpSHYtTXEyVUhtYkFrcTBZRDJiTFFnd2MyR0FHZFd5R1RQOURNa1dMcVE0VjlmWQ?oc=5",
+      "source": "더코리아",
+      "category": "기사",
+      "date": "2026-12-26",
+      "description": "구리시상권활성화재단, 2026년 제7회 이사회 개최 > 뉴스 더코리아"
+    },
+    {
+      "id": "525821e6dfc02b4c",
+      "title": "경북 농촌빈집 1만 3,250호, ‘점(點)’에서 ‘면(面)’으로… 경북연구원 ‘마을한채 프로젝트’ 제안",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBWWllzTlBQOElNazFSekRGZGFBSVQ5U2dYNG05ZWtQaXpvcXJIR2lsVXJnUnNxVW1wQUhicnVVdW8yZ2N6?oc=5",
+      "source": "다경뉴스",
+      "category": "기사",
+      "date": "2026-12-26",
+      "description": "경북 농촌빈집 1만 3,250호, ‘점(點)’에서 ‘면(面)’으로… 경북연구원 ‘마을한채 프로젝트’ 제안 다경뉴스"
+    },
+    {
+      "id": "bc61548a47885862",
+      "title": "산업기반 확충·지역상권 활성화·농업의 기술 혁신 ‘성과’",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iRmxTblhtSlgzaE4xQVhWZW15WkZ4MlZyclZnNUF5Y0Q3SVNlLVpNMXVCdVVKUTJTeTJ0cE1FWmp1US1ma1JmZEJ4NWFMQVp0ZFliMHlpVF80dlViVi1LaHExU2psblpkcE9NaWx1ZWFlbUMweWh4TW1R0gF_QVVfeXFMTzFiZTBNR2ZkS1p4YVhyRlJXd3ZkOWt4UEx1bjRXd2hDTDZ0UWdVTktheW1ZRjNoSFNWcHA3SmJmUkszWGF1ZmlkSEFCYWczMldIYVM3cHk4UHlFa1oxbGV0SDQ2aW1jS3lEZTNxektOekptd3hZTGtqYXRzWDB0cw?oc=5",
+      "source": "뉴데일리 충청세종",
+      "category": "기사",
+      "date": "2026-12-26",
+      "description": "산업기반 확충·지역상권 활성화·농업의 기술 혁신 ‘성과’ 뉴데일리 충청세종"
+    },
+    {
+      "id": "62d9af781e44b38d",
+      "title": "서초구 반포동 59-3번지 일대 역세권 활성화사업 지구단위계획구역 지정 및 계획 결정(안) “수정가결”",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRQXg4M2RteUs5cVI5THZ0S2NkRENHVkI0OE9EYXBzWnlmenZfblV1MW9QRTdvYkVVVDNpSVRZY2c2czNpZVpKZ295QXdpLXNCd1lSVU8zSXFuV01SRDh0QWxnMNIBZ0FVX3lxTE9xYmp3S1BNVW0wRGJjSkliZ18tN2hLNFBlQ0FXNll3OXhoSTlEQzBYbzdJMTgtblQ2S2k5Q3lQZmVMSnRXZGNpTndXMnBEVWlRdFFRY3dyNGl5ZV9wSm9OSFJ6WElRY28?oc=5",
+      "source": "국민기자뉴스",
+      "category": "기사",
+      "date": "2026-12-26",
+      "description": "서초구 반포동 59-3번지 일대 역세권 활성화사업 지구단위계획구역 지정 및 계획 결정(안) “수정가결” 국민기자뉴스"
+    },
+    {
+      "id": "0b255cba4a6c08ea",
+      "title": "창동·상계(3단계) 택지개발지구 지구단위계획 도시․건축공동위원회 ‘수정가결’",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84WWtrTHZsNlpkY0R0RmxralRvUTIyTDVGRXdmb1NfblNhUU9NVGc3NER4LWR4RXBZZkFQNzh0VlZEeUY4VVJPN3FLMlZtd1dZWkZKazlYWmRzZlFCSG9NSldCUE7SAWdBVV95cUxQdUxRWVdpZHctRk5VUkU2RElJY2kwMk1IejROSDJzMGktcG5EOGpCTnJ5VjF2X19zUDQ3Uld2eVV2aGdHMG8wUjdkRE9wdS02OWVHQk9HY3dZdlNBYV9KM2RmS1RUeVdV?oc=5",
+      "source": "국민기자뉴스",
+      "category": "기사",
+      "date": "2026-12-26",
+      "description": "창동·상계(3단계) 택지개발지구 지구단위계획 도시․건축공동위원회 ‘수정가결’ 국민기자뉴스"
+    },
+    {
+      "id": "e3a9248d19c0f25d",
+      "title": "청량리 전통시장 일대 지구단위계획구역 지정 및 계획 결정(안) ‘수정가결’",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10WVhBVkFHb1k5Wjc0RkJVRldSZk5NVFlQcktJejVXREVoY09Ya2xlODFjekFOdFBkTXdvRDE3NnNPZHlIR0VFZ0FjUVBwZUZxY29EQUtRUUNMMEtLbklrZGtta2bSAWdBVV95cUxQdkx0UUw4NXkwYXZOTnVrTFl2TThKOWhibDFYVi1QV1Z6dHZUeVRxY01CTENFbzRaNVpVNHRfNjVISHBHUzA2OHNUWF8xRnh3ajZPNFVHMk5LQ2FVa1RzS0xOZENXUy00?oc=5",
+      "source": "국민기자뉴스",
+      "category": "기사",
+      "date": "2026-12-26",
+      "description": "청량리 전통시장 일대 지구단위계획구역 지정 및 계획 결정(안) ‘수정가결’ 국민기자뉴스"
+    },
+    {
+      "id": "376c5bb2ac1e9a92",
+      "title": "안산 현대1차 재건축 42층으로…용적률 360%까지",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zNUV3SlMxckVoUHNVSkp6cXpYaDhCWWF4MW9ENndSTUhQc0FSUnAteU1WM3dNcHJkQ1VMNl9HR3dkc2pnVDVRbEJ5Mk8xUDZTQlJNWWNLV1Z5Q3EtcUl3SzE4Q0RHUQ?oc=5",
+      "source": "경기연합신문",
+      "category": "기사",
+      "date": "2026-12-26",
+      "description": "안산 현대1차 재건축 42층으로…용적률 360%까지 경기연합신문"
     },
     {
       "id": "24e65aaba18f84f7",
@@ -735,6 +834,15 @@
       "description": "괴정5구역 재개발조합 석면농도 측정 용역 입찰공고 한국주택경제신문"
     },
     {
+      "id": "6b00a6ed54e3c156",
+      "title": "대방동 393-66 일대 역세권 활성화사업 세무·회계업무 대행 용역 선정 입찰공고",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3eUk3Z2FQMXJqMk8wUDJub3hiNzQ1cGQtWEUyQnI1TXBaSi1STE5xbjNLNU5sZFZ1T0pGT2ZNWHVEaE5OM2Q5RDBGQXYtUGtPOFJJcVQ4YXFBdHJtWDUxLUR4aDFzY3Y2?oc=5",
+      "source": "한국주택경제신문",
+      "category": "기사",
+      "date": "2026-12-24",
+      "description": "대방동 393-66 일대 역세권 활성화사업 세무·회계업무 대행 용역 선정 입찰공고 한국주택경제신문"
+    },
+    {
       "id": "109e3f4b0c0424a5",
       "title": "경인선 철도지하화 국가 종합계획 최종 반영…인천 도시 대전환의 시작",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03Qmp0M1JOeVZTbVdDVXJhaGJlcGp5Y00yUmNVTFpDWXdxNGhQU0hWSFdqaXhVQURZSHl2cDBiN2xaenhYalZ5OG9NNXhNWnFIbHlWWElCQzh6MWJmcFNLdw?oc=5",
@@ -787,6 +895,15 @@
       "category": "기사",
       "date": "2026-12-24",
       "description": "노원 상계한신1·2차 재건축 정비계획 재공람…최고 35층·1,140가구 건립 하우징헤럴드"
+    },
+    {
+      "id": "09c6633f9cdbeb93",
+      "title": "강북구 ‘삼양사거리역세권’ 재개발, 코오롱글로벌 시공권 확보 ‘유력’",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43T3YtbGdpVXZUYzZPYmdONXVsdWdiZzFWY29pMVpkYlRBVnVEN282cjRFQUR1Ym1GVE5yc252V3o3V1ZzS2QyVXlIWDZSR1dzb1NpdnBRdWs4d2dacDVJay1GYW8tR1Y3UndJWGtFZDc?oc=5",
+      "source": "하우징타임즈",
+      "category": "기사",
+      "date": "2026-12-24",
+      "description": "강북구 ‘삼양사거리역세권’ 재개발, 코오롱글로벌 시공권 확보 ‘유력’ 하우징타임즈"
     },
     {
       "id": "cb271e1f84452f82",
@@ -1147,6 +1264,15 @@
       "category": "기사",
       "date": "2026-12-24",
       "description": "서울 주요 8곳 도시공간 재편…주거·산업·관광 기능 바꾼다 어반톡"
+    },
+    {
+      "id": "ae218130e45abf9e",
+      "title": "군포시 재건축 4개 구역 특별정비구역 심의 통과 …8364호 지정 추진",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15SjFObHM1cWZWVlRiTFJpbWpQbGZQZks2TVM1OXR2bEVmT2xHOU01ZDlvZjVOb0FDdkU1Yi1SU3hTR2VHNE16eWV3Tm9tV1NpWDlleXVmMFlqR0U0M0RLWGt2R0ZQMFZmcS1XQktVbkY?oc=5",
+      "source": "안전신문",
+      "category": "기사",
+      "date": "2026-12-24",
+      "description": "군포시 재건축 4개 구역 특별정비구역 심의 통과 …8364호 지정 추진 안전신문"
     },
     {
       "id": "5bc0a2cd04bddf64",
@@ -1608,6 +1734,15 @@
       "description": "방치된 농촌 빈집의 변신…완주군, 공용주차장·귀농귀촌 주택으로 재생 더펜뉴스"
     },
     {
+      "id": "b493c380389348a5",
+      "title": "정재욱 경남도의원 \"경남을 이렇게 홀대하고도 균형발전인가\"",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jaGRvaWI5WGFrVlJMb2Zlc0o5SWZFMGxsa3hQZHMzQ0p4dkNDLW1JQl9kdjVHUmJ6aXNCM1FNSWEzWEJueWJHSnVBa3ZNcTB0dDgzaENPRndGX2fSAVZBVV95cUxQcDNYeFJJcDRxN3RZQmlOTDRIeEc1YTZpMjZDb09LUVlaMTJJRlZhb0RQSnhVRVNFRnRaaV84bGpTVnI0MWx6NFRCUVktVzUzeDROZ2diUQ?oc=5",
+      "source": "더팩트",
+      "category": "기사",
+      "date": "2026-12-24",
+      "description": "정재욱 경남도의원 \"경남을 이렇게 홀대하고도 균형발전인가\" 더팩트"
+    },
+    {
       "id": "04b95f4703ef0d20",
       "title": "완주군, 농촌 빈집 100동 정비…주차장·귀농인 주거공간으로 활용",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JTWRJSUctWXVZTTVuOWhGV1ZWMWxqRXROX0lrb2FIbmtOZUI1cDZUTndHZHNMUkRWLWYyMnhXRFBnNWlqLWlGVnpqOUtvcmFDaGVqaGpoMnVDV09jb0c0MHgtOUpMRnVOWlJnNjdQQVc3LVp0VEVabkI1LXpTQQ?oc=5",
@@ -1815,6 +1950,15 @@
       "description": "오세훈, '박원순 암흑기' 정비사업 백서 청와대 전달 … 與 구청장과 즉석 설전도 뉴데일리"
     },
     {
+      "id": "a381198ebdc4d2cd",
+      "title": "압구정3구역 재건축 5,229세대 통합심의 통과, 현대아파트 조합원이 분양신청 전에 꼭 알아야 할 5가지",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HV0tMR0JuNDgtblNkUUtobThIdVlVSGpBMEQzV2h3OGVRQmNSeWxRZXNZWjUzSDgycmpUYWpRMVFkU0ROQk9yTHBYNjFFLS1wTEE0emd5YmtuRWhya0VTUG1wR2VOSjRWcURSQ2UtdmNvZ1JPLVBrbW9uTV8?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "category": "기사",
+      "date": "2026-12-24",
+      "description": "압구정3구역 재건축 5,229세대 통합심의 통과, 현대아파트 조합원이 분양신청 전에 꼭 알아야 할 5가지 네이버 프리미엄콘텐츠"
+    },
+    {
       "id": "2e45420cb50fa921",
       "title": "군포 노후계획도시 재건축 '물꼬'...4개 구역 특별정비구역 지정 청신호",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zel8wX0lrS1BTZXhTZi1RWGRhUGYyLWlLc1hPaXE3ZHFQS0FGYUhqNUhKaWlhVURXNGEyeVZrX0RYUjNNUHRQYVNWWFdjeVlJc1V1R1R3Vm0wdzVYM1Z5NUt4SDJITXVCRXJrLUVrdw?oc=5",
@@ -1822,150 +1966,6 @@
       "category": "기사",
       "date": "2026-12-24",
       "description": "군포 노후계획도시 재건축 '물꼬'...4개 구역 특별정비구역 지정 청신호 기호일보"
-    },
-    {
-      "id": "d64d80dc9fee98a2",
-      "title": "안양시, 경부선 철도 지하화 및 상부 개발 사업 ‘제1차 철도 지하화 종합계획’ 최종 반영",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02TmFybzUzWG9qM0NaVVBtNThLcmVFWXVFaHZTYnViUi1QTXhCcUxvUmVJV3d0MkVoNUhyOHZOdm9id0FUM1NfT05PMUtuMGFRZW1ucVFZekdUS0VEWmExaW5kLWxubGlyMmJXdGowUQ?oc=5",
-      "source": "기호일보",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "안양시, 경부선 철도 지하화 및 상부 개발 사업 ‘제1차 철도 지하화 종합계획’ 최종 반영 기호일보"
-    },
-    {
-      "id": "0b6593f05293e187",
-      "title": "인천역·동인천역 새 단장…원도심 관문 환경 개선",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xNEdiT2lRWDctMGowbm9KWV9JMjlGSHR5Y21YZEVlR0p2U0dQT2wyQmVRbjhOZnBvbzlnZlhTTmdsNWNwVGRQbzUxRFEtTmpGajlqT1dvTDlrTExtMmZzLU5vTEpUMUNJRU10R0UtZw?oc=5",
-      "source": "기호일보",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "인천역·동인천역 새 단장…원도심 관문 환경 개선 기호일보"
-    },
-    {
-      "id": "4344a1726378e33a",
-      "title": "부천 중동신도시 재건축 본궤도…2만 가구 규모 정비사업 가시화",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxSnJIU25yU3h5aTFESlBXa1huX1JPWmZ2R2ZMUjBiUEZHNllxQkw1T0ZoWktMN2dQZlVySFZ0MUxYVHlNVDVyd2c3MnRtWXc5YWI0VFJKVVQ4NVRFaHNOOG1mOVh3QmNxWFBPQ2k5RQ?oc=5",
-      "source": "기호일보",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "부천 중동신도시 재건축 본궤도…2만 가구 규모 정비사업 가시화 기호일보"
-    },
-    {
-      "id": "b772e06e21b73b00",
-      "title": "양재IC 일대 108만㎡ 재정비…최대개발규모 제한 없앤다",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xeTNwYXpZZ1I5VXJHLWhiR0FJcmt5ZTBrS2l1bzZXb01zZjFlLXRsWWJ5el8yZHFhV3Q0WWFMaGY4ajNoQ0lfcmstbDRaTGhzZDdkTkdEVkNoV1RtX0NMa0VZMGR0U1JReDVFag?oc=5",
-      "source": "기계설비신문",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "양재IC 일대 108만㎡ 재정비…최대개발규모 제한 없앤다 기계설비신문"
-    },
-    {
-      "id": "dcf5e385a72b0ee5",
-      "title": "부산 사상구, 구민 염원 담은 ‘경부선 철도지하화’ 국가계획 최종 확정",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzJIRXVJVEFhakhoMmZMWmlfRGM0QXcwNk9pbVAxREdWVWhBbE4xQk1hd3B6UDN2M2o5eVBpZW9LcTB2U0RTazVBYmFSV2RENlJsbWQ4SjZyd0FxSVpOMm1sSDg5Nno5bVNuU0lxV2Yzb19TVmFFSmM1aXhKUjkwM2FHVlNEX1dMX3poa3B3?oc=5",
-      "source": "국제신문",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "부산 사상구, 구민 염원 담은 ‘경부선 철도지하화’ 국가계획 최종 확정 국제신문"
-    },
-    {
-      "id": "a200b290a6e9802e",
-      "title": "안양 경부선 철도 지하화, 국가계획 신규 사업 반영",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA1TmhzZTJhaFI2eDhHNi1NR09mQW1tbUlLczM5UkdEM3g4UGgwN0NHQUZlZkZwek1rLW1nQWgtVXY0MHdv?oc=5",
-      "source": "광역행정신문",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "안양 경부선 철도 지하화, 국가계획 신규 사업 반영 광역행정신문"
-    },
-    {
-      "id": "443f0209fab67412",
-      "title": "“관광객 발길을 골목상권으로”···보령시, 내년 ‘6대 메가이벤트’에 경제 활로 건다",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15anJhMWJtbTQ0SzZEUXV6QUp6UUJ6MVQ0cnZHbHNpZEE1WlE2bUdkc3RqazZxQktMa2tMSVVnNVNzRG9yTHRmY2dzUW9NR0NSbF8xMmdnSnlTd9IBX0FVX3lxTFBnR1lfMHk0aEVmakxTcU1LNFZ1RS1qRDZNZFlPNlR5Wi1HOElEcDVJb3d0NUFZa0w3TXIzM053aVk4RU1JTHEyelRiWk5JNV9nNENTWG5XZGdiWTdBcjBz?oc=5",
-      "source": "경향신문",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "“관광객 발길을 골목상권으로”···보령시, 내년 ‘6대 메가이벤트’에 경제 활로 건다 경향신문"
-    },
-    {
-      "id": "efd241c5c7e85cbb",
-      "title": "대구 중구 봉산문화거리, 골목상권 평가 대상 수상",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BakN1QXhnemdrTUVOcjBSQzNrc20tWnR1UUV1VUdPNW9CSEZZR1Rxc0FmVDlBZmJ5a1pvY1BzWWxfOFFRWlhoVXk2MkN4UXJOa3MwUjc5N3M?oc=5",
-      "source": "경북신문",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "대구 중구 봉산문화거리, 골목상권 평가 대상 수상 경북신문"
-    },
-    {
-      "id": "9e683f47d73ef6ad",
-      "title": "청도군, 국토교통부 도시재생 종합성과평가 우수상",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rSExGQzR1bW5yU0ZpN3VkWEFSR1V6bDV3b2VYMEwtbFprQUxjLThwa3RwVTBhRlIzNXNrX0pZLWRMVkxYWVREakdYeld2SFZNMkNkUTRUY0k?oc=5",
-      "source": "경북신문",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "청도군, 국토교통부 도시재생 종합성과평가 우수상 경북신문"
-    },
-    {
-      "id": "6e3362abbab158fa",
-      "title": "청송군, 내년 월막1지구 903필지 지적재조사 추진",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VWml4aEFpZ3ZCYUFzUGxDRk1KR3ZIMS1fNUJOZmpyMXZWdWtlb2VsWDEweml4LXBCbmt2MHZZb0RYcWpKQzJVaTM0MUhhbE83VDF1V0g0QWk?oc=5",
-      "source": "경북신문",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "청송군, 내년 월막1지구 903필지 지적재조사 추진 경북신문"
-    },
-    {
-      "id": "a89c6513e83c1d63",
-      "title": "영주시, ‘영주로&글로컬 영주 지역상권 활성화 포럼’ 개최",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEbGhrZTY2S2paOWR0T0J5REtDWUY1cEFYSEhrSDlmdEpJay10dk5pWk10MTkyWkl3RTJIQnlILVYyMFJHMTlkcmJ4NXNrdG9hSS1FS2dmeFM4UQ?oc=5",
-      "source": "경북매일",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "영주시, ‘영주로&글로컬 영주 지역상권 활성화 포럼’ 개최 경북매일"
-    },
-    {
-      "id": "fe3d914ccb70791d",
-      "title": "안양 경부선 철도 지하화, 국토부 종합계획 신규 사업 조건부 최종 고시",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10NGZETmJyNlIwRlk5M2JhdV82T0Z2MTNocDhrSTJnQXN6aG1RbzJ6MkVIT1RVZmxpNU5XSmVlbUlKT1E5RUZxMlh5aXlCd0VLS1RhRVMwTUhMRDg?oc=5",
-      "source": "경기일보",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "안양 경부선 철도 지하화, 국토부 종합계획 신규 사업 조건부 최종 고시 경기일보"
-    },
-    {
-      "id": "94b6627a7cb030a6",
-      "title": "부천 중동 1기 신도시 재건축 ‘속도’…5개 구역 특별정비계획안 심의 통과",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCdmlzMVZiU1JXcGFDbWs3LUdYUjVFMmZfRGZzbUtPcjd1RENzUlAxbTdxNlZRSl9kVzBwQl9ycXZ3SE5ZSkl5M05LdXdBSEtMVUp2WjliSm5HSms?oc=5",
-      "source": "경기일보",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "부천 중동 1기 신도시 재건축 ‘속도’…5개 구역 특별정비계획안 심의 통과 경기일보"
-    },
-    {
-      "id": "29cec4e0ff49fbc4",
-      "title": "파주시, 경의중앙선 운정~야당 철도 지하화 국가계획 반영",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2UGtKdkpFZGZZNmxkNGtIbUdtMEJlR0d2ODFZQmpJUGZmV2FMdTFfSDNLSVJyVlhBejNLaW1lOTk1aGFPbUQyZlFxYm5tSXN6ZlQ1SElNS1dxcnhpVHlZaHRNUmpYaThn?oc=5",
-      "source": "경기도정신문",
-      "category": "기사",
-      "date": "2026-12-24",
-      "description": "파주시, 경의중앙선 운정~야당 철도 지하화 국가계획 반영 경기도정신문"
-    },
-    {
-      "id": "58a3ea0b4889f7d1",
-      "title": "여주 가남읍, 분산에너지특구 선정…전력수요 83% 지역 재생에너지로 공급·거래",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMlVfZjZPX1Jabk9OWnlpM2RSQU43RnloVlRjRHNzM2RfUnM4UWc1YXRoWVdPaFIydl9Sc0hJMGJyMjRwNnBYUk9EYXE4WUVjNFpMTGhDaS1TRmwzNVhuSS04ZlRMSDl4TlZuQ2g2WWFIX3NIcUVNcjY1blhwaExWdHQ4d0U?oc=5",
-      "source": "경기도",
-      "category": "정책",
-      "date": "2026-12-24",
-      "description": "여주 가남읍, 분산에너지특구 선정…전력수요 83% 지역 재생에너지로 공급·거래 경기도뉴스포털"
-    },
-    {
-      "id": "d580f23dace7c75e",
-      "title": "민선 9기 경기도 출범 첫 해. 재정의 틀 바꾸고 미래산업·민생·균형발전 새 길 열다",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVnV2dEMtN1RHZmJIcXBhQ2V3aFNWTW1XQUxiUlM2OVpyM1VlZnFFVVhaU3ZCb25lbzRKWERBOXdOTEZ1ZlBtc0dROXFqMl93TkFkWUN3aEFGYXhYVmxVUWZnOTNVdElMNnNkT1hzV1pxNFhYYzJjWUtobUhjVUU3QmVOclI?oc=5",
-      "source": "경기도",
-      "category": "정책",
-      "date": "2026-12-24",
-      "description": "민선 9기 경기도 출범 첫 해. 재정의 틀 바꾸고 미래산업·민생·균형발전 새 길 열다 경기도뉴스포털"
     }
   ]
 }
