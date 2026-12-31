@@ -1,11 +1,11 @@
 {
   "complete": true,
-  "completed_at": "2026-12-31T02:14:13.719432+09:00",
+  "completed_at": "2026-12-31T12:19:10.755235+09:00",
   "coverage": {
-    "items": 37908,
+    "items": 37997,
     "oldest": "2026-01-01",
-    "newest": "2026-12-30",
-    "days_covered": 364,
+    "newest": "2026-12-31",
+    "days_covered": 365,
     "complete": true
   }
 }
