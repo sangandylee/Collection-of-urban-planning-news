@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01 12:27 KST",
+  "updated_at": "2027-01-01 19:29 KST",
   "coverage": {
-    "items": 38128,
+    "items": 38154,
     "oldest": "2026-01-02",
     "newest": "2027-01-01",
     "days_covered": 365,
@@ -10,8 +10,8 @@
   "weekly": [
     {
       "topic": "철도·광역교통·역세권",
-      "count": 268,
-      "trend_label": "직전 동일기간보다 25건 감소",
+      "count": 274,
+      "trend_label": "직전 동일기간보다 20건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -22,8 +22,8 @@
           },
           {
             "label": "사업·공급",
-            "text": "계획 수립·사업 추진 흐름이 7건의 자료에서 확인됐다.",
-            "evidence_count": 7
+            "text": "계획 수립·사업 추진 흐름이 6건의 자료에서 확인됐다.",
+            "evidence_count": 6
           },
           {
             "label": "안전·환경",
@@ -42,6 +42,12 @@
           "date": "2026-12-30"
         },
         {
+          "title": "대구도시철도 1호선, 영천 도심까지 연장…광역교통망 확충 청신호",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWS055YzV6aU5hdDNRajRlZDFUa0VlQ2tienBZekdMbzlQanJpUzIweHE2RnBwNGdaZWFDcVY1ZjNjbUdpdGR1LWJTQjgxZVp1WjJhZ1ZtdGY?oc=5",
+          "source": "경북신문",
+          "date": "2026-12-30"
+        },
+        {
           "title": "양산시, 도시철도 개통식…부산 1·2호선 잇는 ′광역교통 시대′ 개막",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkVnZ0NzRmQnBDNWRpdU14dmZBVTNmbFlLOVQtaUd6OEhOSUx2eTU5cVVvQU9ScVNaMFhlaWN1ZFFSYmstZWtuNGpQclY1WklDMEU00gFTQVVfeXFMUGRWdnQ3NGZCcEM1ZGl1TXh2ZkFVM2ZsWUs5VC1pR3o4SE5JTHZ5NTlxVW9BT1JxU1owWGVpY3VkUVJiay1la240alByVjVaSUMwRTQ?oc=5",
           "source": "KPI뉴스",
@@ -52,19 +58,13 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DYy10Z0lFTTNzczd6MGFPMmk4eWdOYUJjWU9uLWFNUDl3MndNV3UtYnk2WXR2ZnhJM2RMcURNQW1KOWhNSjJ6NUthSG1mUkpVV1RMMWdMSVVOeXVTcmNSWnlsYUtZUXJRcnlEbzZsNG92cmp5Q2tmU0QybEU?oc=5",
           "source": "네이버 프리미엄콘텐츠",
           "date": "2026-12-28"
-        },
-        {
-          "title": "이춘경 철도공단 GTX본부 시설시스템부장 “안전에 방점 두고 노후 전철전력설비 개량에 최선”",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzOW1vQkdwTmhfWFRjbU9iZGh4MWppdlNBbGdhRnFUX1hjTzd5NUlFbEpCc0JXV0RQaUdpRjdXZDR1VWN0ZWZKZ0ZycHhEZmFqMHhTWFV2SjlGeHg2VFFwWDdIZlZPNWdXS1JZU9IBcEFVX3lxTE14UmF5WXMyYUtGdUw5bS15NTRTT05vN2xNOTJ2UmU5OGV4UW5CZ1IzejVFYl9zWk9ZTUtuY2RmbkRrcGxmMVhXUDgtdktmcV9RbzFob3c2UlNtSWFPZEV0b2JRbFRIUVRVSDBLd2w3NlM?oc=5",
-          "source": "전기신문",
-          "date": "2026-12-31"
         }
       ]
     },
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 257,
-      "trend_label": "직전 동일기간보다 33건 감소",
+      "count": 263,
+      "trend_label": "직전 동일기간보다 27건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -116,25 +116,25 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 167,
-      "trend_label": "직전 동일기간보다 33건 감소",
+      "count": 171,
+      "trend_label": "직전 동일기간보다 30건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "사업·공급",
-            "text": "계획 수립·사업 착공 흐름이 8건의 자료에서 확인됐다.",
+            "text": "계획 수립·사업 착공·사업 추진 흐름이 8건의 자료에서 확인됐다.",
             "evidence_count": 8
           },
           {
             "label": "공간·생활권",
-            "text": "개발밀도 변화·역세권 재편가 6건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 6
+            "text": "개발밀도 변화·역세권 재편가 7건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 7
           },
           {
             "label": "정책·제도",
-            "text": "규제 완화 관련 움직임이 3건의 자료에서 반복됐다.",
-            "evidence_count": 3
+            "text": "규제 완화·지원 확대 관련 움직임이 4건의 자료에서 반복됐다.",
+            "evidence_count": 4
           }
         ],
         "note": "",
@@ -169,15 +169,15 @@
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 164,
-      "trend_label": "직전 동일기간보다 84건 감소",
+      "count": 168,
+      "trend_label": "직전 동일기간보다 80건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "공간·생활권",
-            "text": "빈집 관리·인구 변화가 11건의 자료에서 공간 변화의 핵심으로 나타났다.",
-            "evidence_count": 11
+            "text": "빈집 관리·인구 변화가 9건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "evidence_count": 9
           },
           {
             "label": "사업·공급",
@@ -217,8 +217,8 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 116,
-      "trend_label": "직전 동일기간보다 2건 감소",
+      "count": 118,
+      "trend_label": "직전 동일기간과 동일",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -265,20 +265,20 @@
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 54,
-      "trend_label": "직전 동일기간보다 8건 증가",
+      "count": 55,
+      "trend_label": "직전 동일기간보다 9건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
           {
             "label": "공간·생활권",
-            "text": "역세권 재편·교통체계 변화·산업입지 변화가 8건의 자료에서 공간 변화의 핵심으로 나타났다.",
+            "text": "역세권 재편·교통체계 변화가 8건의 자료에서 공간 변화의 핵심으로 나타났다.",
             "evidence_count": 8
           },
           {
             "label": "사업·공급",
-            "text": "공급 확대·계획 수립·정비 추진 흐름이 7건의 자료에서 확인됐다.",
-            "evidence_count": 7
+            "text": "공급 확대·계획 수립·정비 추진 흐름이 6건의 자료에서 확인됐다.",
+            "evidence_count": 6
           },
           {
             "label": "정책·제도",
@@ -330,7 +330,7 @@
           },
           {
             "label": "사업·공급",
-            "text": "사업 추진·공급 확대·정비 추진 흐름이 4건의 자료에서 확인됐다.",
+            "text": "공급 확대·사업 추진·정비 추진 흐름이 4건의 자료에서 확인됐다.",
             "evidence_count": 4
           }
         ],
@@ -527,8 +527,8 @@
   "monthly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 1503,
-      "trend_label": "직전 동일기간보다 709건 감소",
+      "count": 1509,
+      "trend_label": "직전 동일기간보다 703건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -580,8 +580,8 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 1347,
-      "trend_label": "직전 동일기간보다 2건 증가",
+      "count": 1354,
+      "trend_label": "직전 동일기간보다 9건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -592,8 +592,8 @@
           },
           {
             "label": "사업·공급",
-            "text": "계획 수립·사업 추진 흐름이 10건의 자료에서 확인됐다.",
-            "evidence_count": 10
+            "text": "계획 수립·사업 추진 흐름이 9건의 자료에서 확인됐다.",
+            "evidence_count": 9
           }
         ],
         "note": "",
@@ -607,6 +607,12 @@
           "date": "2026-12-30"
         },
         {
+          "title": "대구도시철도 1호선, 영천 도심까지 연장…광역교통망 확충 청신호",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWS055YzV6aU5hdDNRajRlZDFUa0VlQ2tienBZekdMbzlQanJpUzIweHE2RnBwNGdaZWFDcVY1ZjNjbUdpdGR1LWJTQjgxZVp1WjJhZ1ZtdGY?oc=5",
+          "source": "경북신문",
+          "date": "2026-12-30"
+        },
+        {
           "title": "양산시, 도시철도 개통식…부산 1·2호선 잇는 ′광역교통 시대′ 개막",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkVnZ0NzRmQnBDNWRpdU14dmZBVTNmbFlLOVQtaUd6OEhOSUx2eTU5cVVvQU9ScVNaMFhlaWN1ZFFSYmstZWtuNGpQclY1WklDMEU00gFTQVVfeXFMUGRWdnQ3NGZCcEM1ZGl1TXh2ZkFVM2ZsWUs5VC1pR3o4SE5JTHZ5NTlxVW9BT1JxU1owWGVpY3VkUVJiay1la240alByVjVaSUMwRTQ?oc=5",
           "source": "KPI뉴스",
@@ -617,19 +623,13 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DYy10Z0lFTTNzczd6MGFPMmk4eWdOYUJjWU9uLWFNUDl3MndNV3UtYnk2WXR2ZnhJM2RMcURNQW1KOWhNSjJ6NUthSG1mUkpVV1RMMWdMSVVOeXVTcmNSWnlsYUtZUXJRcnlEbzZsNG92cmp5Q2tmU0QybEU?oc=5",
           "source": "네이버 프리미엄콘텐츠",
           "date": "2026-12-28"
-        },
-        {
-          "title": "양산시, 도시철도 역세권 주차장 유료화 전환 추진",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GcjZOczJNMFhGdzJUNWVPTWJPWjZqTWpxand1WThQV1UtYVhVT1ZJNFU0UVJFd0o2Z2JoVDhlZkZqQU5SOTlkNjhEdS1RX1c3aE80Tlp6aEh1ZWJtQk1rOHhRUTlJSW1OUXc?oc=5",
-          "source": "경남도민일보",
-          "date": "2026-12-24"
         }
       ]
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 1155,
-      "trend_label": "직전 동일기간보다 191건 증가",
+      "count": 1159,
+      "trend_label": "직전 동일기간보다 195건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -676,8 +676,8 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 864,
-      "trend_label": "직전 동일기간보다 21건 증가",
+      "count": 869,
+      "trend_label": "직전 동일기간보다 26건 증가",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -729,8 +729,8 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 567,
-      "trend_label": "직전 동일기간보다 174건 감소",
+      "count": 569,
+      "trend_label": "직전 동일기간보다 172건 감소",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -777,8 +777,8 @@
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 222,
-      "trend_label": "직전 동일기간보다 1건 감소",
+      "count": 223,
+      "trend_label": "직전 동일기간과 동일",
       "analyzed_count": 15,
       "summary": {
         "points": [
@@ -1029,7 +1029,7 @@
   "yearly": [
     {
       "topic": "재건축·재개발·정비사업",
-      "count": 10561,
+      "count": 10567,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1077,7 +1077,7 @@
     },
     {
       "topic": "철도·광역교통·역세권",
-      "count": 7729,
+      "count": 7736,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1089,8 +1089,8 @@
           },
           {
             "label": "사업·공급",
-            "text": "계획 수립·사업 추진 흐름이 10건의 자료에서 확인됐다.",
-            "evidence_count": 10
+            "text": "계획 수립·사업 추진 흐름이 9건의 자료에서 확인됐다.",
+            "evidence_count": 9
           }
         ],
         "note": "",
@@ -1104,6 +1104,12 @@
           "date": "2026-12-30"
         },
         {
+          "title": "대구도시철도 1호선, 영천 도심까지 연장…광역교통망 확충 청신호",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWS055YzV6aU5hdDNRajRlZDFUa0VlQ2tienBZekdMbzlQanJpUzIweHE2RnBwNGdaZWFDcVY1ZjNjbUdpdGR1LWJTQjgxZVp1WjJhZ1ZtdGY?oc=5",
+          "source": "경북신문",
+          "date": "2026-12-30"
+        },
+        {
           "title": "양산시, 도시철도 개통식…부산 1·2호선 잇는 ′광역교통 시대′ 개막",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkVnZ0NzRmQnBDNWRpdU14dmZBVTNmbFlLOVQtaUd6OEhOSUx2eTU5cVVvQU9ScVNaMFhlaWN1ZFFSYmstZWtuNGpQclY1WklDMEU00gFTQVVfeXFMUGRWdnQ3NGZCcEM1ZGl1TXh2ZkFVM2ZsWUs5VC1pR3o4SE5JTHZ5NTlxVW9BT1JxU1owWGVpY3VkUVJiay1la240alByVjVaSUMwRTQ?oc=5",
           "source": "KPI뉴스",
@@ -1114,18 +1120,12 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DYy10Z0lFTTNzczd6MGFPMmk4eWdOYUJjWU9uLWFNUDl3MndNV3UtYnk2WXR2ZnhJM2RMcURNQW1KOWhNSjJ6NUthSG1mUkpVV1RMMWdMSVVOeXVTcmNSWnlsYUtZUXJRcnlEbzZsNG92cmp5Q2tmU0QybEU?oc=5",
           "source": "네이버 프리미엄콘텐츠",
           "date": "2026-12-28"
-        },
-        {
-          "title": "양산시, 도시철도 역세권 주차장 유료화 전환 추진",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GcjZOczJNMFhGdzJUNWVPTWJPWjZqTWpxand1WThQV1UtYVhVT1ZJNFU0UVJFd0o2Z2JoVDhlZkZqQU5SOTlkNjhEdS1RX1c3aE80Tlp6aEh1ZWJtQk1rOHhRUTlJSW1OUXc?oc=5",
-          "source": "경남도민일보",
-          "date": "2026-12-24"
         }
       ]
     },
     {
       "topic": "도시재생·빈집·원도심",
-      "count": 6062,
+      "count": 6066,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1173,7 +1173,7 @@
     },
     {
       "topic": "국토계획·용도지역·규제",
-      "count": 5747,
+      "count": 5752,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1226,7 +1226,7 @@
     },
     {
       "topic": "상권·골목경제·생활권",
-      "count": 3804,
+      "count": 3806,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
@@ -1274,7 +1274,7 @@
     },
     {
       "topic": "주택공급·공공주택",
-      "count": 1437,
+      "count": 1438,
       "trend_label": "최근 1년 누적",
       "analyzed_count": 15,
       "summary": {
